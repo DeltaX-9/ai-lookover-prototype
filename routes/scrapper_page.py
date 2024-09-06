@@ -1,40 +1,6 @@
-# import streamlit as st
-# from pathlib import Path
-# # Set layout to wide
-# st.set_page_config(layout="wide")
-
-# # Title and description
-# st.title("Scrapper Sources")
-# st.write("This page allows you to enable the scrapper to scrape data from the web. After enabling the scrapper, you can customize the scrapper to scrape data from a specific website.")
-
-# # Create a row of 4 columns
-# row1 = st.columns(4)
-
-# sources = ["Twitter (X)", "Instagram",""]
-
-# columns = st.columns(2)
-
-# with columns[0]:
-#     tile = columns[0].container(border=True)
-#     tile.header("Sources")
-
-#     source = tile.selectbox("Select Source", sources)
-    
-#     tile.divider()
-
-#     tile.header("Schedule Scrapper") 
-
-
-
-
-# with columns[1]:
-#     tile = columns[1].container(border=True)
-#     tile.header("Customize Scrapper")
-#     expander = tile.expander("See explanation")
-#     expander.tabs(["How to customize scrapper", "How to enable scrapper"])
 import streamlit as st
 from pathlib import Path
-
+from init import apify_client
 # Set layout to wide
 st.set_page_config(layout="wide")
 
@@ -48,7 +14,7 @@ def scrapper_page():
 
     with columns[0]:
         st.header("Sources")
-        sources = ["Twitter (X)", "Instagram", "Other"]
+        sources = ["Twitter (X)", "Reddit", "Hacker News", "Google News"]
         source = st.selectbox("Select Source", sources)
         st.write(f"You selected: {source}")
     
@@ -73,6 +39,8 @@ def scrapper_page():
             only_verified_users = st.checkbox("Only Verified Users")
             only_video = st.checkbox("Only Video")
             custom_map_function = st.text_area("Custom Map Function", value="(object) => { return {...object} }")
+
+
             
             
         
@@ -81,5 +49,9 @@ def scrapper_page():
 
             sort = st.selectbox("Sort", ["Latest", "Popular"])
             tweet_language = st.selectbox("Tweet Language", ["en", "es", "fr", "de", "ja", "ko", "pt", "ru", "ar", "hi", "tr"])
+
+            if st.button("Scrap Data"):
+                st.write("Scrapper scheduled successfully!")
+
 
 scrapper_page()

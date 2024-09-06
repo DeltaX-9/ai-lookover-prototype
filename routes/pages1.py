@@ -139,3 +139,6 @@ def home_page():
     }
     </script>
     """, unsafe_allow_html=True)
+
+
+home_page()
