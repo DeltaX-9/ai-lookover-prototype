@@ -1,0 +1,11 @@
+{
+    "delay": 5,
+    "proxy": {
+        "useApifyProxy": true
+    },
+    "scrollToBottom": false,
+    "urls": [
+    ],
+    "waitUntil": "networkidle0",
+    "waitUntilNetworkIdleAfterScroll": false
+}
