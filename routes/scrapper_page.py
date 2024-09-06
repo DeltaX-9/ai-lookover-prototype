@@ -73,7 +73,7 @@ def scrapper_page():
             only_verified_users = st.checkbox("Only Verified Users")
             only_video = st.checkbox("Only Video")
             custom_map_function = st.text_area("Custom Map Function", value="(object) => { return {...object} }")
-            b
+            
             
         
 
