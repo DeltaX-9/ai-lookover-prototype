@@ -1,16 +1,19 @@
+from dotenv import load_dotenv
+load_dotenv()
 import streamlit as st
 import typesense
+import os
 
 
 def search_page():
     # Initialize Typesense client
     client = typesense.Client({
         'nodes': [{
-            'host': 'sh0cy7lide9j14top-1.a1.typesense.net',
-            'port': '443',
-            'protocol': 'https'
+            'host': os.getenv('TYPESENSE_HOST'),
+            'port': os.getenv('TYPESENSE_PORT'),
+            'protocol': os.getenv('TYPESENSE_PROTOCAL')
         }],
-        'api_key': 'xd6ENMMaREIh5R1BcEgqmjdAjOmmnqZb',
+        'api_key': os.getenv('TYPESENSE_API_KEY'),
         'connection_timeout_seconds': 2
     })
 
