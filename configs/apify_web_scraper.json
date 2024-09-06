@@ -1,0 +1,37 @@
+{
+    "breakpointLocation": "NONE",
+    "browserLog": false,
+    "closeCookieModals": false,
+    "debugLog": false,
+    "downloadCss": true,
+    "downloadMedia": true,
+    "excludes": [
+        {
+            "glob": "/**/*.{png,jpg,jpeg,pdf}"
+        }
+    ],
+    "globs": [
+        {
+            "glob": "https://crawlee.dev"
+        }
+    ],
+    "headless": true,
+    "ignoreCorsAndCsp": false,
+    "ignoreSslErrors": false,
+    "injectJQuery": true,
+    "keepUrlFragments": false,
+    "linkSelector": "a[href]",
+    "pageFunction": "// The function accepts a single argument: the \"context\" object.\n// For a complete list of its properties and functions,\n// see https://apify.com/apify/web-scraper#page-function \nasync function pageFunction(context) {\n    // This statement works as a breakpoint when you're trying to debug your code. Works only with Run mode: DEVELOPMENT!\n    // debugger; \n\n    // jQuery is handy for finding DOM elements and extracting data from them.\n    // To use it, make sure to enable the \"Inject jQuery\" option.\n    const $ = context.jQuery;\n    const pageTitle = $('title').first().text();\n    const h1 = $('h1').first().text();\n    const first_h2 = $('h2').first().text();\n    const random_text_from_the_page = $('p').text();\n    const full_page_with_html_tags = $('html')[0].outerHTML;\n\n\n    // Print some information to actor log\n    context.log.info(`URL: ${context.request.url}, TITLE: ${pageTitle}`);\n\n    // Manually add a new page to the queue for scraping.\n\n    // Return an object with the data extracted from the page.\n    // It will be stored to the resulting dataset.\n    return {\n        url: context.request.url,\n        pageTitle,\n        h1,\n        first_h2,\n        random_text_from_the_page,\n        full_page_with_html_tags\n    };\n}",
+    "postNavigationHooks": "// We need to return array of (possibly async) functions here.\n// The functions accept a single argument: the \"crawlingContext\" object.\n[\n    async (crawlingContext) => {\n        // ...\n    },\n]",
+    "preNavigationHooks": "// We need to return array of (possibly async) functions here.\n// The functions accept two arguments: the \"crawlingContext\" object\n// and \"gotoOptions\".\n[\n    async (crawlingContext, gotoOptions) => {\n        // ...\n    },\n]\n",
+    "proxyConfiguration": {
+        "useApifyProxy": true
+    },
+    "runMode": "DEVELOPMENT",
+    "startUrls": [
+    ],
+    "useChrome": false,
+    "waitUntil": [
+        "networkidle2"
+    ]
+}

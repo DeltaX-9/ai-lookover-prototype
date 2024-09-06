@@ -1,6 +1,10 @@
+from dotenv import load_dotenv
+load_dotenv()
 import streamlit as st
 from routes.pages1 import home_page
 from routes.scrapper_page import scrapper_page
+from routes.search_page import search_page
+from routes.intelligent_scrapper_page import intelligent_scrapper_page
 
 # Initialize session state for login
 if "logged_in" not in st.session_state:
@@ -24,7 +28,7 @@ if st.session_state.logged_in:
     # Create a sidebar for page navigation
     page = st.sidebar.selectbox(
         "Navigate",
-        ["Dashboard", "Bug Reports", "Scrapper", "Log out"]
+        ["Dashboard", "Bug Reports", "Scrapper", "Log out", "Search Page", "Intelligent Scrapper"]
     )
 
     # Show different pages based on selection
@@ -37,6 +41,13 @@ if st.session_state.logged_in:
         scrapper_page()  # Function defined in scrapper_page.py
     elif page == "Log out":
         logout()
+
+    elif page == "Search Page":
+        search_page()
+
+    elif page == "Intelligent Scrapper":
+        intelligent_scrapper_page()
+
 else:
     # If not logged in, show the login page
     login()
