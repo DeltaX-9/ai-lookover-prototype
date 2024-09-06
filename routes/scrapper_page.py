@@ -1,6 +1,7 @@
 import streamlit as st
 from pathlib import Path
-from init import apify_client
+from init.apify_client import apify_client
+from init.typesense_client import typesense_client
 # Set layout to wide
 st.set_page_config(layout="wide")
 
@@ -27,10 +28,13 @@ def scrapper_page():
             st.header("Customize Scrapper")
             st.write("Customize the scrapper parameters:")
             
+
             search_terms = st.text_area("Search Term")
             include_search_terms = st.checkbox("Include Search Terms")
-            max_items = st.number_input("Max Items", value=1000)
-            minimum_favorites = st.number_input("Minimum Favorites", value=5)
+
+            author_name = st.text_input("Author Name")
+            max_items = st.number_input("Max Items")
+            minimum_favorites = st.number_input("Minimum Favorites")
             minimum_replies = st.number_input("Minimum Replies", value=5)
             minimum_retweets = st.number_input("Minimum Retweets", value=5)
             only_image = st.checkbox("Only Image")
@@ -41,17 +45,38 @@ def scrapper_page():
             custom_map_function = st.text_area("Custom Map Function", value="(object) => { return {...object} }")
 
 
-            
-            
-        
-
-
-
             sort = st.selectbox("Sort", ["Latest", "Popular"])
             tweet_language = st.selectbox("Tweet Language", ["en", "es", "fr", "de", "ja", "ko", "pt", "ru", "ar", "hi", "tr"])
 
             if st.button("Scrap Data"):
                 st.write("Scrapper scheduled successfully!")
+
+                actor_call = apify_client.actor('apidojo/tweet-scraper').call(
+                    run_input={
+                        "customMapFunction": "(object) => { return {...object} }",
+                        "includeSearchTerms": False,
+                        "maxItems": max_items,
+                        "minimumFavorites": minimum_favorites,
+                        "minimumReplies": minimum_replies,
+                        "minimumRetweets": minimum_retweets,
+                        "onlyImage": False,
+                        "onlyQuote": False,
+                        "onlyTwitterBlue": False,
+                        "onlyVerifiedUsers": False,
+                        "onlyVideo": False,
+                        # "searchTerms": len(search_terms search_terms.split(","),
+                        "sort": "Latest",
+                        "tweetLanguage": "en",
+                        "author": author_name
+                    }
+                )
+
+                # Fetch results from the Actor run's default dataset
+                dataset_items = apify_client.dataset(actor_call['defaultDatasetId']).list_items().items
+
+                # Import dataset items to Typesense collection
+                typesense_client.collections['com-x-post'].documents.import_(dataset_items)
+                
 
 
 scrapper_page()

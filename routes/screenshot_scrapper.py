@@ -43,3 +43,6 @@ def screenshot_scrapper():
         image_url = scrapped_data[0]["screenshotUrl"]
         st.write("Here is the screenshot of the website:")
         st.image(image_url, use_column_width=True)
+
+
+screenshot_scrapper()

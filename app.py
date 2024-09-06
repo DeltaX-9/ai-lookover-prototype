@@ -68,12 +68,20 @@ bugs = st.Page("routes/pages2.py", title="Bug reports", icon=":material/bug_repo
 
 scrapper_page = st.Page("routes/scrapper_page.py", title="Scrapper", icon=":material/travel_explore:")
 
+search_page = st.Page("routes/search_page.py", title="Search Page", icon=":material/search:")
+
+intelligent_scrapper_page = st.Page("routes/intelligent_scrapper_page.py", title="Intelligent Scrapper", icon=":material/extension:")
+
+screenshot_scrapper = st.Page("routes/screenshot_scrapper.py", title="Screenshot Scrapper", icon=":material/screenshot:")
+
+
+
 if st.session_state.logged_in:
     pg = st.navigation(
         {
             "Reports": [dashboard, bugs ],
             "Account": [logout_page],
-            "Tools": [scrapper_page]
+            "Tools": [scrapper_page,search_page, intelligent_scrapper_page, screenshot_scrapper ]
             # "Tools": [search, history],
         }
     )

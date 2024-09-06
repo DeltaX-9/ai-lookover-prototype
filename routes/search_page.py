@@ -17,7 +17,7 @@ def search_page():
         'connection_timeout_seconds': 2
     })
 
-    st.title("Google-Like Real-Time Search with Typesense")
+    st.title("Real-Time Search")
 
     # User input for search query
     query = st.text_input("Search for Scraprd Data", "")
@@ -61,3 +61,6 @@ def search_page():
                 st.write("---")
         else:
             st.write("No results found.")
+
+
+search_page()
