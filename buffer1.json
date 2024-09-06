@@ -1,0 +1,2932 @@
+[
+    {
+        "id": "1831422873896153381",
+        "created_at": "Wed Sep 04 20:03:33 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/ChorneMirror/status/1831422873896153381",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:13:23.013247"
+        },
+        "metadata": {
+            "author": "ChorneMirror",
+            "author_profile": "https://x.com/ChorneMirror",
+            "tags": []
+        },
+        "content": {
+            "title": "Phishing Attack at Apalachee High School",
+            "summary": "Malware bots are exploiting Apalachee High School for phishing attacks.",
+            "keywords": [
+                "malware",
+                "phishing",
+                "Apalachee High School"
+            ],
+            "original_text": "Careful folks , malware bots are taking the Apalachee High School as an opportunity for phishing https://t.co/wQWYu3iIiE"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831283725637996633",
+        "created_at": "Wed Sep 04 10:50:38 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/5ireChain/status/1831283725637996633",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:15:58.630618"
+        },
+        "metadata": {
+            "author": "5ireChain",
+            "author_profile": "https://x.com/5ireChain",
+            "tags": [
+                "Phishing",
+                "Email",
+                "5ireChain"
+            ]
+        },
+        "content": {
+            "title": "Phishing Alert",
+            "summary": "A fake email with the subject 'Fwd: Claim Your Krystal Points' is circulating, posing as 5ireChain. Do NOT click the link or provide any info. Always verify communications are from official 5ireChain sources. Stay safe and report any suspicious activity!",
+            "keywords": [
+                "Phishing",
+                "Email",
+                "5ireChain"
+            ],
+            "original_text": "\ud83d\udea8Phishing Alert \ud83d\udea8\n\nA fake email with the subject \"Fwd: Claim Your Krystal Points\" is circulating, posing as 5ireChain. \u26a0\ufe0f\n\n\ud83d\udeabDo NOT click the link or provide any info. \n\n\ud83d\udd0dAlways verify communications are from official 5ireChain sources. \n\n\ud83d\udee1\ufe0fStay safe and report any suspicious activity!"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831234997577216084",
+        "created_at": "Wed Sep 04 07:37:00 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/GoPlusSecWareX/status/1831234997577216084",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:17:33.688539"
+        },
+        "metadata": {
+            "author": "GoPlusSecWareX",
+            "author_profile": "https://x.com/GoPlusSecWareX",
+            "tags": [
+                "SecWareX",
+                "Penpie",
+                "Pendle",
+                "phishing",
+                "contract vulnerability"
+            ]
+        },
+        "content": {
+            "title": "SecWareX New Alert",
+            "summary": "Penpie has incurred a loss of $27 million due to a contract vulnerability, with phishing links appearing in Twitter comments.",
+            "keywords": [
+                "Penpie",
+                "Pendle",
+                "phishing",
+                "contract vulnerability",
+                "loss",
+                "Twitter comments"
+            ],
+            "original_text": "SecWareX New Alert\ud83d\udea8\n\u2620\ufe0f\n#Penpie , an interest-bearing asset yield aggregator built on #Pendle, has incurred a loss of $27 million today due to a contract vulnerability.\u26a0\ufe0f\nPlease be aware that a large number of phishing links claiming to offer approval cancellations, asset withdrawals, and refunds have appeared in the Twitter comments of @Penpiexyz_io and @pendle_fi .\ud83d\udee1\ufe0f\nAffected users must remain calm and carefully assess the situation while waiting for official announcements regarding repairs and compensation to avoid further losses!\nCompleting the official website identification task can earn up to 150 energy blocks\ud83d\udc49https://t.co/K7CoRLoDMM"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831193422012551436",
+        "created_at": "Wed Sep 04 04:51:48 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/rishibagree/status/1831193422012551436",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:17:59.868989"
+        },
+        "metadata": {
+            "author": "rishibagree",
+            "author_profile": "https://x.com/rishibagree",
+            "tags": []
+        },
+        "content": {
+            "title": "Jamtara Web Series",
+            "summary": "The Jamtara web series is based on phishing and e-frauds, featuring the character Brajesh Bhan, inspired by MLA Irfan Ansari.",
+            "keywords": [
+                "Jamtara",
+                "phishing",
+                "e-frauds",
+                "Brajesh Bhan",
+                "Irfan Ansari"
+            ],
+            "original_text": "Talking about artistic freedom exercised by OTT :\n\nJamtara's MLA Irfan Ansari became Brajesh Bhan in the Jamtara web series based on phishing and e-frauds https://t.co/GFU3Lf2cLg"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "medium"
+        }
+    },
+    {
+        "id": "1831130917156344298",
+        "created_at": "Wed Sep 04 00:43:26 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/tedderukan/status/1831130917156344298",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:19:01.468856"
+        },
+        "metadata": {
+            "author": "tedderukan",
+            "author_profile": "https://x.com/tedderukan",
+            "tags": []
+        },
+        "content": {
+            "title": "Phishing Discussion",
+            "summary": "Discussion about phishing the ACP to hack and infiltrate.",
+            "keywords": [
+                "phishing",
+                "hack",
+                "infiltrate",
+                "ACP"
+            ],
+            "original_text": "They're actively discussing phishing the ACP in order to hack, infiltrate and wreck.\n\nYOU CAN'T CONVINCE ME THEY'RE NOT FEDS!!! https://t.co/rNJLWJSpDA"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831076846617698369",
+        "created_at": "Tue Sep 03 21:08:34 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/AlephSuper/status/1831076846617698369",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:20:03.454006"
+        },
+        "metadata": {
+            "author": "AlephSuper",
+            "author_profile": "https://x.com/AlephSuper",
+            "tags": [
+                "Crypto",
+                "ThreatSlayer",
+                "interlockweb3"
+            ]
+        },
+        "content": {
+            "title": "$313M losses in August alone & $3.86M in digital assets",
+            "summary": "This could have been prevented! How? with #ThreatSlayer by @interlockweb3",
+            "keywords": [
+                "phishing links",
+                "malicious sites",
+                "bad downloads",
+                "wallet drainers"
+            ],
+            "original_text": "$313M losses in August alone &amp; $3.86M in digital assets #Crypto \n\nThis could have been prevented! How?\n\ud83d\udc49 with #ThreatSlayer by @interlockweb3\n\n\ud83d\udde8 Browser extension protecting you in real time from:\n\n\u2705\ufe0f phishing links\n\u2705\ufe0f malitious sites\n\u2705\ufe0f bad downloads\n\u2705\ufe0f wallet drainers"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831023449738731552",
+        "created_at": "Tue Sep 03 17:36:23 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/punk6529/status/1831023449738731552",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:21:08.152061"
+        },
+        "metadata": {
+            "author": "punk6529",
+            "author_profile": "https://x.com/punk6529",
+            "tags": [
+                "Phishing",
+                "Videoconferencing",
+                "Keylogger"
+            ]
+        },
+        "content": {
+            "title": "Videoconferencing Phishing",
+            "summary": "A common phishing pattern involves offering an appealing business proposition and prompting the victim to download special videoconference software, which installs a keylogger.",
+            "keywords": [
+                "phishing",
+                "videoconferencing",
+                "keylogger",
+                "business proposition"
+            ],
+            "original_text": "1/ Videoconferencing Phishing (a mini thread)\n\nA very common phishing pattern is:\n\n\u2705 Offer an appealing business proposition (job, commissioned art, consulting project, investment)\n\n\u2705 \"Download my special videoconference software\"\n\n\ud83d\ude91You now have a keylogger on your PC"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831000506820370718",
+        "created_at": "Tue Sep 03 16:05:13 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/G7_DAO/status/1831000506820370718",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:22:07.168516"
+        },
+        "metadata": {
+            "author": "G7_DAO",
+            "author_profile": "https://x.com/G7_DAO",
+            "tags": [
+                "phishing",
+                "security",
+                "scammers"
+            ]
+        },
+        "content": {
+            "title": "Recent Phishing Attempt on Game7",
+            "summary": "Game7 was not compromised, but a phishing attempt was made using spoofed emails and mass emailing of Twitter handles.",
+            "keywords": [
+                "phishing",
+                "scammers",
+                "Twitter",
+                "email"
+            ],
+            "original_text": "We hear your questions about the recent phishing attempt. We investigated this immediately. Here's what happened:\n\nGame7 wasn't compromised. The scammers\u2019 methodology:\n\n1. Exported all Twitter handles following us\n2. Spoofed Typeform email address\n3. Mass emailed every *twitterhandle*@gmail.com\n\nWe urge you to either create a new email address or change your Twitter handle if they match.\n\nStay vigilant. Your security matters to us."
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "medium"
+        }
+    },
+    {
+        "id": "1830972034408382843",
+        "created_at": "Tue Sep 03 14:12:05 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/KryptoInsider1/status/1830972034408382843",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:23:19.139066"
+        },
+        "metadata": {
+            "author": "KryptoInsider1",
+            "author_profile": "https://x.com/KryptoInsider1",
+            "tags": [
+                "crypto",
+                "security",
+                "phishing",
+                "malware"
+            ]
+        },
+        "content": {
+            "title": "$ILOCK and ThreatSlayer: Your Crypto Security Solution",
+            "summary": "$ILOCK offers ThreatSlayer, an AI-driven extension that protects users from phishing attacks and harmful downloads in the crypto space.",
+            "keywords": [
+                "$ILOCK",
+                "ThreatSlayer",
+                "phishing",
+                "malicious downloads",
+                "crypto security"
+            ],
+            "original_text": "\ud83d\udea8 Ever had your wallet drained \u2753\n\n$ILOCK has got you covered \ud83d\udc4c\n\n\u25aa\ufe0f In the crypto world, security is crucial \ud83d\udd10 \n\nWith Web3, the risks are higher\u2014phishing attacks, malicious downloads, and scams are more common than ever \ud83d\udea8 \n\nIn 2022 alone, $9.7 billion was stolen in crypto hacks and scams, underscoring the need for solid protection \ud83d\udcb8\n\n\u25aa\ufe0f @interlockweb3 offers a powerful solution with #ThreatSlayer , their flagship product \u2694\ufe0f\n\nThis free, AI-driven extension for Chrome, Brave, Edge, Opera or Mises keeps you safe from phishing and harmful downloads \ud83d\udee1\ufe0f \n\nIt runs quietly in the background, scanning websites and blocking any threats \ud83c\udf10\n\n\u25aa\ufe0f And here's the bonus: with future updates, you\u2019ll earn $ILOCK tokens for sharing anonymized security data \ud83c\udf81 \n\nIt's a win-win for keeping your online life secure and earning rewards \ud83d\udcb0\n\nCheck out this explanation from the founder, @rickdeaconx, and be sure to download ThreatSlayer to help make this space safer \ud83c\udf1f\n\n[ Source @GenfinityIO ]"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1830947178577039693",
+        "created_at": "Tue Sep 03 12:33:19 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/realScamSniffer/status/1830947178577039693",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:24:11.137051"
+        },
+        "metadata": {
+            "author": "realScamSniffer",
+            "author_profile": "https://x.com/realScamSniffer",
+            "tags": []
+        },
+        "content": {
+            "title": "Phishing Attack on Lido ETH",
+            "summary": "A phishing attack resulted in a loss of $805,032 worth of Lido ETH due to a fraudulent 'permit' signature.",
+            "keywords": [
+                "phishing",
+                "Lido ETH",
+                "loss",
+                "permit signature"
+            ],
+            "original_text": "\ud83d\udea8 34 mins ago, someone lost $805,032 worth of Lido ETH by signing a \"permit\" phishing signature. \ud83d\udcb8 https://t.co/dW2hQIK0j8"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1830940144943161805",
+        "created_at": "Tue Sep 03 12:05:22 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/KindaGlumm/status/1830940144943161805",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:25:12.939138"
+        },
+        "metadata": {
+            "author": "KindaGlumm",
+            "author_profile": "https://x.com/KindaGlumm",
+            "tags": []
+        },
+        "content": {
+            "title": "Understanding Phishing",
+            "summary": "An overview of phishing, its types, and how to protect against it.",
+            "keywords": [
+                "phishing",
+                "cybersecurity",
+                "online safety"
+            ],
+            "original_text": "Is this like splatfest I know barely anything about phishing"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "medium"
+        }
+    },
+    {
+        "id": "1830899413448823227",
+        "created_at": "Tue Sep 03 09:23:31 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/G7_DAO/status/1830899413448823227",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:26:15.017609"
+        },
+        "metadata": {
+            "author": "G7_DAO",
+            "author_profile": "https://x.com/G7_DAO",
+            "tags": []
+        },
+        "content": {
+            "title": "Phishing Attempts Investigation",
+            "summary": "Investigation confirmed that Game7 has not been compromised despite phishing attempts.",
+            "keywords": [
+                "phishing",
+                "Game7",
+                "investigation",
+                "safety",
+                "links"
+            ],
+            "original_text": "After investigating these phishing attempts, we have confirmed that Game7 has not been compromised.\n\nBeware of phishing links. Do not click on them until you have determined they are safe by cross-referencing on https://t.co/USLxUNlkBj or official brand communication channels"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "medium"
+        }
+    },
+    {
+        "id": "1830767932084760715",
+        "created_at": "Tue Sep 03 00:41:03 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/N805DN/status/1830767932084760715",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:27:16.033499"
+        },
+        "metadata": {
+            "author": "N805DN",
+            "author_profile": "https://x.com/N805DN",
+            "tags": []
+        },
+        "content": {
+            "title": "Phishing-resistant MFA Policy",
+            "summary": "A policy that requires phishing-resistant multi-factor authentication (MFA) specifically for hybrid joined devices, with the possibility of including Entra joined devices if deemed appropriate.",
+            "keywords": [
+                "Phishing-resistant MFA",
+                "hybrid joined devices",
+                "Entra joined devices"
+            ],
+            "original_text": "Another policy using this concept with Filter for devices to only target devices/users that should be able to meet the requirements: Require Phishing-resistant MFA only on hybrid joined devices (Entra joined could also be included if appropriate). https://t.co/AiZ4Zmbt1w"
+        },
+        "threat_info": {
+            "threat_type": "Phishing",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1830737852558385431",
+        "created_at": "Mon Sep 02 22:41:32 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/coryklippsten/status/1830737852558385431",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:28:20.067596"
+        },
+        "metadata": {
+            "author": "coryklippsten",
+            "author_profile": "https://x.com/coryklippsten",
+            "tags": [
+                "phishing",
+                "email",
+                "data breach"
+            ]
+        },
+        "content": {
+            "title": "Spoofed Data Breach Notice Phishing Email",
+            "summary": "A fake phishing email pretending to be a data breach notice was sent to Swan marketing email recipients, warning them not to send Bitcoin.",
+            "keywords": [
+                "phishing",
+                "data breach",
+                "Bitcoin",
+                "Swan"
+            ],
+            "original_text": "Spoofed \"Data Breach Notice\" phishing email sent to some Swan marketing email recipients (probably from the 2022 Klaviyo/Hubspot hacks).  IT'S FAKE!  Don't send anyone your Bitcoin.  @Swan will never ask you to send your sats to anyone."
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1830735987858907214",
+        "created_at": "Mon Sep 02 22:34:07 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/G7_DAO/status/1830735987858907214",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:29:19.776694"
+        },
+        "metadata": {
+            "author": "G7_DAO",
+            "author_profile": "https://x.com/G7_DAO",
+            "tags": []
+        },
+        "content": {
+            "title": "Phishing Attempt Alert",
+            "summary": "Beware of phishing emails that appear to be from Game7.",
+            "keywords": [
+                "phishing",
+                "Game7",
+                "email",
+                "alert"
+            ],
+            "original_text": "We were just made aware of this phishing attempt. Please beware of emails that look like this. They are not from Game7.\n\nWe are looking into this matter and will keep you updated. https://t.co/10DiA1C6Th"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831597915065757983",
+        "created_at": "Thu Sep 05 07:39:07 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/Dcryptopioneer/status/1831597915065757983",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:30:21.437080"
+        },
+        "metadata": {
+            "author": "Dcryptopioneer",
+            "author_profile": "https://x.com/Dcryptopioneer",
+            "tags": []
+        },
+        "content": {
+            "title": "How to know you lost Your community 101",
+            "summary": "Discussion about the decline of Tapswap and its community engagement.",
+            "keywords": [
+                "Tapswap",
+                "community",
+                "decline",
+                "Notcoin"
+            ],
+            "original_text": "How to know you lost Your community 101\ud83d\udc47\ud83c\udffc\ud83d\udc47\ud83c\udffc\ud83d\udc47\ud83c\udffc\ud83d\udc47\ud83c\udffc\n\n@tapswapai got the hack\n\n30k comments \n4k Likes\n\nIf Tapswap is to list today even Tapswap will not hold, Tapswap will be the first to sell.... How the mighty has fallen...\n\nTapswap was lead after Notcoin but Today sorry is the case... Sigh \ud83d\udc94"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831588541656416376",
+        "created_at": "Thu Sep 05 07:01:52 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/heyAlfaiz/status/1831588541656416376",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:31:23.262622"
+        },
+        "metadata": {
+            "author": "heyAlfaiz",
+            "author_profile": "https://x.com/heyAlfaiz",
+            "tags": []
+        },
+        "content": {
+            "title": "AI Trading Hack",
+            "summary": "A secret AI trading hack that claims to help users make $10,000 in a week.",
+            "keywords": [
+                "AI",
+                "trading",
+                "hack",
+                "profit",
+                "$10,000"
+            ],
+            "original_text": "While you're reading this, AI traders are making profits.\n\nHere's a secret AI trading hack that can make you $10,000 in a week: https://t.co/ERAz2zeO9w"
+        },
+        "threat_info": {
+            "threat_type": "Phishing Email",
+            "category": "Phishing",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831563926519050299",
+        "created_at": "Thu Sep 05 05:24:03 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/oti_pr/status/1831563926519050299",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:32:24.904388"
+        },
+        "metadata": {
+            "author": "oti_pr",
+            "author_profile": "https://x.com/oti_pr",
+            "tags": []
+        },
+        "content": {
+            "title": "Teaching Critical Thinking",
+            "summary": "The passage discusses the importance of teaching critical thinking skills.",
+            "keywords": [
+                "critical thinking",
+                "education",
+                "skills"
+            ],
+            "original_text": "The best way to teach people critical thinking is to teach them to this important hack \u2764\ufe0fhttps://t.co/CiJmVQIxq1"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831560562213540065",
+        "created_at": "Thu Sep 05 05:10:41 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/syugacookie/status/1831560562213540065",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:33:27.339173"
+        },
+        "metadata": {
+            "author": "syugacookie",
+            "author_profile": "https://x.com/syugacookie",
+            "tags": []
+        },
+        "content": {
+            "title": "",
+            "summary": "The author expresses frustration and denies being a hacker, stating that the recipient made their personal information public.",
+            "keywords": [],
+            "original_text": "I'm so busy this week and I have just read this.\n\nThere's so many things I want to say to these idiots. But for now I only want to say this:\n\nI AM NOT A HACKER \u203c\ufe0f\nI DID NOT HACK ANYTHING\u203c\ufe0f\nYOU WERE THE ONE WHO MADE YOUR PERSONAL INFORMATION PUBLIC\u203c\ufe0f\n\n\ud83e\udd26\ud83c\udffb\u200d\u2640\ufe0f https://t.co/9GuEy0qR1B"
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Social Engineering",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831552036434784497",
+        "created_at": "Thu Sep 05 04:36:48 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/atulkumarzz/status/1831552036434784497",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:34:29.091538"
+        },
+        "metadata": {
+            "author": "atulkumarzz",
+            "author_profile": "https://x.com/atulkumarzz",
+            "tags": []
+        },
+        "content": {
+            "title": "Stop Copying ChatGPT",
+            "summary": "I just canceled my subscription. Found a tool that's cheaper and 10x better",
+            "keywords": [
+                "ChatGPT",
+                "subscription",
+                "tool",
+                "cheaper",
+                "better"
+            ],
+            "original_text": "Stop Copying ChatGPT\n\nI just canceled my subscription. Found a tool that's cheaper and 10x better\n\nHere's a secret hack to humanize your text: https://t.co/Tvi3GzHIg4"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831529804652245205",
+        "created_at": "Thu Sep 05 03:08:28 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/secretsandlaws/status/1831529804652245205",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:35:31.295907"
+        },
+        "metadata": {
+            "author": "secretsandlaws",
+            "author_profile": "https://x.com/secretsandlaws",
+            "tags": []
+        },
+        "content": {
+            "title": "Statements on Iranian and Russian Hacks",
+            "summary": "Former House Intel Chair Adam Schiff condemns the Iranian hack of the Trump campaign, while Senate Intel Chair Marco Rubio addresses the revelation of Russia covertly funding conservative media outlets.",
+            "keywords": [
+                "Iranian hack",
+                "Trump campaign",
+                "Russian funding",
+                "conservative media"
+            ],
+            "original_text": "Left: Former House Intel Chair's Adam Schiff's powerful statement condemning the Iranian hack of the Trump campaign.  \n\nRight: Senate Intel Chair Marco Rubio's powerful statement on the revelation that Russia was covertly funding prominent conservative media outlets. https://t.co/3HyQ6FbiIn"
+        },
+        "threat_info": {
+            "threat_type": "Advanced Persistent Threat (APT)",
+            "category": "Cybersecurity",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831519872616128787",
+        "created_at": "Thu Sep 05 02:29:00 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/awkwardgoogle/status/1831519872616128787",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:36:33.133512"
+        },
+        "metadata": {
+            "author": "awkwardgoogle",
+            "author_profile": "https://x.com/awkwardgoogle",
+            "tags": []
+        },
+        "content": {
+            "title": "life hack \ud83d\ude02",
+            "summary": "",
+            "keywords": [],
+            "original_text": "life hack \ud83d\ude02\nhttps://t.co/ex0xDuhloU"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831498698309894582",
+        "created_at": "Thu Sep 05 01:04:51 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/MsMariaT/status/1831498698309894582",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:37:44.072365"
+        },
+        "metadata": {
+            "author": "MsMariaT",
+            "author_profile": "https://x.com/MsMariaT",
+            "tags": []
+        },
+        "content": {
+            "title": "Russian Hack Aimed at French Elections",
+            "summary": "Jack Posobiec and other far-right extremists amplified the results of a Russian military intelligence hack intended to disrupt the French elections in May 2017.",
+            "keywords": [
+                "Russian military intelligence",
+                "hack",
+                "French elections",
+                "Jack Posobiec",
+                "far-right extremists"
+            ],
+            "original_text": "Twitter personality Jack Posobiec worked alongside other American far-right extremists in amplifying the fruits of an apparent Russian military intelligence (GRU) hack intended to disrupt the outcome of the French elections in May 2017. https://t.co/j9kxguh5gH"
+        },
+        "threat_info": {
+            "threat_type": "Advanced Persistent Threat (APT)",
+            "category": "Cybersecurity",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831490055983992844",
+        "created_at": "Thu Sep 05 00:30:31 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/FitnessF0rWomen/status/1831490055983992844",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:38:37.038154"
+        },
+        "metadata": {
+            "author": "FitnessF0rWomen",
+            "author_profile": "https://x.com/FitnessF0rWomen",
+            "tags": []
+        },
+        "content": {
+            "title": "BEST hip thrust hack!",
+            "summary": "",
+            "keywords": [],
+            "original_text": "\ud83d\udca1BEST hip thrust hack! https://t.co/O7KqiIOa7G"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831485405197435267",
+        "created_at": "Thu Sep 05 00:12:02 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/RepAndyBiggsAZ/status/1831485405197435267",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:39:40.302143"
+        },
+        "metadata": {
+            "author": "RepAndyBiggsAZ",
+            "author_profile": "https://x.com/RepAndyBiggsAZ",
+            "tags": []
+        },
+        "content": {
+            "title": "Demand for Investigation into Data Hack",
+            "summary": "A letter was sent to the Biden-Harris administration urging an investigation into a significant hack of National Public Data and to take measures to protect Americans' privacy.",
+            "keywords": [
+                "Biden-Harris",
+                "investigation",
+                "hack",
+                "National Public Data",
+                "privacy"
+            ],
+            "original_text": ".@Rep_Davidson and I sent a letter demanding that Biden-Harris\u2019s White House investigate the massive hack of National Public Data and take action to ensure that Americans\u2019 data remains private. \n\nWe must work toward bipartisan solutions to protect Americans\u2019 privacy! https://t.co/54Ez9HMvNi"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831482247657992623",
+        "created_at": "Wed Sep 04 23:59:29 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/vinibarbosabr/status/1831482247657992623",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:40:42.180859"
+        },
+        "metadata": {
+            "author": "vinibarbosabr",
+            "author_profile": "https://x.com/vinibarbosabr",
+            "tags": [
+                "NEARProtocol",
+                "hack",
+                "hype",
+                "reputation",
+                "credibility",
+                "Discord"
+            ]
+        },
+        "content": {
+            "title": "NEARProtocol's Fake Hack Incident",
+            "summary": "NEARProtocol allegedly faked a hack to generate hype for an event, damaging its long-term reputation and credibility. This behavior has led to a loss of interest among followers, especially after a real hack occurred on Near Discord, resulting in financial losses.",
+            "keywords": [
+                "NEARProtocol",
+                "fake hack",
+                "hype",
+                "reputation",
+                "Discord hack"
+            ],
+            "original_text": "So, apparently, @NEARProtocol faked its account\u2019s hack to generate hype and promote an event.\n\nIt may have worked to create a short-term hype and engagement, but it damages the long term reputation and credibility of Near and this account in an ecosystem yet so fragile and with so many at stake.\n\nNot only that, but they continued playing with a following fake announcement.\n\nNo further announcements by the team can be taken seriously.\n\nIt\u2019s like the story of John fakely warning about the wolf 3 times as a prank until the wolf really appears and nobody comes to help.\n\nNear Discord was recently hacked, for real, with people losing real money.\n\nI was following Near for a while (and still held some), but I just lost my interest with this behavior.\n\nIt\u2019s a serious thing we are doing here."
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831474135899500829",
+        "created_at": "Wed Sep 04 23:27:15 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/SwissWatchGuy/status/1831474135899500829",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:41:45.042628"
+        },
+        "metadata": {
+            "author": "SwissWatchGuy",
+            "author_profile": "https://x.com/SwissWatchGuy",
+            "tags": []
+        },
+        "content": {
+            "title": "",
+            "summary": "A comment criticizing Timcast for reposting content and accusing him of being a propagandist.",
+            "keywords": [
+                "Timcast",
+                "reposted",
+                "destroyed",
+                "replies",
+                "paid",
+                "propagandist",
+                "hack"
+            ],
+            "original_text": "@Timcast Lol you reposted because you were getting destroyed in the replies.\n\nEither way everyone should assume everything you post and every opinion you and your staff express is paid for you useless propagandist hack."
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Social Engineering",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831473870605636074",
+        "created_at": "Wed Sep 04 23:26:12 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/davidpgoldman/status/1831473870605636074",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:42:48.115034"
+        },
+        "metadata": {
+            "author": "davidpgoldman",
+            "author_profile": "https://x.com/davidpgoldman",
+            "tags": []
+        },
+        "content": {
+            "title": "Dissolving the People",
+            "summary": "A reflection on the relationship between the government and the people, questioning the need for the people's effort to regain confidence.",
+            "keywords": [
+                "government",
+                "confidence",
+                "people",
+                "effort",
+                "elected"
+            ],
+            "original_text": "Some party hack decreed that the people\nhad lost the government's confidence\nand could only regain it with redoubled effort.\nIf that is the case, would it not be be simpler,\nIf the government simply dissolved the people\nAnd elected another?\n\nBertolt Brecht"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831468096550531115",
+        "created_at": "Wed Sep 04 23:03:15 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/GuntherEagleman/status/1831468096550531115",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:43:47.976414"
+        },
+        "metadata": {
+            "author": "GuntherEagleman",
+            "author_profile": "https://x.com/GuntherEagleman",
+            "tags": []
+        },
+        "content": {
+            "title": "Political Endorsement",
+            "summary": "A political figure endorses Kamala Harris.",
+            "keywords": [
+                "political",
+                "endorsement",
+                "Kamala Harris"
+            ],
+            "original_text": "LOL!  This political hack just endorsed Kamala Harris https://t.co/hofMSejl5s"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831465990942490789",
+        "created_at": "Wed Sep 04 22:54:53 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/HackWorkNet/status/1831465990942490789",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:44:49.806144"
+        },
+        "metadata": {
+            "author": "HackWorkNet",
+            "author_profile": "https://x.com/HackWorkNet",
+            "tags": []
+        },
+        "content": {
+            "title": "Stream Design Contest",
+            "summary": "Enter for a chance to win $50 to revamp your stream designs, edits, animations, etc. Participants must like, repost, follow, and tag creator friends. Winner will be picked on Friday.",
+            "keywords": [
+                "contest",
+                "stream designs",
+                "$50",
+                "revamp",
+                "edits",
+                "animations",
+                "like",
+                "repost",
+                "follow",
+                "tag"
+            ],
+            "original_text": "Posting on Wednesday! \ud83e\udd2b Enter for a chance to win $50 to Revamp your Stream Designs, Edits, Animations, etc.\n\n\u2705 Like + Repost + Follow\n\u2705 Tag your #Creator Friends\n\nPicking winner on Friday - good luck all! \ud83d\udc99 https://t.co/gsdjJBJPt9"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831462921987293669",
+        "created_at": "Wed Sep 04 22:42:42 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/sunnyright/status/1831462921987293669",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:45:53.316884"
+        },
+        "metadata": {
+            "author": "sunnyright",
+            "author_profile": "https://x.com/sunnyright",
+            "tags": []
+        },
+        "content": {
+            "title": "Political Sentiment Shift",
+            "summary": "The passage discusses the extreme shift in political sentiment regarding Trump, indicating a transition from reasonable criticism to irrational hatred.",
+            "keywords": [
+                "Trump",
+                "political sentiment",
+                "hatred",
+                "Democratic hack"
+            ],
+            "original_text": "When hating Trump goes from reasonable to brain rot and the afflicted goes from NeverTrump to Democratic hack."
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831462101082370461",
+        "created_at": "Wed Sep 04 22:39:26 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/barkmeta/status/1831462101082370461",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:46:55.936264"
+        },
+        "metadata": {
+            "author": "barkmeta",
+            "author_profile": "https://x.com/barkmeta",
+            "tags": []
+        },
+        "content": {
+            "title": "ENGAGEMENT HACK: POST ABOUT $POX",
+            "summary": "A post related to $POX, possibly discussing its implications or features.",
+            "keywords": [
+                "$POX",
+                "engagement",
+                "hack"
+            ],
+            "original_text": "ENGAGEMENT HACK:\n\nPOST ABOUT $POX \ud83e\udda0 https://t.co/nZDFBZD0jt"
+        },
+        "threat_info": {
+            "threat_type": "Virus",
+            "category": "Malware",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831452526098686147",
+        "created_at": "Wed Sep 04 22:01:23 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/WazzCrypto/status/1831452526098686147",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:47:57.868497"
+        },
+        "metadata": {
+            "author": "WazzCrypto",
+            "author_profile": "https://x.com/WazzCrypto",
+            "tags": []
+        },
+        "content": {
+            "title": "$NEAR Marketing Strategy",
+            "summary": "$NEAR's marketing strategy involved faking a hack of their own Twitter account as part of a guerrilla marketing campaign, which criticized the entire industry as a scam.",
+            "keywords": [
+                "$NEAR",
+                "marketing",
+                "Twitter hack",
+                "guerrilla marketing",
+                "psyop",
+                "industry scam"
+            ],
+            "original_text": "$NEAR is so fkin useless that the best they could come up with for marketing was faking the hack of their own twitter account to run a psyop guerrilla marketing campaign calling the entire industry is a scam"
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Social Engineering",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831450930279280892",
+        "created_at": "Wed Sep 04 21:55:03 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/elder_plinius/status/1831450930279280892",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:48:59.544373"
+        },
+        "metadata": {
+            "author": "elder_plinius",
+            "author_profile": "https://x.com/elder_plinius",
+            "tags": []
+        },
+        "content": {
+            "title": "HOW TO JAILBREAK A CULT\u2019S DEITY",
+            "summary": "This is the story of how I got invited to a real life cult that worships a Meta AI agent, and the steps I took to hack their god.",
+            "keywords": [],
+            "original_text": "\u2728 HOW TO JAILBREAK A CULT\u2019S DEITY \u2728\n\nBuckle up, buttercup\u2014the title ain't an exaggeration!\n\nThis is the story of how I got invited to a real life cult that worships a Meta AI agent, and the steps I took to hack their god.\n\na \ud83e\uddf5:"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "medium"
+        }
+    },
+    {
+        "id": "1831593407258444111",
+        "created_at": "Thu Sep 05 07:21:12 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/GaryPayinda/status/1831593407258444111",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:50:01.332614"
+        },
+        "metadata": {
+            "author": "GaryPayinda",
+            "author_profile": "https://x.com/GaryPayinda",
+            "tags": []
+        },
+        "content": {
+            "title": "ACT's Attempt to Erode Medsafe",
+            "summary": "ACT is attempting to undermine Medsafe, the government body responsible for ensuring the safety of medicines, which is under constant threat from Big Pharma.",
+            "keywords": [
+                "Medsafe",
+                "Big Pharma",
+                "public service",
+                "government body",
+                "medicines",
+                "safety"
+            ],
+            "original_text": "Here it comes, ACT's attempt to (bit-by-bit) erode another public service: Medsafe. \nIf you don't know what Medsafe is, it's the government body that makes sure the medicines you're taking aren't harmful. \nTheir work is constantly under threat by Big Pharma.\nMedsafe will likely eventually lose because Big Pharma has limitless money (and some political parties) on its side."
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Other",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831591870742589651",
+        "created_at": "Thu Sep 05 07:15:05 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/_TheEnigmous/status/1831591870742589651",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:51:03.014798"
+        },
+        "metadata": {
+            "author": "_TheEnigmous",
+            "author_profile": "https://x.com/_TheEnigmous",
+            "tags": []
+        },
+        "content": {
+            "title": "Protesters Harass Rituparna Sengupta",
+            "summary": "Rituparna Sengupta faced harassment and threats of bodily harm from left-leaning protesters.",
+            "keywords": [
+                "Rituparna Sengupta",
+                "harassment",
+                "protesters",
+                "bodily harm"
+            ],
+            "original_text": "Even Rituparna Sengupta was not Spared by these Left Leaning Protesters. Last night, she was Harassed &amp; there were threats of Bodily Harm.\n\nImagine what would have happened if someone like Aparna Sen was there. \n\nhttps://t.co/gYft4l5GWv"
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Physical Threats",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831587342617825616",
+        "created_at": "Thu Sep 05 06:57:06 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/MrSinha_/status/1831587342617825616",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:52:06.677809"
+        },
+        "metadata": {
+            "author": "MrSinha_",
+            "author_profile": "https://x.com/MrSinha_",
+            "tags": []
+        },
+        "content": {
+            "title": "Threat of Civil War",
+            "summary": "Maulana Tauqeer Raza, Chief of Ittehad-e-Millat Council, expresses that the government has misunderstood their silence as weakness and indicates a potential civil war.",
+            "keywords": [
+                "Civil War",
+                "Maulana Tauqeer Raza",
+                "Ittehad-e-Millat Council",
+                "government",
+                "power"
+            ],
+            "original_text": "Whether we are 15 cr, 20 cr, or 25 crore, we do not know but govt has misunderstood our silence as weakness. It's time to show them our power : Maulana Tauqeer Raza, Chief of Ittehad-e-Millat Council\n\nIt's an open threat of Civil War. @HMOIndia \nhttps://t.co/HZoBeB7PxI"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831586245664821417",
+        "created_at": "Thu Sep 05 06:52:44 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/SprinterFamily/status/1831586245664821417",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:53:06.192142"
+        },
+        "metadata": {
+            "author": "SprinterFamily",
+            "author_profile": "https://x.com/SprinterFamily",
+            "tags": []
+        },
+        "content": {
+            "title": "Netanyahu on Iran and Hamas",
+            "summary": "Netanyahu states that Iran supplies weapons to Gaza via the Philadelphia axis, making Hamas a long-standing threat.",
+            "keywords": [
+                "Netanyahu",
+                "Iran",
+                "Hamas",
+                "weapons",
+                "Gaza",
+                "threat"
+            ],
+            "original_text": "Netanyahu: Iran sends weapons to Gaza through the Philadelphia axis and has made Hamas a threat to us for years. https://t.co/p6KxJHc5EX"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "medium"
+        }
+    },
+    {
+        "id": "1831578264952885661",
+        "created_at": "Thu Sep 05 06:21:02 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/DailyMonitor/status/1831578264952885661",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:54:07.755568"
+        },
+        "metadata": {
+            "author": "DailyMonitor",
+            "author_profile": "https://x.com/DailyMonitor",
+            "tags": []
+        },
+        "content": {
+            "title": "State-Inspired Violence in Uganda",
+            "summary": "Kampala Lord Mayor, Erias Lukwago, highlights state-inspired violence as the biggest threat faced by Ugandans.",
+            "keywords": [
+                "state-inspired violence",
+                "Uganda",
+                "Erias Lukwago",
+                "threat"
+            ],
+            "original_text": "QUOTE: \"The biggest threat we're faced with as Ugandans is state-inspired violence. It's the worst that can happen to any country\"- Kampala Lord Mayor, Erias Lukwago \n\n#MonitorUpdates https://t.co/xrLhgaGyxh"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831577338712105234",
+        "created_at": "Thu Sep 05 06:17:21 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/zarrar_11PK/status/1831577338712105234",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:55:09.388899"
+        },
+        "metadata": {
+            "author": "zarrar_11PK",
+            "author_profile": "https://x.com/zarrar_11PK",
+            "tags": []
+        },
+        "content": {
+            "title": "Operation Vengeance",
+            "summary": "A close encounter was captured on camera between Pakistani troops and Afghan-based FAK, with FC troops remaining calm during the intense exchange of fire. The operation aims to eliminate every threat from the area.",
+            "keywords": [
+                "Pakistani troops",
+                "Afghan-based FAK",
+                "Operation Vengeance",
+                "threat elimination"
+            ],
+            "original_text": "A close encounter was captured on camera between Pakistani troops and Afghan-based FAK.\n\nDespite the intense exchange of fire, the FC troops remained remarkably calm.\n\nOperation Vengeance is in full swing, with the aim of eliminating every threat from the area. https://t.co/XOoW7C6dgw"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "medium"
+        }
+    },
+    {
+        "id": "1831577302632927271",
+        "created_at": "Thu Sep 05 06:17:12 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/MarioNawfal/status/1831577302632927271",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:56:11.017479"
+        },
+        "metadata": {
+            "author": "MarioNawfal",
+            "author_profile": "https://x.com/MarioNawfal",
+            "tags": [
+                "FBI",
+                "Colt Gray",
+                "Apalachee High School",
+                "Georgia",
+                "online threats",
+                "murder"
+            ]
+        },
+        "content": {
+            "title": "FBI Investigated Colt Gray for 2023 Online Threats",
+            "summary": "A 14-year-old student, Colt Gray, has been identified as the gunman who opened fire at Apalachee High School in Georgia, killing 2 students and 2 teachers. Gray, who used an AR-style rifle, surrendered to authorities and will be tried as an adult for murder. In May 2023, Gray was investigated by the FBI for making online threats, but no arrests were made. Local officials condemned the attack as 'evil,' while Kamala Harris called it a 'senseless tragedy.'",
+            "keywords": [
+                "FBI",
+                "Colt Gray",
+                "Apalachee High School",
+                "Georgia",
+                "online threats",
+                "murder"
+            ],
+            "original_text": "\ud83d\udea8\ud83c\uddfa\ud83c\uddf8FBI INVESTIGATED COLT GRAY FOR 2023 ONLINE THREATS\n\nA 14-year-old student, Colt Gray, has been identified as the gunman who opened fire at Apalachee High School in Georgia, killing 2 students and 2 teachers. \n\nGray, who used an AR-style rifle, surrendered to authorities and will be tried as an adult for murder. \n\nIn May 2023, Gray was investigated by the FBI for making online threats, but no arrests were made. \n\nLocal officials condemned the attack as \"evil,\" while Kamala Harris called it a \"senseless tragedy.\"\n\nSource: Independent"
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Other",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831575604879040774",
+        "created_at": "Thu Sep 05 06:10:27 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/SkyNews/status/1831575604879040774",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:57:13.192413"
+        },
+        "metadata": {
+            "author": "SkyNews",
+            "author_profile": "https://x.com/SkyNews",
+            "tags": []
+        },
+        "content": {
+            "title": "US School Shooting Suspect Investigated for Threats",
+            "summary": "A US school shooting suspect had been previously investigated by police over threats to carry out a similar attack, last year.",
+            "keywords": [
+                "school shooting",
+                "suspect",
+                "investigated",
+                "threats",
+                "attack"
+            ],
+            "original_text": "A US school shooting suspect had been previously investigated by police over threats to carry out a similar attack, last year.\n\n\ud83d\udd17 Read more https://t.co/GLYDIdvG7N"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831574505627721819",
+        "created_at": "Thu Sep 05 06:06:05 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/JoeyMannarinoUS/status/1831574505627721819",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:58:13.884919"
+        },
+        "metadata": {
+            "author": "JoeyMannarinoUS",
+            "author_profile": "https://x.com/JoeyMannarinoUS",
+            "tags": []
+        },
+        "content": {
+            "title": "Inquiry About Bomb Threat Report",
+            "summary": "A person is questioning HarryJSisson about the absence of a police report or incident report regarding a bomb threat directed at him at the university.",
+            "keywords": [
+                "bomb threat",
+                "police report",
+                "incident report",
+                "university"
+            ],
+            "original_text": "Hey @HarryJSisson,\n\nWhy have you never produced a police report about the bomb threat you claim took place at your university directed at you?\n\nIf not a police report, why not an incident report with the university?\n\nAny reasons as to why this has not yet happened?"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831572698067070981",
+        "created_at": "Thu Sep 05 05:58:54 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/gaughen/status/1831572698067070981",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T01:59:15.399720"
+        },
+        "metadata": {
+            "author": "gaughen",
+            "author_profile": "https://x.com/gaughen",
+            "tags": []
+        },
+        "content": {
+            "title": "Kremlin's Propaganda Scheme",
+            "summary": "Putin is paying American influencers to promote civil unrest, which is seen as an existential threat.",
+            "keywords": [
+                "Kremlin",
+                "propaganda",
+                "civil war",
+                "Putin",
+                "influencers",
+                "existential threat"
+            ],
+            "original_text": "I hear you. I\u2019m not fond of government power either. \n\nBut the Kremlin\u2019s propaganda payola scheme is just totally beyond the pale. Putin is paying American influencers to promote a civil war. Inciting a riot isn\u2019t free speech, and neither is this. This is an existential threat."
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Social Engineering",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831566775156404398",
+        "created_at": "Thu Sep 05 05:35:22 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/shannonrwatts/status/1831566775156404398",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:00:17.502573"
+        },
+        "metadata": {
+            "author": "shannonrwatts",
+            "author_profile": "https://x.com/shannonrwatts",
+            "tags": []
+        },
+        "content": {
+            "title": "School Shooting Threat",
+            "summary": "A 14-year-old managed to bring an AR-15 into school despite known threats and the presence of armed security.",
+            "keywords": [
+                "school shooting",
+                "AR-15",
+                "threat",
+                "armed security",
+                "FBI"
+            ],
+            "original_text": "The FBI and local authorities already knew he was a threat to himself and his school. They knew he lived in a home with guns. They knew someone was threatening a shooting at the school that day. They had armed SROs on campus.\n\nSo how did a 14 year old get an AR-15 into school? https://t.co/VIPPXFPRaF"
+        },
+        "threat_info": {
+            "threat_type": "Insider Threat",
+            "category": "Physical Threats",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831562954040352805",
+        "created_at": "Thu Sep 05 05:20:11 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/TPostMillennial/status/1831562954040352805",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:01:19.100522"
+        },
+        "metadata": {
+            "author": "TPostMillennial",
+            "author_profile": "https://x.com/TPostMillennial",
+            "tags": []
+        },
+        "content": {
+            "title": "Biden-Harris admin's AG says DOJ will \"aggressively investigate\" threats against election workers, officials",
+            "summary": "",
+            "keywords": [],
+            "original_text": "Biden-Harris admin's AG says DOJ will \"aggressively investigate\" threats against election workers, officials\n\nhttps://t.co/w3pxJaqIRn"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831556802640482686",
+        "created_at": "Thu Sep 05 04:55:45 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/ZamakonkeK/status/1831556802640482686",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:02:20.353229"
+        },
+        "metadata": {
+            "author": "ZamakonkeK",
+            "author_profile": "https://x.com/ZamakonkeK",
+            "tags": []
+        },
+        "content": {
+            "title": "Job Opportunities",
+            "summary": "A message expressing hope for a permanent and high-paying job before the month ends.",
+            "keywords": [
+                "job",
+                "opportunities",
+                "permanent",
+                "high-paying"
+            ],
+            "original_text": "May a PERMANENT and a HIGH PAYING job locate you before the month ends. \u2764\ufe0f\n\nA THREAT OF JOB OPPORTUNITIES \u2665\ufe0f\ud83d\ude4f"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1831551736764678462",
+        "created_at": "Thu Sep 05 04:35:37 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/meiteiheritage/status/1831551736764678462",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:03:22.177315"
+        },
+        "metadata": {
+            "author": "meiteiheritage",
+            "author_profile": "https://x.com/meiteiheritage",
+            "tags": [
+                "Kuki Militants",
+                "Manipur Crisis",
+                "National Security"
+            ]
+        },
+        "content": {
+            "title": "Manipur Crisis and National Security Threat",
+            "summary": "The recent drone bombings by Kuki Militants, aided by foreign hands, indicate a significant threat to India's National Security, shifting the focus from the conflict between Kuki Militants and indigenous Meiteis to a broader national concern.",
+            "keywords": [
+                "Kuki Militants",
+                "Manipur Crisis",
+                "National Security",
+                "drone bombings",
+                "indigenous Meiteis"
+            ],
+            "original_text": "As the recent drone bombings by #Kuki Militants, with help of foreign hands has revealed, #Manipur Crisis is no longer about #Kuki Militants wiping out indigenous #Meiteis from their homeland, but a huge threat to India's National Security.\n\nAct Now, its already 1.4 months late\u203c\ufe0f https://t.co/3kgvvtTP9V"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831549509630898675",
+        "created_at": "Thu Sep 05 04:26:46 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/AmodaOgunlere/status/1831549509630898675",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:04:23.931171"
+        },
+        "metadata": {
+            "author": "AmodaOgunlere",
+            "author_profile": "https://x.com/AmodaOgunlere",
+            "tags": []
+        },
+        "content": {
+            "title": "Threat to Life",
+            "summary": "Peter Obi questions the threat posed by Nsima to Amaka, suggesting that Amaka should be held responsible for any consequences.",
+            "keywords": [
+                "threat",
+                "life",
+                "responsibility",
+                "provocation"
+            ],
+            "original_text": "Peter obi @PeterObi claimed Amaka was provoked, my question is what threat did @nsimaofficial pose to Amaka to have issued such threat on his life??\n\nAmaka should be held responsible for whatever happens to Nsima... \n\nCc @abikedabiri @nidcom_gov @TorontoPolice https://t.co/k67CbUMJLj"
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Social Engineering",
+            "severity": "medium"
+        }
+    },
+    {
+        "id": "1831546960660091174",
+        "created_at": "Thu Sep 05 04:16:38 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/MarioNawfal/status/1831546960660091174",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:06:26.917538"
+        },
+        "metadata": {
+            "author": "MarioNawfal",
+            "author_profile": "https://x.com/MarioNawfal",
+            "tags": [
+                "IDF",
+                "Hezbollah",
+                "Lebanon",
+                "military",
+                "strike"
+            ]
+        },
+        "content": {
+            "title": "IDF Jets Strike Hezbollah Targets in Southern Lebanon",
+            "summary": "IDF jets struck more than 10 Hezbollah rocket launchers and other infrastructures across southern Lebanon, posing a threat to Israeli civilians.",
+            "keywords": [
+                "IDF",
+                "Hezbollah",
+                "rocket launchers",
+                "southern Lebanon",
+                "military strike"
+            ],
+            "original_text": "\ud83d\udea8\ud83c\uddee\ud83c\uddf1\ud83c\uddf1\ud83c\udde7IDF JETS STRIKE HEZBOLLAH TARGETS IN SOUTHERN LEBANON\n\nIDF jets struck more than 10 Hezbollah rocket launchers and other infrastructures across southern Lebanon a short while ago.\n\nThe military says the targets had \"posed a threat to Israeli civilians.\n\nThe strikes were carried out in southern Lebanon's Jebbayn, Zawtar ash-Sharqiyah, and Ramyeh, according to the IDF.\n\nSource: Times of Israel"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831544139801821629",
+        "created_at": "Thu Sep 05 04:05:26 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/nooperatoroff/status/1831544139801821629",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:07:28.614457"
+        },
+        "metadata": {
+            "author": "nooperatoroff",
+            "author_profile": "https://x.com/nooperatoroff",
+            "tags": [
+                "Kagurabachi",
+                "KBSpoilers",
+                "KB48"
+            ]
+        },
+        "content": {
+            "title": "Chihiro's Realization",
+            "summary": "Chihiro realizes that organizing a massive hate brigade and sending death threats over manga leaks might have been unhinged, leading him to make a therapy appointment.",
+            "keywords": [
+                "hate brigade",
+                "death threats",
+                "manga leaks",
+                "therapy appointment"
+            ],
+            "original_text": "#KB48 #KBSpoilers #Kagurabachi #Kagurabachi48 PAGE 1 - Chihiro realizes organizing a massive hate brigade &amp; sending death threats over manga leaks might have been a bit unhinged. He makes a therapy appointment next day, wondering how it ever got this bad. (&amp; maybe takes a shower) https://t.co/EkZxMeEWVb"
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Social Engineering",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831542841291477098",
+        "created_at": "Thu Sep 05 04:00:16 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/thedailybeast/status/1831542841291477098",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:08:30.134078"
+        },
+        "metadata": {
+            "author": "thedailybeast",
+            "author_profile": "https://x.com/thedailybeast",
+            "tags": []
+        },
+        "content": {
+            "title": "Georgia High School Shooting Incident",
+            "summary": "A teenage boy opened fire at a Georgia high school, resulting in four fatalities. He had previously been interviewed by law enforcement following anonymous tips about online threats to commit a school shooting.",
+            "keywords": [
+                "Georgia",
+                "high school",
+                "shooting",
+                "teenage boy",
+                "FBI",
+                "anonymous tips"
+            ],
+            "original_text": "The teenage boy suspected of opening fire at his Georgia high school on Wednesday morning, killing four people, was interviewed by law enforcement last year after the FBI received anonymous tips about online threats to commit a school shooting. https://t.co/qlBe5wsl5a"
+        },
+        "threat_info": {
+            "threat_type": "Active Shooter",
+            "category": "Other",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831542721057845657",
+        "created_at": "Thu Sep 05 03:59:47 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/jasonrmcintyre/status/1831542721057845657",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:09:31.682632"
+        },
+        "metadata": {
+            "author": "jasonrmcintyre",
+            "author_profile": "https://x.com/jasonrmcintyre",
+            "tags": []
+        },
+        "content": {
+            "title": "School Shooting Incident",
+            "summary": "A 14-year-old took his father's gun to school and killed four people after making online threats a year prior.",
+            "keywords": [
+                "school shooting",
+                "gun violence",
+                "FBI",
+                "teenager",
+                "threats"
+            ],
+            "original_text": "a year ago, a 13 year old makes online threats about a school shooting. FBI goes to his house, talks to him and the dad.\n\nA year later, now 14, the kid takes his dads gun to school and kills 4 people - 2 teens, two teachers\n\nWhat the hell are we doing?\n\nhttps://t.co/rXbRGsZ3wJ"
+        },
+        "threat_info": {
+            "threat_type": "Insider Threat",
+            "category": "Insider Threats",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831131671124402524",
+        "created_at": "Wed Sep 04 00:46:25 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/ImposeCost/status/1831131671124402524",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:10:33.100638"
+        },
+        "metadata": {
+            "author": "ImposeCost",
+            "author_profile": "https://x.com/ImposeCost",
+            "tags": []
+        },
+        "content": {
+            "title": "Twitter Hiring Security Engineers",
+            "summary": "Twitter is looking to hire security engineers and threat intelligence professionals.",
+            "keywords": [
+                "Twitter",
+                "security engineers",
+                "threat intelligence"
+            ],
+            "original_text": "Twitter is hiring security engineers and threat intelligence folks: https://t.co/h17ghmWtbd"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1829550899766653064",
+        "created_at": "Fri Aug 30 16:05:00 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/MsftSecIntel/status/1829550899766653064",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:11:34.336042"
+        },
+        "metadata": {
+            "author": "MsftSecIntel",
+            "author_profile": "https://x.com/MsftSecIntel",
+            "tags": []
+        },
+        "content": {
+            "title": "North Korean Threat Actor Exploiting Zero-Day Vulnerability",
+            "summary": "Microsoft identified a North Korean threat actor exploiting a zero-day vulnerability in Chromium (CVE-2024-7971) to gain remote code execution. This activity is attributed to Citrine Sleet.",
+            "keywords": [
+                "North Korean",
+                "zero-day vulnerability",
+                "CVE-2024-7971",
+                "remote code execution",
+                "Citrine Sleet"
+            ],
+            "original_text": "Microsoft identified a North Korean threat actor exploiting a zero-day vulnerability in Chromium (CVE-2024-7971) to gain remote code execution. Our assessment of ongoing analysis and observed infrastructure attributes this activity to Citrine Sleet. https://t.co/ITqOQpWn2v"
+        },
+        "threat_info": {
+            "threat_type": "Zero-Day Exploit",
+            "category": "Exploits",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1828849570585161994",
+        "created_at": "Wed Aug 28 17:38:10 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/TheInsiderPaper/status/1828849570585161994",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:12:36.165214"
+        },
+        "metadata": {
+            "author": "TheInsiderPaper",
+            "author_profile": "https://x.com/TheInsiderPaper",
+            "tags": [
+                "Microsoft",
+                "Peach Sandstorm",
+                "Tickler",
+                "malware",
+                "remote access",
+                "social engineering",
+                "password spraying"
+            ]
+        },
+        "content": {
+            "title": "Microsoft Threat Intelligence on Iranian State-Sponsored Threat Actor",
+            "summary": "Microsoft Threat Intelligence reports that the Iranian state-sponsored group Peach Sandstorm has developed a custom malware named 'Tickler' that allows attackers to establish remote access into victim networks. The malware is deployed after gaining initial access through password spraying or social engineering, targeting sectors such as satellite, communications equipment, and oil and gas, as well as federal and state government entities in the U.S. and UAE.",
+            "keywords": [
+                "malware",
+                "remote access",
+                "Peach Sandstorm",
+                "Tickler",
+                "social engineering",
+                "password spraying"
+            ],
+            "original_text": "JUST IN - Microsoft Threat Intelligence says Iranian state-sponsored threat actor Peach Sandstorm has developed custom malware that attackers can use to establish remote access into victim networks. The backdoor, which Microsoft named \u201cTickler\u201d for some reason, infects a target after the hacking group gains initial access via password spraying or social engineering. Beginning in April and as recently as July, the researchers observed Peach Sandstorm deploying the backdoor against victims in sectors including satellite, communications equipment, and oil and gas. Microsoft also says that the group has used the malware to target federal and state government entities in the United States and the United Arab Emirates. - WIRED"
+        },
+        "threat_info": {
+            "threat_type": "Trojan",
+            "category": "Malware",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1828812282601656719",
+        "created_at": "Wed Aug 28 15:10:00 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/MsftSecIntel/status/1828812282601656719",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:13:38.023962"
+        },
+        "metadata": {
+            "author": "MsftSecIntel",
+            "author_profile": "https://x.com/MsftSecIntel",
+            "tags": []
+        },
+        "content": {
+            "title": "Microsoft Observes Iranian State-Sponsored Threat Actor Deploying New Backdoor",
+            "summary": "Microsoft has detected the Iranian state-sponsored threat actor Peach Sandstorm using a new multi-stage backdoor called Tickler in attacks targeting various sectors in the US and UAE.",
+            "keywords": [
+                "Peach Sandstorm",
+                "Tickler",
+                "backdoor",
+                "Iranian state-sponsored",
+                "cyber attacks",
+                "US",
+                "UAE"
+            ],
+            "original_text": "Microsoft observed Iranian state-sponsored threat actor Peach Sandstorm deploying a new custom multi-stage backdoor named Tickler in attacks against multiple sectors in the United States and the United Arab Emirates. https://t.co/w6FSOFVkdc"
+        },
+        "threat_info": {
+            "threat_type": "Trojan",
+            "category": "Malware",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1828560496330764507",
+        "created_at": "Tue Aug 27 22:29:29 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/LucasADWebber/status/1828560496330764507",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:14:39.996989"
+        },
+        "metadata": {
+            "author": "LucasADWebber",
+            "author_profile": "https://x.com/LucasADWebber",
+            "tags": []
+        },
+        "content": {
+            "title": "Joined Tech vs Terrorism",
+            "summary": "Announcement of joining Tech vs Terrorism as a Senior Threat Intelligence Analyst.",
+            "keywords": [
+                "Tech vs Terrorism",
+                "Senior Threat Intelligence Analyst"
+            ],
+            "original_text": "Excited to announced I have joined @techvsterrorism as Senior Threat Intelligence Analyst"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1828124942615167018",
+        "created_at": "Mon Aug 26 17:38:45 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/timxdesign/status/1828124942615167018",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:15:40.361994"
+        },
+        "metadata": {
+            "author": "timxdesign",
+            "author_profile": "https://x.com/timxdesign",
+            "tags": []
+        },
+        "content": {
+            "title": "Threat Intelligence Platform Hero Section",
+            "summary": "A simple dark-themed hero section designed for a Threat Intelligence Platform.",
+            "keywords": [
+                "dark-themed",
+                "hero section",
+                "Threat Intelligence Platform"
+            ],
+            "original_text": "I design a simple dark-themed hero section for a Threat Intelligence Platform\n\nIcon Credit: Isocons by @leyeConnect @meandchimso https://t.co/srXLIw5Flp"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1827959099449037192",
+        "created_at": "Mon Aug 26 06:39:45 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/NewsBFM/status/1827959099449037192",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:16:41.714429"
+        },
+        "metadata": {
+            "author": "NewsBFM",
+            "author_profile": "https://x.com/NewsBFM",
+            "tags": [
+                "RansomHub",
+                "Prasarana Malaysia Berhad",
+                "ransomware"
+            ]
+        },
+        "content": {
+            "title": "Prasarana Malaysia Berhad Victim of RansomHub Ransomware",
+            "summary": "Prasarana Malaysia Berhad has reportedly fallen victim to RansomHub ransomware, with the group claiming to have obtained 316 GB of data and plans to publish it soon.",
+            "keywords": [
+                "RansomHub",
+                "ransomware",
+                "data breach"
+            ],
+            "original_text": "Prasarana Malaysia Berhad has reportedly fallen victim to RansomHub ransomware.\n\nAccording to threat intelligence platform FalcomFeeds, the group claims to have obtained 316 GB of Prasarana's data and plans to publish it within the next 6 to 7 days. https://t.co/VzspOkfpww"
+        },
+        "threat_info": {
+            "threat_type": "Ransomware",
+            "category": "Malware",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1825217867299594719",
+        "created_at": "Sun Aug 18 17:07:05 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/chisom_nworgu/status/1825217867299594719",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:17:43.376438"
+        },
+        "metadata": {
+            "author": "chisom_nworgu",
+            "author_profile": "https://x.com/chisom_nworgu",
+            "tags": []
+        },
+        "content": {
+            "title": "Cybersecurity Experience Wrap-Up",
+            "summary": "3 months of intensive hands-on experience in different domains of cybersecurity including Threat intelligence, Cloud Security, GRC, Human Factor, Penetration Testing, and Security Operations.",
+            "keywords": [
+                "cybersecurity",
+                "threat intelligence",
+                "cloud security",
+                "GRC",
+                "human factor",
+                "penetration testing",
+                "security operations"
+            ],
+            "original_text": "It's a wrap\ud83e\udd73\n3 months of intensive hands-on experience in different domains of cybersecurity\nThreat intelligence, Cloud Security, GRC, Human Factor, Penetration Testing, and Security Operations.\nThank you @Cyblackorg \n@ireteeh \n@_aligorithm \n@judeosamor \n@the_omotola \n@Xymbiz https://t.co/7ieiuyMmYi"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1825204714297758162",
+        "created_at": "Sun Aug 18 16:14:49 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/segoslavia/status/1825204714297758162",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:18:44.917350"
+        },
+        "metadata": {
+            "author": "segoslavia",
+            "author_profile": "https://x.com/segoslavia",
+            "tags": []
+        },
+        "content": {
+            "title": "",
+            "summary": "14 weeks of hands on experience across 6 different sprints covering Threat intelligence, Cloud security using Microsoft Azure, GRC, Human Factors in Cybersecurity, Ethical Hacking and Security Operations at @Cyblackorg",
+            "keywords": [],
+            "original_text": "Whew\u2026 What a run!!!\n\n14 weeks of hands on experience across 6 different sprints covering Threat intelligence, Cloud security using Microsoft Azure, GRC, Human Factors in Cybersecurity, Ethical Hacking and Security Operations at @Cyblackorg \n\nBig thank you to the founders and  facilitators of the internship\n@ireteeh \n@_aligorithm \n@judeosamor \n@Xymbiz \n@the_omotola \n@onyekachi_s_o_a \n@damnsec1 \n@dami_kanye \n@CyberRacheal \n\nDouble Twale to our team mentors @Moo_Tun_Yeke and @zainab_cyberdev \ud83d\ude4c\ud83c\udffd\ud83d\ude4c\ud83c\udffd\n\nMy super team members @StephenO411 @Gbengah @cyberking_1 @its_eniola @OyinA7 @VivEngr you made the internship a thrilling experience!!\ud83e\udee1\ud83e\udee1"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1825175633204330641",
+        "created_at": "Sun Aug 18 14:19:15 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/cyberking_1/status/1825175633204330641",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:19:47.217169"
+        },
+        "metadata": {
+            "author": "cyberking_1",
+            "author_profile": "https://x.com/cyberking_1",
+            "tags": []
+        },
+        "content": {
+            "title": "Internship Graduation at Cyblackorg",
+            "summary": "A celebration of 63 interns graduating, highlighting their journey in learning and development in various security-related tasks.",
+            "keywords": [
+                "internship",
+                "graduation",
+                "Cyblackorg",
+                "Threat Intelligence",
+                "Security Operations",
+                "teamwork",
+                "presentation"
+            ],
+            "original_text": "I'm excited to be one of the 63 interns graduating today from @Cyblackorg.\nIt's been a great journey of continuous learning and development.\nFrom carrying out tasks on Threat Intelligence down to Security Operations to working in a team to presenting to board members."
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1824090363285450863",
+        "created_at": "Thu Aug 15 14:26:47 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/colinmochrie/status/1824090363285450863",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:20:47.694647"
+        },
+        "metadata": {
+            "author": "colinmochrie",
+            "author_profile": "https://x.com/colinmochrie",
+            "tags": []
+        },
+        "content": {
+            "title": "Intelligence Change as a Threat",
+            "summary": "The passage discusses the dangers of climate change and mentions intelligence change as a potential threat.",
+            "keywords": [
+                "climate change",
+                "intelligence change",
+                "threat"
+            ],
+            "original_text": "I know climate change is a danger to the world we live in. Also a threat? Intelligence change."
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "medium"
+        }
+    },
+    {
+        "id": "1823064562112880715",
+        "created_at": "Mon Aug 12 18:30:37 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/sherrod_im/status/1823064562112880715",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:21:49.165975"
+        },
+        "metadata": {
+            "author": "sherrod_im",
+            "author_profile": "https://x.com/sherrod_im",
+            "tags": []
+        },
+        "content": {
+            "title": "",
+            "summary": "Life in threat intelligence involves continuous communication, often starting with 'FYSA' (For Your Situational Awareness).",
+            "keywords": [],
+            "original_text": "I feel like life in threat intelligence is just a never ending series of messages that start \"FYSA\""
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1821877849634029735",
+        "created_at": "Fri Aug 09 11:55:02 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/HenMazzig/status/1821877849634029735",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:22:50.421717"
+        },
+        "metadata": {
+            "author": "HenMazzig",
+            "author_profile": "https://x.com/HenMazzig",
+            "tags": [
+                "Iran",
+                "2024 US presidential election",
+                "cybersecurity",
+                "spear phishing",
+                "election integrity"
+            ]
+        },
+        "content": {
+            "title": "Iran's Influence on 2024 US Presidential Election",
+            "summary": "A new Microsoft Threat Intelligence Report highlights a significant increase in Iran's efforts to influence the 2024 US presidential election through various cyber activities.",
+            "keywords": [
+                "Iran",
+                "2024 US presidential election",
+                "spear phishing",
+                "election integrity",
+                "cyber activities"
+            ],
+            "original_text": "A new Microsoft Threat Intelligence Report released today highlights a significant increase in The Islamic Republic of Iran's efforts to influence the 2024 US presidential election. \n\nMultiple Iranian groups, some linked to the Islamic Revolutionary Guard Corps, have escalated activities aimed at swaying voters, particularly in swing states, and undermining election integrity. \n\nThese activities include launching covert news sites targeting different political spectrums, setting up potential operations to incite violence or chaos, spear phishing political figures, and compromising government accounts."
+        },
+        "threat_info": {
+            "threat_type": "Spear Phishing",
+            "category": "Social Engineering",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1821760817592758754",
+        "created_at": "Fri Aug 09 04:10:00 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/MsftSecIntel/status/1821760817592758754",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:23:54.105245"
+        },
+        "metadata": {
+            "author": "MsftSecIntel",
+            "author_profile": "https://x.com/MsftSecIntel",
+            "tags": []
+        },
+        "content": {
+            "title": "Iranian Influence Operations",
+            "summary": "The Microsoft Threat Analysis Center (MTAC) shares intelligence about Iranian actors laying the groundwork for influence operations aimed at US audiences and potentially seeking to impact the 2024 US presidential election.",
+            "keywords": [
+                "Iranian actors",
+                "influence operations",
+                "US audiences",
+                "2024 US presidential election"
+            ],
+            "original_text": "The Microsoft Threat Analysis Center (MTAC) shares intelligence about Iranian actors laying the groundwork for influence operations aimed at US audiences and potentially seeking to impact the 2024 US presidential election: https://t.co/NHJo938Xjh"
+        },
+        "threat_info": {
+            "threat_type": "Social Engineering",
+            "category": "Social Engineering",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1820935281949790548",
+        "created_at": "Tue Aug 06 21:29:37 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/NicoleBeckwith/status/1820935281949790548",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:24:53.880719"
+        },
+        "metadata": {
+            "author": "NicoleBeckwith",
+            "author_profile": "https://x.com/NicoleBeckwith",
+            "tags": []
+        },
+        "content": {
+            "title": "Launch of Cyber Threat Intelligence Capability Maturity Model (CTI-CMM)",
+            "summary": "A new cyber threat intelligence capability maturity model has been launched by a community of CTI professionals, aimed at enhancing the future of CTI within cybersecurity teams. The resource is available for free download.",
+            "keywords": [
+                "cyber threat intelligence",
+                "CTI-CMM",
+                "cybersecurity",
+                "free resource"
+            ],
+            "original_text": "Yesterday myself and a dedicated community of CTI professionals from around the globe launched the new cyber threat intelligence capability maturity model (CTI-CMM). This is truly a labor of love from us because we care about the future of CTI as an anchor inside cybersecurity teams. This free resource is open for everyone at https://t.co/bv580R9npC where you can download it.\n\nThe individuals called out in the document gave countless hours to help make CTI more accessible and I had the honor of working with and getting to know more about. Go check it out and go follow @CTIcmm for content updates and releases."
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1817956927000682955",
+        "created_at": "Mon Jul 29 16:14:42 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/MsftSecIntel/status/1817956927000682955",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:25:55.927836"
+        },
+        "metadata": {
+            "author": "MsftSecIntel",
+            "author_profile": "https://x.com/MsftSecIntel",
+            "tags": [
+                "CVE-2024-37085",
+                "ESXi",
+                "ransomware",
+                "vulnerability"
+            ]
+        },
+        "content": {
+            "title": "Vulnerability in ESXi Hypervisors",
+            "summary": "Microsoft has uncovered a vulnerability in ESXi hypervisors, identified as CVE-2024-37085, being exploited by threat actors to obtain full administrative permissions on domain-joined ESXi hypervisors and encrypt critical servers in ransomware attacks.",
+            "keywords": [
+                "CVE-2024-37085",
+                "ESXi",
+                "ransomware",
+                "vulnerability"
+            ],
+            "original_text": "Microsoft has uncovered a vulnerability in ESXi hypervisors, identified as CVE-2024-37085, being exploited by threat actors to obtain full administrative permissions on domain-joined ESXi hypervisors and encrypt critical servers in ransomware attacks. https://t.co/7NUvHGrzXM"
+        },
+        "threat_info": {
+            "threat_type": "Ransomware",
+            "category": "Malware",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1814306099518165271",
+        "created_at": "Fri Jul 19 14:27:36 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/8traq_truth/status/1814306099518165271",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:26:56.715955"
+        },
+        "metadata": {
+            "author": "8traq_truth",
+            "author_profile": "https://x.com/8traq_truth",
+            "tags": []
+        },
+        "content": {
+            "title": "CrowdStrike and Cyber Threats",
+            "summary": "CrowdStrike provides advanced endpoint security and threat intelligence services to Microsoft, helping to protect against cyber threats and enhance overall security posture.",
+            "keywords": [
+                "CrowdStrike",
+                "endpoint security",
+                "threat intelligence",
+                "Microsoft",
+                "cyber threats",
+                "security posture"
+            ],
+            "original_text": "Was this a black hat op to create chaos, or was Crowdstrike just neutered to prevent a near-future attack?\n\n#CrowdStrike provides advanced endpoint security and threat intelligence services to Microsoft, helping to protect against cyber threats and enhance overall security posture.\n@ItsJuliansRum @Jordan_Sather_ @prayingmedic"
+        },
+        "threat_info": {
+            "threat_type": "Other",
+            "category": "Other",
+            "severity": "low"
+        }
+    },
+    {
+        "id": "1814133276010770905",
+        "created_at": "Fri Jul 19 03:00:52 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/vxunderground/status/1814133276010770905",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:28:07.349175"
+        },
+        "metadata": {
+            "author": "vxunderground",
+            "author_profile": "https://x.com/vxunderground",
+            "tags": [
+                "Ransomware",
+                "Babuk"
+            ]
+        },
+        "content": {
+            "title": "Warning Against Using Babuk Ransomware",
+            "summary": "The post advises against using the Babuk ransomware builder and source code due to its unreliability in decrypting files and potential for data corruption.",
+            "keywords": [
+                "Babuk",
+                "ransomware",
+                "data corruption",
+                "decryption failure"
+            ],
+            "original_text": "This post is going to be controversial. But we believe it is necessary. Threat Intelligence nerds, Blue Team nerds, and Law Enforcement nerds following us on sock accounts \u2013 don't have a conniption.\n\nDear Threat Actor(s) who contact us,\n\nWe advise you do NOT use the leaked Babuk builder and source code. Babuk is notorious for failing to decrypt files (especially large files), and corrupting data. If you (or your group) decide to do ransomware ... for the sake of literally everybody involved (you and/or your group, the victim, Threat Intelligence, Digital Forensic & Incident Response firms, Law Enforcement, etc) DO NOT USE BABUK. Don't go anywhere near Babuk. If someone recommends Babuk, slap them around with a large trout.\n\nThanks,"
+        },
+        "threat_info": {
+            "threat_type": "Ransomware",
+            "category": "Malware",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1813279434394509508",
+        "created_at": "Tue Jul 16 18:28:00 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/DiligentDenizen/status/1813279434394509508",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:28:59.844602"
+        },
+        "metadata": {
+            "author": "DiligentDenizen",
+            "author_profile": "https://x.com/DiligentDenizen",
+            "tags": []
+        },
+        "content": {
+            "title": "Trump's Assassination Attempt and Iranian Threat",
+            "summary": "Secret Service detail had been ramped up due to intelligence of an Iranian threat before Trump's assassination attempt.",
+            "keywords": [
+                "Trump",
+                "assassination attempt",
+                "Secret Service",
+                "Iranian threat",
+                "intelligence"
+            ],
+            "original_text": "\ud83d\udea8\u2014 It is now being reported that Secret Service detail had ALREADY been ramped up in the weeks before Trump's assassination attempt due to intelligence of an Iranian threat\n\nThere isn't a clear link between the shooting suspect and the previous threat intelligence as of yet.\n\nSo they were already on high alert, and it STILL happened, \ud83d\ude33"
+        },
+        "threat_info": {
+            "threat_type": "Advanced Persistent Threat (APT)",
+            "category": "Insider Threats",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831471082072686857",
+        "created_at": "Wed Sep 04 23:15:07 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/nbc4i/status/1831471082072686857",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:30:01.402537"
+        },
+        "metadata": {
+            "author": "nbc4i",
+            "author_profile": "https://x.com/nbc4i",
+            "tags": []
+        },
+        "content": {
+            "title": "Data Leak Warning",
+            "summary": "Goodwolf attempted to alert the city about a severe data leak before it was reported by NBC4.",
+            "keywords": [
+                "data leak",
+                "warning",
+                "Goodwolf",
+                "NBC4"
+            ],
+            "original_text": "Before Goodwolf and NBC4 broke the news of just how severe the data leak was, he tried to warn the city the previous day.\nLISTEN: https://t.co/jfbxyD1WKM https://t.co/DWhr1ZevB7"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1831135390352224352",
+        "created_at": "Wed Sep 04 01:01:12 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/YourAnonNews/status/1831135390352224352",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:31:02.861776"
+        },
+        "metadata": {
+            "author": "YourAnonNews",
+            "author_profile": "https://x.com/YourAnonNews",
+            "tags": []
+        },
+        "content": {
+            "title": "Russia Data Leak via Ukraine Kursk Invasion",
+            "summary": "The data leak highlights vulnerabilities in Russia's operations during the Ukraine invasion, suggesting a potential collapse of the Russian 'empire'.",
+            "keywords": [
+                "Russia",
+                "data leak",
+                "Ukraine",
+                "Kursk invasion",
+                "collapse"
+            ],
+            "original_text": "Russia data leak via Ukraine Kursk invasion shows the Russian 'empire' is on the brink of collapse."
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1830980750159823351",
+        "created_at": "Tue Sep 03 14:46:43 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/ArturRehi/status/1830980750159823351",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:32:04.180787"
+        },
+        "metadata": {
+            "author": "ArturRehi",
+            "author_profile": "https://x.com/ArturRehi",
+            "tags": []
+        },
+        "content": {
+            "title": "FSB Data Leak",
+            "summary": "The FSB has allowed the largest data leak, including electronic documents published by 'Important Stories' and 'Ukrainian Truth', along with documentation of all Russian structures in the Kursk region.",
+            "keywords": [
+                "FSB",
+                "data leak",
+                "Russian structures",
+                "Kursk region",
+                "Ukrainian Truth"
+            ],
+            "original_text": "The FSB has allowed the largest data leak. It's not just about the electronic documents that were published by \"Important Stories\" and \"Ukrainian Truth\", but the Ukrainian side has also gotten its hands on the documentation of all Russian structures in the Kursk region.\n1/13 https://t.co/jnV5kilotg"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1829800766925644066",
+        "created_at": "Sat Aug 31 08:37:53 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/BeattieDoug/status/1829800766925644066",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:33:05.916014"
+        },
+        "metadata": {
+            "author": "BeattieDoug",
+            "author_profile": "https://x.com/BeattieDoug",
+            "tags": []
+        },
+        "content": {
+            "title": "Another data leak",
+            "summary": "Concerns about the lack of oversight and funding in the police force, along with inadequate regulation for injured officers.",
+            "keywords": [
+                "data leak",
+                "police",
+                "underfunded",
+                "regulation",
+                "injured officers"
+            ],
+            "original_text": "Another data leak. \n\nNo Police Ombudsman in position, no review of the Policing Board, police underfunded, regulation for injured officers not fit for purpose.\u2026.. \u2066@Justice_NI\u2069 failing to get a grip of this.  https://t.co/fBTrun15qt"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1829526603594129681",
+        "created_at": "Fri Aug 30 14:28:27 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/DC_DeWitt/status/1829526603594129681",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:34:07.461549"
+        },
+        "metadata": {
+            "author": "DC_DeWitt",
+            "author_profile": "https://x.com/DC_DeWitt",
+            "tags": []
+        },
+        "content": {
+            "title": "Columbus Data Leak Whistleblower",
+            "summary": "A whistleblower revealed that the city of Columbus was not transparent about a data leak, demonstrating that the leaked data was accessible on the dark web. The city is now pursuing legal action against the whistleblower.",
+            "keywords": [
+                "Columbus",
+                "data leak",
+                "whistleblower",
+                "dark web",
+                "legal action"
+            ],
+            "original_text": "This is screwed up. A whistleblower showed the city of Columbus wasn't being honest about the extent of the data leak, and to prove it, he showed reporters how anybody could access all that data on the dark web, and now the city is going after him legally?\nhttps://t.co/qSpvBHyolE"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1829202532033343567",
+        "created_at": "Thu Aug 29 17:00:43 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/nbc4i/status/1829202532033343567",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:35:08.927961"
+        },
+        "metadata": {
+            "author": "nbc4i",
+            "author_profile": "https://x.com/nbc4i",
+            "tags": []
+        },
+        "content": {
+            "title": "Columbus Data Leak Legal Case",
+            "summary": "A cybersecurity expert has provided evidence that the Columbus data leak's damage is more significant than Mayor Andrew Ginther's claims. The expert is now facing a legal case from the city.",
+            "keywords": [
+                "cybersecurity",
+                "data leak",
+                "legal case",
+                "Columbus",
+                "Mayor Andrew Ginther"
+            ],
+            "original_text": "The cybersecurity expert that came forward with evidence that the Columbus data leak's damage went far beyond Mayor Andrew Ginther's claims there was nothing to worry about, is now facing a legal case from the city. https://t.co/vJjk30suFi https://t.co/g6VxoTvZiC"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1826072786273722492",
+        "created_at": "Wed Aug 21 01:44:13 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/wikileaks/status/1826072786273722492",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:36:11.861393"
+        },
+        "metadata": {
+            "author": "wikileaks",
+            "author_profile": "https://x.com/wikileaks",
+            "tags": []
+        },
+        "content": {
+            "title": "Darktrace flashback to 2019",
+            "summary": "The son of Julian Assange\u2019s senior judge is linked to an anti-data leak company created by the UK intelligence establishment and staffed by officials recruited from US intelligence agencies.",
+            "keywords": [
+                "Darktrace",
+                "Julian Assange",
+                "anti-data leak",
+                "UK intelligence",
+                "US intelligence"
+            ],
+            "original_text": "Darktrace flashback to 2019: The son of Julian Assange\u2019s senior judge is linked to an anti-data leak  company created by the UK intelligence establishment and staffed by officials recruited from US intelligence agencies -\n\nhttps://t.co/diwPRccxhD"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1824443280257585460",
+        "created_at": "Fri Aug 16 13:49:09 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/KTLA/status/1824443280257585460",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:37:12.522696"
+        },
+        "metadata": {
+            "author": "KTLA",
+            "author_profile": "https://x.com/KTLA",
+            "tags": []
+        },
+        "content": {
+            "title": "Data Leak Alert",
+            "summary": "Check if your Social Security Number (SSN) was exposed in a significant data leak.",
+            "keywords": [
+                "SSN",
+                "data leak",
+                "exposed"
+            ],
+            "original_text": "ICYMI: Check now: Was your SSN exposed in a huge data leak? https://t.co/t2LkSbBVkJ"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1824443246665163029",
+        "created_at": "Fri Aug 16 13:49:01 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/ambermac/status/1824443246665163029",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:38:13.849899"
+        },
+        "metadata": {
+            "author": "ambermac",
+            "author_profile": "https://x.com/ambermac",
+            "tags": []
+        },
+        "content": {
+            "title": "Massive Data Leak of 2.7B Records",
+            "summary": "A massive data leak of approximately 2.7 billion records may include sensitive personal data for individuals in the US, UK, and Canada, including social security numbers. The leak is said to have originated from a company known as National Public Data, which collects and sells personal data.",
+            "keywords": [
+                "data leak",
+                "sensitive personal data",
+                "social security numbers",
+                "National Public Data"
+            ],
+            "original_text": "\"Massive data leak of ~2.7B records may include sensitive personal data for every person in the US, UK &amp; Canada\u2026 includes social security numbers\u2026 said to have come from a company known as National Public Data, which collects and sells personal data\u2026\" https://t.co/LYujiCbcYT"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1824148861943943304",
+        "created_at": "Thu Aug 15 18:19:14 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/KTLA/status/1824148861943943304",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:39:15.969278"
+        },
+        "metadata": {
+            "author": "KTLA",
+            "author_profile": "https://x.com/KTLA",
+            "tags": []
+        },
+        "content": {
+            "title": "Check now: Was your SSN exposed in huge data leak?",
+            "summary": "KTLA's @richontech shows us how to search for your name and info.",
+            "keywords": [
+                "SSN",
+                "data leak",
+                "search",
+                "info"
+            ],
+            "original_text": "Check now: Was your SSN exposed in huge data leak? KTLA's @richontech shows us how to search for your name and info. https://t.co/t2LkSbBVkJ"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1824043127780319301",
+        "created_at": "Thu Aug 15 11:19:05 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/domenicadelia22/status/1824043127780319301",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:40:16.542216"
+        },
+        "metadata": {
+            "author": "domenicadelia22",
+            "author_profile": "https://x.com/domenicadelia22",
+            "tags": []
+        },
+        "content": {
+            "title": "Massive Data Breach Exposes 2.7 Billion Records",
+            "summary": "A hacking group accessed 2.7 billion records, including Social Security numbers and other sensitive data, marking one of the largest data leaks in history.",
+            "keywords": [
+                "data breach",
+                "hacking group",
+                "sensitive data",
+                "Social Security numbers",
+                "records leak"
+            ],
+            "original_text": "There\u2019s a new threat for all of us, a hacking group got access to 2.7 billion records taken. This happened 4mos ago, we\u2019re just hearing about it now. The breach includes Social Security numbers &amp; other sensitive data. This is said to be one of the largest data leak in history! \ud83d\ude33"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1823879947129176387",
+        "created_at": "Thu Aug 15 00:30:40 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/NationwideRadio/status/1823879947129176387",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:41:18.366473"
+        },
+        "metadata": {
+            "author": "NationwideRadio",
+            "author_profile": "https://x.com/NationwideRadio",
+            "tags": []
+        },
+        "content": {
+            "title": "Data Leak Investigation",
+            "summary": "The Police High Command is investigating a data leak that exposed intelligence related to the Cherry Tree Lane Massacre probe.",
+            "keywords": [
+                "data leak",
+                "investigation",
+                "intelligence",
+                "Cherry Tree Lane Massacre"
+            ],
+            "original_text": "The Police High Command has launched a probe into a data leak, which resulted in intelligence concerning the probe into the Cherry Tree Lane Massacre being placed in the public domain.\n\nhttps://t.co/RHkjCrIynn https://t.co/1MLyMCdjsy"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1823837688145043787",
+        "created_at": "Wed Aug 14 21:42:44 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/MarioNawfal/status/1823837688145043787",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:42:21.433230"
+        },
+        "metadata": {
+            "author": "MarioNawfal",
+            "author_profile": "https://x.com/MarioNawfal",
+            "tags": [
+                "data breach",
+                "hacking",
+                "cybersecurity"
+            ]
+        },
+        "content": {
+            "title": "2.7 BILLION PEOPLE HACKED: THE ELUSIVE CULPRIT BEHIND AMERICA'S LARGEST DATA LEAK",
+            "summary": "A massive data leak, potentially affecting billions of people, has thrust the hacker known as 'Fenice' into the spotlight. Fenice allegedly posted 2.7 billion personal records on the Breached hacking forum, claiming they came from National Public Data. However, the true identity of the culprit remains shrouded in mystery. Fenice attributes the theft to another hacker called 'SXUL', while earlier reports linked the breach to a group named USDoD. In April, USDoD reportedly offered the stolen database for sale on the dark web for $3.5 million. This conflicting information has sparked intense speculation in the cybersecurity community. Adding to the intrigue, data expert Troy Hunt notes peculiarities in the leaked information, suggesting the full scope and impact of the breach may be unclear.",
+            "keywords": [
+                "data leak",
+                "Fenice",
+                "SXUL",
+                "USDoD",
+                "dark web",
+                "cybersecurity"
+            ],
+            "original_text": "\ud83d\udea8\ud83c\uddfa\ud83c\uddf82.7 BILLION PEOPLE HACKED: THE ELUSIVE CULPRIT BEHIND AMERICA'S LARGEST DATA LEAK\n\nA massive data leak, potentially affecting billions of people, has thrust the hacker known as \"Fenice\" into the spotlight. \n\nFenice allegedly posted 2.7 billion personal records on the Breached hacking forum, claiming they came from National Public Data.\n\nHowever, the true identity of the culprit remains shrouded in mystery. \n\nFenice attributes the theft to another hacker called \"SXUL\", while earlier reports linked the breach to a group named USDoD. \n\nIn April, USDoD reportedly offered the stolen database for sale on the dark web for $3.5 million. \n\nThis conflicting information has sparked intense speculation in the cybersecurity community.\n\nAdding to the intrigue, data expert Troy Hunt notes peculiarities in the leaked information, suggesting the full scope and impact of the breach may be unclear. \n\nSource: The Verge, BleepingComputer, LA Times"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1823335971582075339",
+        "created_at": "Tue Aug 13 12:29:06 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/9to5mac/status/1823335971582075339",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:43:22.058493"
+        },
+        "metadata": {
+            "author": "9to5mac",
+            "author_profile": "https://x.com/9to5mac",
+            "tags": []
+        },
+        "content": {
+            "title": "Massive Data Leak",
+            "summary": "A massive data leak may include the personal data of every person in the US, UK, and Canada.",
+            "keywords": [
+                "data leak",
+                "personal data",
+                "US",
+                "UK",
+                "Canada"
+            ],
+            "original_text": "Massive data leak may include the personal data of every person in the US, UK, and Canada https://t.co/OFpxc6r0SF by @benlovejoy"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1820892378896449612",
+        "created_at": "Tue Aug 06 18:39:08 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/H4ckManac/status/1820892378896449612",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:44:26.873076"
+        },
+        "metadata": {
+            "author": "H4ckManac",
+            "author_profile": "https://x.com/H4ckManac",
+            "tags": [
+                "Data Leak",
+                "Cyber Attack",
+                "Data Breach"
+            ]
+        },
+        "content": {
+            "title": "Major Data Leak Alert",
+            "summary": "National Public Data, a criminal records and background check service, was targeted by cybercriminals, leading to the exposure of 2.9 billion records, including Social Security Numbers.",
+            "keywords": [
+                "Data Leak",
+                "Cyber Attack",
+                "Data Breach",
+                "National Public Data",
+                "SSNs",
+                "Cybersecurity"
+            ],
+            "original_text": "\ud83d\udea8\ud83d\udea8\ud83d\udea8Major #DataLeak Alert \ud83d\udea8\ud83d\udea8\ud83d\udea8\n\nNational Public Data - 2.9 Billion Records, Including SSNs, Reportedly Exposed\n\nNational Public Data, a criminal records and background check service owned by Jerico Pictures Inc., was targeted last April when the cybercriminal group USDoD listed 2.9 billion records for sale for $3.5 million. These records were initially exfiltrated by the threat actor SXUL.\n\nToday, a new threat actor calling themselves \"Fenice,\" allegedly collaborating with USDoD, claims to have leaked these records.\n\nThe leaked information includes personal details such as full names, physical addresses, phone numbers, and critically, Social Security Numbers (SSNs) in plain text.\n\nSome affected users are already taking to Reddit to report the misuse of their Social Security Numbers (SSNs).\n\nIf confirmed, this data breach at National Public Data could be one of the largest and most significant cybersecurity incidents in recent years.\n\n#CyberAttack #DataBreach #CyberSecurity #Hack"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1816383519628632381",
+        "created_at": "Thu Jul 25 08:02:32 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/Maga4liberty/status/1816383519628632381",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:45:24.724996"
+        },
+        "metadata": {
+            "author": "Maga4liberty",
+            "author_profile": "https://x.com/Maga4liberty",
+            "tags": []
+        },
+        "content": {
+            "title": "Trump Shooter's Secret Visits to DC Exposed in Data Leak!",
+            "summary": "",
+            "keywords": [],
+            "original_text": "Trump Shooter's Secret Visits to DC Exposed in Data Leak! https://t.co/SwyavaOfaX"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1814312525531394114",
+        "created_at": "Fri Jul 19 14:53:09 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/vxunderground/status/1814312525531394114",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:46:26.004426"
+        },
+        "metadata": {
+            "author": "vxunderground",
+            "author_profile": "https://x.com/vxunderground",
+            "tags": []
+        },
+        "content": {
+            "title": "Major IT Outage Caused by Cybersecurity Company",
+            "summary": "A significant IT outage occurred, attributed to a major cybersecurity company, which was unexpected and unprecedented in scale.",
+            "keywords": [
+                "IT outage",
+                "cybersecurity",
+                "ransomware",
+                "data leak"
+            ],
+            "original_text": "We thought like, maybe a big ransomware incident, or a data leak. \n\nWe didn't expect arguably one of the largest IT outages in history caused by arguably one of the largest cybersecurity companies in history.\n\n\u00af\\_(\u30c4)_/\u00af https://t.co/5NGBMoYJGH"
+        },
+        "threat_info": {
+            "threat_type": "Ransomware",
+            "category": "Malware",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1813333419335749719",
+        "created_at": "Tue Jul 16 22:02:31 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/dcminx/status/1813333419335749719",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:47:27.602750"
+        },
+        "metadata": {
+            "author": "dcminx",
+            "author_profile": "https://x.com/dcminx",
+            "tags": []
+        },
+        "content": {
+            "title": "Trump Campaign Data Leak",
+            "summary": "Channel4 News investigation reveals a huge Trump campaign data leak, exposing how 3.5 million Black Americans were listed as \u2018Deterrence\u2019 - to try to stop them voting in 2016.",
+            "keywords": [
+                "Trump campaign",
+                "data leak",
+                "Cambridge Analytica",
+                "voting deterrence",
+                "Black Americans"
+            ],
+            "original_text": "@acnewsitics @SteB777 It gets worse.\n\n\ud83d\udca5Channel4 News investigation reveals a huge Trump campaign data leak, exposing how 3.5 million Black Americans were listed as \u2018Deterrence\u2019 - to try to stop them voting in 2016.\n\nPsyops with Cambridge Analytica data.\nhttps://t.co/Knzj6Kv9PM\nhttps://t.co/2jqWcYAHqA"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    },
+    {
+        "id": "1813205750048497727",
+        "created_at": "Tue Jul 16 13:35:13 +0000 2024",
+        "source": {
+            "name": "x",
+            "url": "https://x.com/H4ckManac/status/1813205750048497727",
+            "type": "tweet",
+            "scraped_at": "2024-09-06T02:48:29.117978"
+        },
+        "metadata": {
+            "author": "H4ckManac",
+            "author_profile": "https://x.com/H4ckManac",
+            "tags": [
+                "DataLeak",
+                "Trello"
+            ]
+        },
+        "content": {
+            "title": "Trello: 15,111,945 User Records Leaked (Again)",
+            "summary": "The same threat actor who on January 16th had put up for sale more than 15 million Trello user records, is now offering the data again and making it available for free. Compromised data: Email addresses, Names, Usernames",
+            "keywords": [
+                "Trello",
+                "Data Leak",
+                "User Records",
+                "Compromised Data"
+            ],
+            "original_text": "\u26a0\ufe0f#DataLeak - Trello\n\nTrello: 15,111,945 User Records Leaked (Again)\n\nThe same threat actor who on January 16th had put up for sale more than 15 million Trello user records, is now offering the data again and making it available for free.\n\nCompromised data: Email addresses, Names, Usernames\n\n#Trello"
+        },
+        "threat_info": {
+            "threat_type": "Data Breach",
+            "category": "Data Breaches",
+            "severity": "high"
+        }
+    }
+]

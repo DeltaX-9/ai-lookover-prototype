@@ -4,7 +4,7 @@ import os
 from datetime import datetime
 
 # Constants
-DATA_FILE_PATH = '../LLM/buffer1.json'
+DATA_FILE_PATH = 'buffer1.json'
 SEVERITY_COLORS = {
     'high': '#FFCCCB',  # Light red for high severity
     'medium': '#FFFACD',  # Light yellow for medium severity
@@ -90,9 +90,17 @@ def display_metric_card(entry):
 
     card_color = SEVERITY_COLORS.get(severity, '#FFFFFF')
 
-    # Use <a> tag to make the entire card clickable and open in a new tab
+    # Determine the redirection URL based on the severity
+    if severity == 'high':
+        redirect_url = f"http://localhost:8501/chat?q={title}"
+        target = "_self"
+    else:
+        redirect_url = source_url
+        target = "_blank"
+
+    # Use <a> tag to make the entire card clickable and open the correct page
     card_html = f"""
-    <a href="{source_url}" target="_blank" style="text-decoration: none; color: inherit;">
+    <a href="{redirect_url}" target="{target}" style="text-decoration: none; color: inherit;">
         <div class="metric-card" style="background-color: {card_color};">
             <div class="card-title">{title}</div>
             <div class="card-content">{summary}</div>
