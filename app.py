@@ -23,6 +23,7 @@ def logout():
     st.title("Log out")
     if st.button("Log out"):
         st.session_state.logged_in = False
+<<<<<<< HEAD
         st.experimental_user()
 
 
@@ -67,6 +68,9 @@ dashboard = st.Page(
 bugs = st.Page("routes/pages2.py", title="Bug reports", icon=":material/bug_report:")
 
 scrapper_page = st.Page("routes/scrapper_page.py", title="Scrapper", icon=":material/travel_explore:")
+=======
+        st.rerun()
+>>>>>>> 6db3fec26cf3a577250a832e2e616df3e7e00f3d
 
 if st.session_state.logged_in:
     pg = st.navigation(
