@@ -21,7 +21,7 @@ def logout():
     st.title("Log out")
     if st.button("Log out"):
         st.session_state.logged_in = False
-        st.experimental_rerun()
+        st.rerun()
 
 # Page navigation
 if st.session_state.logged_in:

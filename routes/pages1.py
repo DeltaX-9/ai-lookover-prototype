@@ -1,109 +1,141 @@
 import streamlit as st
 import json
 import os
-# E:/SIH-2024/ai-lookover-prototype/routes/data.json 
-import streamlit_shadcn_ui as ui
+from datetime import datetime
 
-# Add custom CSS for card styling and hover effects with fixed size
-def add_custom_css():
+# Constants
+DATA_FILE_PATH = '../LLM/buffer1.json'
+SEVERITY_COLORS = {
+    'high': '#FFCCCB',  # Light red for high severity
+    'medium': '#FFFACD',  # Light yellow for medium severity
+    'low': '#D9F0FF',  # Light cyan for low severity
+}
+
+def load_custom_css():
     st.markdown("""
-        <style>
-        /* Default card style */
-        .metric-card {
-            background-color: #F5F5F5;
-            border-radius: 10px;
-            padding: 20px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            margin-bottom: 10px;
-            # text-align: center;
-                transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border: 2px solid transparent; /* Default border color */
-            #height: 390px; /* Fixed card height */
-            display: flex;
-            flex-direction: column;
-         justify-content: space-between;
-        }
-       .metric-card:hover {
-            transform: scale(1.05);  /* Slightly enlarge the card */
-            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);  /* Make shadow more prominent */
-        }
-        /* High severity card - Red border */
-        .high-severity-card {
-            border: 2px solid red !important;
-        }
-
-        /* Title style */
-        .metric-card-title {
-            font-size: 18px;
-            color: black; 
-            margin-bottom: 10px;
-        }
-
-        /* Content style */
-        .metric-card-content {
-            font-size: 20px;
-                font-weight: bold;
-            margin-bottom: 10px;
-            color: black; 
-        }
-
-        /* Description style */
-        .metric-card-description {
-            font-size: 14px;
-            color: black; 
-        }
-        </style>
+    <style>
+    .metric-card {
+        background-color: #FFFFFF;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        margin-bottom: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 2px solid #E0E0E0;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        cursor: pointer;
+    }
+    .metric-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+    .card-title {
+        font-size: 18px;
+        font-weight: bold;
+        color: #333333;
+        margin-bottom: 10px;
+    }
+    .card-content {
+        font-size: 16px;
+        color: #555555;
+        margin-bottom: 15px;
+    }
+    .card-metadata {
+        font-size: 14px;
+        color: #777777;
+    }
+    .tag {
+        display: inline-block;
+        background-color: #E0E0E0;
+        padding: 2px 8px;
+        border-radius: 12px;
+        margin-right: 5px;
+        font-size: 12px;
+    }
+    .severity-indicator {
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+    </style>
     """, unsafe_allow_html=True)
 
-# Function to load data from JSON file
-def load_data():
-    if not os.path.isfile('E:/SIH-2024/ai-lookover-prototype/routes/data.json'):
-        st.error("Data file not found!")
+def load_data(file_path):
+    if not os.path.isfile(file_path):
+        st.error(f"Data file not found: {file_path}")
         return []
-    with open('E:/SIH-2024/ai-lookover-prototype/routes/data.json', 'r') as file:
-        return json.load(file)
+    try:
+        with open(file_path, 'r') as file:
+            return json.load(file)
+    except json.JSONDecodeError:
+        st.error("Error decoding JSON data. Please check the file format.")
+        return []
 
-# Function to display metric cards with data
+def format_date(date_string):
+    date_object = datetime.strptime(date_string, "%a %b %d %H:%M:%S %z %Y")
+    return date_object.strftime("%Y-%m-%d %H:%M:%S")
+
+def display_metric_card(entry):
+    title = entry['content'].get('title', 'No Title')
+    summary = entry['content'].get('summary', 'No Summary')
+    created_at = format_date(entry['created_at'])
+    author = entry['metadata'].get('author', 'Unknown')
+    source_name = entry['source'].get('name', 'Unknown')
+    source_url = entry['source'].get('url', '#')
+    threat_type = entry['threat_info'].get('threat_type', 'Unknown')
+    category = entry['threat_info'].get('category', 'Unknown')
+    severity = entry['threat_info'].get('severity', 'low').lower()
+    keywords = ', '.join(entry['content'].get('keywords', []))
+
+    card_color = SEVERITY_COLORS.get(severity, '#FFFFFF')
+
+    # Use <a> tag to make the entire card clickable and open in a new tab
+    card_html = f"""
+    <a href="{source_url}" target="_blank" style="text-decoration: none; color: inherit;">
+        <div class="metric-card" style="background-color: {card_color};">
+            <div class="card-title">{title}</div>
+            <div class="card-content">{summary}</div>
+            <div class="card-metadata">
+                <strong>Created:</strong> {created_at}<br>
+                <strong>Author:</strong> {author}<br>
+                <strong>Source:</strong> {source_name}<br>
+                <strong>Threat Type:</strong> {threat_type}<br>
+                <strong>Category:</strong> {category}<br>
+                <strong>Severity:</strong> <span class="severity-indicator">{severity}</span><br>
+                <strong>Keywords:</strong> {keywords}
+            </div>
+        </div>
+    </a>
+    """
+    st.markdown(card_html, unsafe_allow_html=True)
+
 def display_metric_cards(data):
     if not data:
-        st.write("No data available.")
+        st.info("No data available.")
         return
 
-    cols = st.columns(3)
+    cols = st.columns(2)
     for i, entry in enumerate(data):
-        if i % 3 == 0 and i > 0:
-            cols = st.columns(3)
+        with cols[i % 2]:
+            display_metric_card(entry)
 
-        col = cols[i % 3]
-        with col:
-            title = entry['content'].get('title', 'No Title')
-            summary = entry['content'].get('summary', 'No Summary')
-            threat_type = entry['threat_info'].get('threat_type', 'Unknown')
-            sentiment = entry['analysis'].get('sentiment', 'Unknown')
-            author = entry['metadata'].get('author', 'Unknown')
-            tags = ' '.join(entry['metadata'].get('tags', []))
-            severity = entry['threat_info'].get('severity', 'Unknown')  # Assuming severity is part of threat_info
-
-            # Add high severity class if applicable
-            card_class = 'metric-card high-severity-card' if severity == 'high' else 'metric-card'
-
-            # Display the card using HTML and CSS
-            st.markdown(f"""
-                <div class="{card_class}">
-                    <div class="metric-card-title">{title}</div>
-                    <div class="metric-card-content">Summary: {summary}</div>
-                    <div class="metric-card-description">
-                        Threat Type: {threat_type}<br>
-                        Sentiment: {sentiment}<br>
-                        Author: {author}<br>
-                        Tags: {tags}
-                    </div>
-                </div>
-            """, unsafe_allow_html=True)
-
-# Function to handle the home page and display cards
 def home_page():
+    load_custom_css()
+
     st.title("Cyber Incident Dashboard")
-    add_custom_css()  # Apply the custom CSS
-    data = load_data()  # Load data from JSON file
-    display_metric_cards(data)  # Display metric cards
+    
+    data = load_data(DATA_FILE_PATH)
+    display_metric_cards(data)
+
+    # Add JavaScript for opening links in new tab
+    st.markdown("""
+    <script>
+    const cards = document.getElementsByClassName('metric-card');
+    for (let card of cards) {
+        card.addEventListener('click', function() {
+            window.open(this.getAttribute('data-url'), '_blank');
+        });
+    }
+    </script>
+    """, unsafe_allow_html=True)
