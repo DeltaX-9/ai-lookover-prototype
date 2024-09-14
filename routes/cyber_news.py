@@ -25,25 +25,35 @@ def render_news_card(title, summary, date_string, source, link, classification="
     formatted_timestamp = timestamp.strftime('%d %B %Y, %I:%M %p %Z')
     
 
-    if tags is None:
-        tags = []
+    if tags is None or len(tags) == 0:
+        tags = ["Cybersecurity", "Incident"]
     
     tag_html = "".join([f'<span style="background-color: #e0e0e0; color: #333; padding: 2px 6px; border-radius: 4px; font-size: 11px; margin-right: 5px;">{tag}</span>' for tag in tags])
     
+    priority_colors = {
+        "Low": "#28a745",
+        "Medium": "#ffc107",
+        "High": "#dc3545",
+        "Critical": "#dc3545"
+    }
+
     return f"""
     <div style="border: 1px solid #d0d0d0; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); overflow: hidden; margin-bottom: 24px; background-color: #ffffff; font-family: Arial, sans-serif;">
         <div style="border-bottom: 1px solid #e0e0e0; padding: 12px 16px; background-color: #f8f8f8; display: flex; justify-content: space-between; align-items: center;">
             <span style="font-weight: bold; color: #444; font-size: 13px;">Classification: {classification}</span>
-            <span style="font-weight: bold; color: #444; font-size: 13px;">Priority: {priority}</span>
+            <span style="display: inline-block; padding: 3px 8px; border-radius: 12px; font-weight: bold; font-size: 10px; 
+            background-color: {priority_colors[priority]}; color: white;">
+                {priority}
+            </span>
         </div>
         <div style="padding: 20px;">
             <h3 style="margin-top: 0; margin-bottom: 12px; font-size: 20px; line-height: 1.3; color: #1a1a1a;">
-                <a href="{link}" target="_blank" style="text-decoration: none; color: inherit; font-weight: bold;">{title}</a>
+                <a href="{link}" target="_blank" style="font-size: 30px; font-variant: inherit; text-decoration: none; color: inherit; font-weight: bold">{title if len(title) > 0 else "Unknown Attack"}</a>
             </h3>
             <p style="margin: 0 0 16px 0; color: #333; font-size: 15px; line-height: 1.6;">{summary}</p>
             <div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: #555; margin-bottom: 12px;">
                 <span><strong>Posted at:</strong> {formatted_timestamp}</span>
-                <span><strong>Source:</strong> {source}</span>
+                <a href="https://x.com/{source}" target="_blank" style="text-decoration: none; color: inherit;"><span><strong>Source:</strong> {source}</span></a>
                 <span><strong>Region:</strong> {region}</span>
             </div>
             <div style="margin-top: 12px;">
@@ -136,20 +146,42 @@ with col1:
     st.write(f"Showing {start_index + 1}-{end_index} of {total_filtered_items} news items.")
 
     # Pagination buttons
-    col_prev, col_page_info, _ , _ , col_next = st.columns([1, 2, 2, 2, 1])
+    col_prev, col_spacer, col_next = st.columns([1, 10, 1])
 
     with col_prev:
-        if st.button("Previous", disabled=st.session_state.current_page == 1):
+        if st.button("← Prev", disabled=st.session_state.current_page == 1, key="prev_button"):
             st.session_state.current_page -= 1
             st.rerun()
 
-    with col_page_info:
+    with col_spacer:
         st.write(f"Page {st.session_state.current_page} of {total_pages}")
 
     with col_next:
-        if st.button("Next", disabled=st.session_state.current_page == total_pages):
+        if st.button("Next →", disabled=st.session_state.current_page == total_pages, key="next_button"):
             st.session_state.current_page += 1
             st.rerun()
+
+    # Custom CSS to adjust button width and alignment
+    st.markdown("""
+    <style>
+        div[data-testid="column"]:nth-of-type(1) button {
+            width: 100%;
+            margin-right: 0;
+            box-sizing: border-box;
+        }
+        div[data-testid="column"]:nth-of-type(3) button {
+            width: 100%;
+            margin-left: 0;
+            box-sizing: border-box;
+        }
+        div[data-testid="column"]:nth-of-type(2) {
+            text-align: center;
+        }
+    </style>
+    """, unsafe_allow_html=True)
+
+
+
 ## Analysis
 with col2:
     # Define the data
