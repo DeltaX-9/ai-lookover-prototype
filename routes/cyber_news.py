@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 import json
 from datetime import datetime
+import time
 
 news_items = json.loads(open("buffer1.json").read())
 
@@ -61,6 +62,8 @@ st.title("Cyber Incident News Feed 📰")
 ## 2 Column Layout with one column for the news feed and the other for the analysis
 col1, col2 = st.columns([2, 1])
 
+ITEMS_PER_PAGE = 5
+
 ## News Feed
 with col1:
     col3, col4 = st.columns([2, 1])
@@ -68,24 +71,85 @@ with col1:
         st.subheader("News Feed")
         st.write("Stay updated with the latest cybersecurity news and incidents.")
     with col4:
-        st.text_input("Search", placeholder="Search for news...")
+        search_query = st.text_input("Search", placeholder="Search for news...")
 
-    for item in news_items:
+    # Display progress bar
+    progress_bar = st.progress(0, text="Filtering news items...")
+
+    # Function to check if any field matches the search query
+    def matches_search(item, query):
+        fields_to_check = [
+            item["content"]["title"],
+            item["content"]["summary"],
+            item["created_at"],
+            item["metadata"]["author"],
+            item["source"]["url"],
+            item["threat_info"]["threat_type"],
+            item["content"]["keywords"],
+            item["threat_info"]["severity"]
+        ]
+        return any(query.lower() in str(field).lower() for field in fields_to_check)
+
+    # Filter news_items based on the search query with progress bar update
+    filtered_news_items = []
+    total_items = len(news_items)
+    for index, item in enumerate(news_items):
+        # Simulate filtering delay (remove this in actual code)
+        time.sleep(0.02)
+        if matches_search(item, search_query):
+            filtered_news_items.append(item)
+        # Update progress bar
+        progress_bar.progress((index + 1) / total_items, text="Filtering news items...")
+
+    # Complete progress bar
+    progress_bar.empty()
+
+    # Pagination
+    total_filtered_items = len(filtered_news_items)
+    total_pages = (total_filtered_items + ITEMS_PER_PAGE - 1) // ITEMS_PER_PAGE
+
+    # Use session state to store the current page
+    if 'current_page' not in st.session_state:
+        st.session_state.current_page = 1
+
+    # Calculate start and end index for pagination
+    start_index = (st.session_state.current_page - 1) * ITEMS_PER_PAGE
+    end_index = min(start_index + ITEMS_PER_PAGE, total_filtered_items)
+
+    # Render news items for the current page
+    for item in filtered_news_items[start_index:end_index]:
         st.markdown(
             render_news_card(
-                item["content"]["title"], 
-                item["content"]["summary"], 
-                item["created_at"], 
-                item["metadata"]["author"], 
+                item["content"]["title"],
+                item["content"]["summary"],
+                item["created_at"],
+                item["metadata"]["author"],
                 item["source"]["url"],
                 classification=item["threat_info"]["threat_type"],
                 tags=item["content"]["keywords"],
                 priority=(item["threat_info"]["severity"]).capitalize(),
-            ), 
+            ),
             unsafe_allow_html=True
         )
 
+    # Display pagination information
+    st.write(f"Showing {start_index + 1}-{end_index} of {total_filtered_items} news items.")
 
+    # Pagination buttons
+    col_prev, col_page_info, _ , _ , col_next = st.columns([1, 2, 2, 2, 1])
+
+    with col_prev:
+        if st.button("Previous", disabled=st.session_state.current_page == 1):
+            st.session_state.current_page -= 1
+            st.rerun()
+
+    with col_page_info:
+        st.write(f"Page {st.session_state.current_page} of {total_pages}")
+
+    with col_next:
+        if st.button("Next", disabled=st.session_state.current_page == total_pages):
+            st.session_state.current_page += 1
+            st.rerun()
 ## Analysis
 with col2:
     # Define the data
@@ -127,9 +191,9 @@ with col2:
                 }, use_container_width=True)
 
     # Chatbot input
-    user_input = st.text_input("Ask me anything...")
-    if user_input:
-        st.write(f"You: {user_input}")
+    # user_input = st.text_input("Ask me anything...")
+    # if user_input:
+    #     st.write(f"You: {user_input}")
 
-        # Chatbot output
-        st.write("Chatbot: I'm still learning. I don't have an answer to that yet.")
+    #     # Chatbot output
+    #     st.write("Chatbot: I'm still learning. I don't have an answer to that yet.")

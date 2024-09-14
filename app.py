@@ -35,9 +35,9 @@ login_page = st.Page(login, title="Log in", icon=":material/login:")
 logout_page = st.Page(logout, title="Log out", icon=":material/logout:")
 
 dashboard = st.Page(
-    "routes/pages1.py", title="Dashboard", icon=":material/dashboard:", default=True
+    "routes/pages1.py", title="Dashboard", icon=":material/dashboard:"
 )
-bugs = st.Page("routes/cyber_news.py", title="Cyber Incident News Feed", icon=":material/newspaper:",url_path="news")
+bugs = st.Page("routes/cyber_news.py", title="Cyber Incident News Feed", icon=":material/newspaper:",url_path="news", default=True)
 
 scrapper_page = st.Page("routes/scrapper_page.py", title="Scrapper", icon=":material/travel_explore:")
 
