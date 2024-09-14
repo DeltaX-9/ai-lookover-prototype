@@ -7,6 +7,11 @@ from routes.search_page import search_page
 from routes.intelligent_scrapper_page import intelligent_scrapper_page
 from routes.screenshot_scrapper import screenshot_scrapper
 
+import streamlit as st
+
+# Add meta tags and description
+
+
 # Initialize session state for login
 if "logged_in" not in st.session_state:
     st.session_state.logged_in = True
