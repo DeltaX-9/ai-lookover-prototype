@@ -9,7 +9,7 @@ from routes.screenshot_scrapper import screenshot_scrapper
 
 # Initialize session state for login
 if "logged_in" not in st.session_state:
-    st.session_state.logged_in = False
+    st.session_state.logged_in = True
 
 
 # Login and logout functions
@@ -29,42 +29,10 @@ def logout():
 login_page = st.Page(login, title="Log in", icon=":material/login:")
 logout_page = st.Page(logout, title="Log out", icon=":material/logout:")
 
-# # Page navigation
-# if st.session_state.logged_in:
-#     # Create a sidebar for page navigation
-#     page = st.sidebar.selectbox(
-#         "Navigate",
-#         ["Dashboard", "Bug Reports", "Scrapper", "Log out", "Search Page", "Intelligent Scrapper","Screenshot Scrapper"]
-#     )
-
-#     # Show different pages based on selection
-#     if page == "Dashboard":
-#         home_page()  # Function defined in pages1.py
-#     elif page == "Bug Reports":
-#         st.title("Bug Reports")
-#         st.write("This is the bug reports page.")  # You can extend this as per your requirements
-#     elif page == "Scrapper":
-#         scrapper_page()  # Function defined in scrapper_page.py
-#     elif page == "Log out":
-#         logout()
-
-#     elif page == "Search Page":
-#         search_page()
-
-#     elif page == "Intelligent Scrapper":
-#         intelligent_scrapper_page()
-
-#     elif page == "Screenshot Scrapper":
-#         screenshot_scrapper()
-
-# else:
-#     # If not logged in, show the login page
-#     login()
-
 dashboard = st.Page(
     "routes/pages1.py", title="Dashboard", icon=":material/dashboard:", default=True
 )
-bugs = st.Page("routes/pages2.py", title="Bug reports", icon=":material/bug_report:")
+bugs = st.Page("routes/cyber_news.py", title="Cyber Incident News Feed", icon=":material/newspaper:",url_path="news")
 
 scrapper_page = st.Page("routes/scrapper_page.py", title="Scrapper", icon=":material/travel_explore:")
 
@@ -79,10 +47,10 @@ screenshot_scrapper = st.Page("routes/screenshot_scrapper.py", title="Screenshot
 if st.session_state.logged_in:
     pg = st.navigation(
         {
-            "Account": [logout_page],
             "Reports": [dashboard, bugs ],
-            "Tools": [scrapper_page,search_page, intelligent_scrapper_page, screenshot_scrapper ]
-            # "Tools": [search, history],
+            "Tools": [scrapper_page,search_page, intelligent_scrapper_page, screenshot_scrapper ],
+            "Account": [logout_page],
+
         }
     )
 else:

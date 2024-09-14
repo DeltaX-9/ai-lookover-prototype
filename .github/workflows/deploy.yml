@@ -28,6 +28,5 @@ jobs:
         # SSH into the EC2 instance, pull the latest code, and run the build script
         ssh -o StrictHostKeyChecking=no -i key.pem $EC2_USER@$EC2_IP << 'EOF'
           cd ai-lookover-prototype
-          git pull origin main
-          sudo ./build.sh
+          sudo ./restart.sh
         EOF
