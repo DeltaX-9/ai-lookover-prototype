@@ -93,3 +93,4 @@ def intelligent_scrapper_page():
 
 
 
+intelligent_scrapper_page()

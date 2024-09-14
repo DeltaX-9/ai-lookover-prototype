@@ -79,8 +79,8 @@ screenshot_scrapper = st.Page("routes/screenshot_scrapper.py", title="Screenshot
 if st.session_state.logged_in:
     pg = st.navigation(
         {
-            "Reports": [dashboard, bugs ],
             "Account": [logout_page],
+            "Reports": [dashboard, bugs ],
             "Tools": [scrapper_page,search_page, intelligent_scrapper_page, screenshot_scrapper ]
             # "Tools": [search, history],
         }
