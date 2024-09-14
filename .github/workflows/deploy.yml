@@ -29,5 +29,5 @@ jobs:
         ssh -o StrictHostKeyChecking=no -i key.pem $EC2_USER@$EC2_IP << 'EOF'
           cd ai-lookover-prototype
           git pull origin main
-          ./build.sh
+          sudo ./build.sh
         EOF
