@@ -5,3 +5,5 @@ streamlit_shadcn_ui==0.1.0
 typesense==0.21.0
 apify-client
 pandas
+folium
+streamlit_folium

@@ -10,7 +10,7 @@ st.set_page_config(
     page_title="Cyber Incident News Feed | Digital Fortress",
     page_icon="🏂",
     layout="wide",
-    initial_sidebar_state="collapsed"
+    initial_sidebar_state="expanded"
     )
 
 def render_news_card(title, summary, date_string, source, link, classification="Unclassified", priority="Low", region="Global", tags=["Cybersecurity"]):
@@ -80,6 +80,7 @@ with col1:
     with col3:
         st.subheader("News Feed")
         st.write("Stay updated with the latest cybersecurity news and incidents.")
+        
     with col4:
         search_query = st.text_input("Search", placeholder="Search for news...")
 
@@ -98,7 +99,25 @@ with col1:
             item["content"]["keywords"],
             item["threat_info"]["severity"]
         ]
-        return any(query.lower() in str(field).lower() for field in fields_to_check)
+        for field in fields_to_check:
+            if isinstance(field, list):
+                field = " ".join(field)
+            if isinstance(field, str):
+                if query.lower() in field.lower():
+                    return True
+                if query.lower() in field.lower().replace(" ", ""):
+                    return True
+                if query.lower() in field.lower().replace(" ", "-"):
+                    return True
+                if query.lower() in field.lower().replace(" ", "_"):
+                    return True
+                if query.lower() in field.lower().replace(" ", ""):
+                    return True
+                if query.lower() in field.lower().replace(" ", ""):
+                    return True
+                if query.lower() in field.lower().replace(" ", ""):
+                    return True
+        return False
 
     # Filter news_items based on the search query with progress bar update
     filtered_news_items = []
@@ -125,7 +144,7 @@ with col1:
     # Calculate start and end index for pagination
     start_index = (st.session_state.current_page - 1) * ITEMS_PER_PAGE
     end_index = min(start_index + ITEMS_PER_PAGE, total_filtered_items)
-
+    
     # Render news items for the current page
     for item in filtered_news_items[start_index:end_index]:
         st.markdown(
@@ -229,3 +248,5 @@ with col2:
 
     #     # Chatbot output
     #     st.write("Chatbot: I'm still learning. I don't have an answer to that yet.")
+
+

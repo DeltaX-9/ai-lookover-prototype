@@ -1,0 +1,37 @@
+state_code,st_nm,Number of Attacks,Type of Attack,Severity,Active Threats
+35,Andaman and Nicobar Islands,3,Phishing,Low,Yes
+28,Andhra Pradesh,25,Ransomware,High,Yes
+12,Arunachal Pradesh,1,Data Breach,Medium,No
+18,Assam,15,Phishing,Medium,Yes
+10,Bihar,8,Malware,Low,No
+4,Chandigarh,12,Ransomware,High,Yes
+22,Chhattisgarh,9,Phishing,Medium,Yes
+26,Dadra and Nagar Haveli and Daman and Diu,3,Malware,Low,No
+7,Delhi,30,Data Breach,High,Yes
+30,Goa,5,Phishing,Low,No
+24,Gujarat,18,Ransomware,High,Yes
+6,Haryana,11,Phishing,Medium,Yes
+2,Himachal Pradesh,4,Malware,Low,No
+1,Jammu and Kashmir,7,Data Breach,Medium,Yes
+20,Jharkhand,13,Ransomware,High,Yes
+29,Karnataka,40,Phishing,High,Yes
+32,Kerala,23,Malware,Medium,Yes
+19,Ladakh,1,Phishing,Low,No
+31,Lakshadweep,0,None,None,No
+23,Madhya Pradesh,17,Data Breach,High,Yes
+27,Maharashtra,45,Ransomware,High,Yes
+14,Manipur,2,Phishing,Low,No
+17,Meghalaya,3,Malware,Low,No
+15,Mizoram,1,Phishing,Low,No
+13,Nagaland,2,Data Breach,Medium,No
+21,Odisha,20,Ransomware,High,Yes
+34,Puducherry,7,Phishing,Medium,Yes
+3,Punjab,22,Data Breach,High,Yes
+8,Rajasthan,28,Ransomware,High,Yes
+11,Sikkim,1,Phishing,Low,No
+33,Tamil Nadu,35,Phishing,High,Yes
+0,Telangana,26,Ransomware,High,Yes
+16,Tripura,2,Phishing,Low,No
+5,Uttarakhand,9,Data Breach,Medium,No
+9,Uttar Pradesh,40,Ransomware,High,Yes
+19,West Bengal,32,Phishing,High,Yes

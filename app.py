@@ -1,7 +1,7 @@
 from dotenv import load_dotenv
 load_dotenv()
 import streamlit as st
-from routes.pages1 import home_page
+# from routes.pages1 import home_page
 # from routes.scrapper_page import scrapper_page
 from routes.search_page import search_page
 from routes.intelligent_scrapper_page import intelligent_scrapper_page
@@ -34,9 +34,9 @@ def logout():
 login_page = st.Page(login, title="Log in", icon=":material/login:")
 logout_page = st.Page(logout, title="Log out", icon=":material/logout:")
 
-dashboard = st.Page(
-    "routes/pages1.py", title="Dashboard", icon=":material/dashboard:"
-)
+# dashboard = st.Page(
+#     "routes/pages1.py", title="Analysis Dashboard", icon=":material/dashboard:"
+# )
 bugs = st.Page("routes/cyber_news.py", title="Cyber Incident News Feed", icon=":material/newspaper:",url_path="news", default=True)
 
 scrapper_page = st.Page("routes/scrapper_page.py", title="Scrapper", icon=":material/travel_explore:")
@@ -47,12 +47,13 @@ intelligent_scrapper_page = st.Page("routes/intelligent_scrapper_page.py", title
 
 screenshot_scrapper = st.Page("routes/screenshot_scrapper.py", title="Screenshot Scrapper", icon=":material/screenshot:")
 
+analysis_dashboard = st.Page("routes/analysis_dashboard.py", title="Analysis Dashboard", icon=":material/dashboard:", url_path="analysis")
 
 
 if st.session_state.logged_in:
     pg = st.navigation(
         {
-            "Reports": [dashboard, bugs ],
+            "Reports": [bugs, analysis_dashboard],
             "Tools": [scrapper_page,search_page, intelligent_scrapper_page, screenshot_scrapper ],
             "Account": [logout_page],
 
