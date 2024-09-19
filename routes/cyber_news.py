@@ -4,7 +4,7 @@ import json
 from datetime import datetime
 import time
 
-news_items = json.loads(open("buffer1.json").read())
+news_items = json.loads(open("./data/buffer1.json").read())
 
 st.set_page_config(
     page_title="Cyber Incident News Feed | Digital Fortress",

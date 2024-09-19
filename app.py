@@ -49,11 +49,12 @@ screenshot_scrapper = st.Page("routes/screenshot_scrapper.py", title="Screenshot
 
 analysis_dashboard = st.Page("routes/analysis_dashboard.py", title="Analysis Dashboard", icon=":material/dashboard:", url_path="analysis")
 
+cyber_map = st.Page("routes/cyber_map.py", title="Cyber Map", icon=":material/map:", url_path="map")
 
 if st.session_state.logged_in:
     pg = st.navigation(
         {
-            "Reports": [bugs, analysis_dashboard],
+            "Dashboard": [bugs, analysis_dashboard, cyber_map],
             "Tools": [scrapper_page,search_page, intelligent_scrapper_page, screenshot_scrapper ],
             "Account": [logout_page],
 
