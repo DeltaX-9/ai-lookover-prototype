@@ -10,7 +10,7 @@ st.set_page_config(
     page_title="Cyber Incident News Feed | Digital Fortress",
     page_icon="🏂",
     layout="wide",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="auto",
     )
 
 def render_news_card(title, summary, date_string, source, link, classification="Unclassified", priority="Low", region="Global", tags=["Cybersecurity"]):
