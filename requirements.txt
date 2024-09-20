@@ -8,4 +8,4 @@ pandas
 folium
 streamlit_folium
 plotly
-streamlit_theme
+st-theme
