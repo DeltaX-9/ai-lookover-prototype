@@ -1,93 +1,182 @@
-from init.mongodb_scrapped import get_mongo_client
 import streamlit as st
-from pathlib import Path
-from init.apify_client import apify_client
-from init.typesense_client import typesense_client
+from services.rss_feed_request import get_hacker_news_feed
+import pandas as pd
+import plotly.express as px
+from datetime import datetime, timedelta
+import random
+from streamlit_theme import st_theme
+st.set_page_config(page_title="Cyber News Feed Scraper", layout="wide")
 
 
-client, db = get_mongo_client()
+current_theme_base = st_theme()
 
-# data_jobstatuses = collection_jobstatuses.find({}).sort("updated_at", -1).limit(10)
-# for jobstatus in data_jobstatuses:
-#     print(jobstatus)
-# Set layout to wide
-st.set_page_config(layout="wide")
+if current_theme_base:
+    current_theme = current_theme_base["base"]
+else:
+    current_theme = "light"
 
-def scrapper_page():
-    # Title and description
-    st.title("Scrapper Sources")
-    st.write("This page allows you to enable the scrapper to scrape data from the web. After enabling the scrapper, you can customize the scrapper to scrape data from a specific website.")
+bg_color = ""
+if current_theme == "light":
+    bg_color = "#f0f2f6"    
+    text_color = "#000000"
+    tab_selected_bg_color = "#d4d4d4"
+else:
+    bg_color = "#1e2130"
+    text_color = "#ffffff"
+    tab_selected_bg_color = "#2d324d"
 
-    # Create columns
-    columns = st.columns(2)
+# Configure page
 
-    with columns[0]:
-        sources = ["Twitter (X)", "Reddit", "Hacker News", "Google News"]
-        source = st.selectbox("Select Source", sources)
-        st.write(f"You selected: {source}")
+# Styling
+st.markdown(f"""
+<style>
+    .reportview-container {{
+        background: #0e1117;
+    }}
+    .main {{
+        color: #ffffff;
+    }}
+    .stButton>button {{
+        color: #ffffff;
+        background-color: #262730;
+        border: 1px solid #ffffff;
+    }}
+    .stSelectbox {{
+        color: #ffffff;
+    }}
+    .stTabs [data-baseweb="tab-list"] {{
+        gap: 2px;
+    }}
+    .stTabs [data-baseweb="tab"] {{
+        background-color: {bg_color};
+        border-radius: 4px 4px 0px 0px;
+        padding: 10px 20px;
+        color: {text_color};
+    }}
+    .stTabs [aria-selected="true"] {{
+        background-color: {tab_selected_bg_color};
+    }}
+</style>
+""", unsafe_allow_html=True)
 
-        with st.expander("Scrapper Schedule"):
-            st.header("Schedule Scrapper")
-            st.write("You can schedule the scrapper to scrape data from Twitter.")
-            st.write("You can customize the scrapper to scrape data from a specific website.")
-            # Input boxes for each cron field
-            minute = st.text_input("Minute (0-59 or *):", value="*")
-            hour = st.text_input("Hour (0-23 or *):", value="*")
-            day_of_month = st.text_input("Day of Month (1-31 or *):", value="*")
-            month = st.text_input("Month (1-12 or *):", value="*")
-            day_of_week = st.text_input("Day of Week (0-6 or * where 0=Sunday):", value="*")
+# Sample data generation functions
+def generate_sample_twitter_data(query, count=100):
+    data = []
+    for i in range(count):
+        data.append({
+            'text': f"Sample tweet about {query} #{i+1}",
+            'created_at': datetime.now() - timedelta(hours=random.randint(1, 72)),
+            'author_id': f"user_{random.randint(1000, 9999)}",
+        })
+    return pd.DataFrame(data)
 
-            # Displaying the complete cron expression
-            cron_expression = f"{minute} {hour} {day_of_month} {month} {day_of_week}"
+def generate_sample_reddit_data(subreddit, limit=100):
+    data = []
+    for i in range(limit):
+        data.append({
+            'title': f"Sample Reddit post about {subreddit} #{i+1}",
+            'score': random.randint(1, 1000),
+            'created_utc': datetime.now() - timedelta(hours=random.randint(1, 168)),
+            'author': f"redditor_{random.randint(1000, 9999)}",
+            'num_comments': random.randint(0, 500),
+        })
+    return pd.DataFrame(data)
 
-            st.write("Your cron expression is:")
-            st.code(cron_expression)
+def generate_sample_rss_data(url):
+    data = []
+    for i in range(20):  # Generating 20 sample RSS entries
+        data.append({
+            'title': f"Sample RSS entry #{i+1} from {url}",
+            'link': f"https://example.com/entry/{i+1}",
+            'published': datetime.now() - timedelta(hours=random.randint(1, 168)),
+            'summary': f"This is a summary of the RSS entry #{i+1}. It contains sample content.",
+        })
+    return pd.DataFrame(data)
 
-        if source == "Twitter (X)":
-            
-            with st.expander("Scrapper Configuration"):
-                st.header("Customize Scrapper")
-                st.write("Customize the scrapper parameters:")
-                
+# Main app
+st.title("Cyber News Feed Scraper")
 
-                search_terms = st.text_area("Search Term")
-                include_search_terms = st.checkbox("Include Search Terms")
+# Initialize session state
+if 'twitter_data' not in st.session_state:
+    st.session_state.twitter_data = pd.DataFrame()
+if 'reddit_data' not in st.session_state:
+    st.session_state.reddit_data = pd.DataFrame()
+if 'rss_data' not in st.session_state:
+    st.session_state.rss_data = pd.DataFrame()
 
-                author_name = st.text_input("Author Name")
-                max_items = st.number_input("Max Items")
-                minimum_favorites = st.number_input("Minimum Favorites")
-                minimum_replies = st.number_input("Minimum Replies", value=5)
-                minimum_retweets = st.number_input("Minimum Retweets", value=5)
-                only_image = st.checkbox("Only Image")
-                only_quote = st.checkbox("Only Quote")
-                only_twitter_blue = st.checkbox("Only Twitter Blue")
-                only_verified_users = st.checkbox("Only Verified Users")
-                only_video = st.checkbox("Only Video")
-                custom_map_function = st.text_area("Custom Map Function", value="(object) => { return {...object} }")
+# Tabs for different scrapers
+tab1, tab2, tab3, tab4 = st.tabs(["Twitter Scraper", "Reddit Scraper", "Website Scraper & Crawler", "RSS Feed Scraper"])
 
-
-                sort = st.selectbox("Sort", ["Latest", "Popular"])
-                tweet_language = st.selectbox("Tweet Language", ["en", "es", "fr", "de", "ja", "ko", "pt", "ru", "ar", "hi", "tr"])
-
-        with st.expander("Confirm Runner"):
-            if st.button("Confirm Runner"):
-                st.write("Runner confirmed successfully!")
+with tab1:
+    st.header("𝕏 Twitter Scraper")
+    twitter_query = st.text_input("Enter Twitter search query")
+    twitter_count = st.number_input("Number of tweets to scrape", min_value=10, max_value=100, value=50)
     
-    with columns[1]:
-        with st.expander("Runners", expanded=True):
-            tab1 , tab2 = st.tabs(["Active Runners", "Previous Runs"])
-            with tab1:
-                st.write("Active Runners")
-            with tab2:
-                collection_jobstatuses = db['jobstatuses']
-                data_jobstatuses = list(collection_jobstatuses.find({}).sort("updated_at", -1).limit(10))
+    if st.button("Run Twitter Scraper"):
+        with st.spinner("Scraping Twitter..."):
+            st.session_state.twitter_data = generate_sample_twitter_data(twitter_query, twitter_count)
+        st.success(f"Scraped {len(st.session_state.twitter_data)} tweets")
+    
+    if not st.session_state.twitter_data.empty:
+        st.subheader("Twitter Data")
+        st.dataframe(st.session_state.twitter_data)
+        
+        # Visualize Twitter data
+        fig = px.histogram(st.session_state.twitter_data, x='created_at', title='Tweet Frequency Over Time')
+        st.plotly_chart(fig)
 
-                for jobstatus in data_jobstatuses:
-                    with st.container(border=True):
-                        st.write(f"Job ID: {jobstatus['_id']}")
-                        st.write(f"Status: {jobstatus['status']}")
-            
-            
+with tab2:
+    st.header("Reddit Scraper")
+    subreddit = st.text_input("Enter subreddit name")
+    reddit_limit = st.number_input("Number of posts to scrape", min_value=10, max_value=1000, value=100)
+    
+    if st.button("Run Reddit Scraper"):
+        with st.spinner("Scraping Reddit..."):
+            st.session_state.reddit_data = generate_sample_reddit_data(subreddit, reddit_limit)
+        st.success(f"Scraped {len(st.session_state.reddit_data)} Reddit posts")
+    
+    if not st.session_state.reddit_data.empty:
+        st.subheader("Reddit Data")
+        st.dataframe(st.session_state.reddit_data)
+        
+        # Visualize Reddit data
+        fig = px.scatter(st.session_state.reddit_data, x='created_utc', y='score', 
+                         size='num_comments', hover_data=['title'], 
+                         title='Reddit Post Scores Over Time')
+        st.plotly_chart(fig)
 
+with tab3:
+    st.header("🌐 Website Scraper & Crawler")
+    rss_url = st.text_input("Enter RSS Feed URL")
+    
+    if st.button("Run Web Scraper"):
+        with st.spinner("Scraping RSS Feed..."):
+            st.session_state.rss_data = generate_sample_rss_data(rss_url)
+        st.success(f"Scraped {len(st.session_state.rss_data)} RSS Feed entries")
+    
+    if not st.session_state.rss_data.empty:
+        st.subheader("RSS Feed Data")
+        st.dataframe(st.session_state.rss_data)
+        
+        # Visualize RSS data
+        fig = px.timeline(st.session_state.rss_data, x_start='published', y='title', 
+                          title='RSS Feed Timeline')
+        st.plotly_chart(fig)
 
-scrapper_page()
+with tab4:
+    st.header("RSS Feed Scraper")
+
+    # RSS Feed Options
+    rss_feed_select = st.multiselect("Select RSS Feed", ["Hacker News", "TechCrunch", "The Verge"])
+    data_respones = []
+    if st.button("Run RSS Feed Scrap"):
+        with st.spinner("Scraping RSS Feed..."):
+            for feed in rss_feed_select:
+                data_respones.append(get_hacker_news_feed())
+        st.success(f"Scraped {len(data_respones)} RSS Feeds")
+
+    st.write(data_respones)
+
+# Footer
+st.markdown("---")
+st.markdown("Cyber News Feed Scraper - For Intelligence Agency Use")
