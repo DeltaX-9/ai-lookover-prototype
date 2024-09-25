@@ -1,4 +1,9 @@
 [theme]
 base="dark"
+primaryColor="#ffffff"
 backgroundColor="#000000"
 secondaryBackgroundColor="#171718"
+
+
+[ui]
+hideThemeSwitch = true  # This disables the theme toggle button

@@ -2,7 +2,7 @@ import random
 import time
 import streamlit as st
 # Set page config
-st.set_page_config(layout="wide", page_title="Cyber Incident Feed", page_icon="🛡️")
+st.set_page_config(layout="wide", page_title="Cyber Incident Feed", page_icon="🛡️", initial_sidebar_state="collapsed")
 
 import pandas as pd
 import plotly.graph_objects as go
@@ -16,7 +16,12 @@ from routes.component.analysis_1 import analysis1
 
 
 ## Get Streamlit Theme
-current_theme = st_theme()["base"]
+theme = st_theme()
+if theme:
+    current_theme = theme.get("base", "dark")  # Default to "light" if "base" key is not found
+else:
+    current_theme = "dark"  # Fallback to "light" if theme is None
+
 bg_color = ""
 color_scheme = {
     "dark_card_bg": "#000",
@@ -162,6 +167,7 @@ with tabs[0]:
 with tabs[1]:
     st.header("Analytics")
     st.markdown("<b>Real-time updates on Cyber Incidents affecting India's critical infrastructure.</b>", unsafe_allow_html=True)
+    ## NEW FUNCTION
 
     # Add analytics content here
 with tabs[2]:

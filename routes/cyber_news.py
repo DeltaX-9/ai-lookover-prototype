@@ -12,7 +12,44 @@ st.set_page_config(
     page_icon="🏂",
     layout="wide",
     initial_sidebar_state="auto",
-    )
+)
+
+
+custom_css = """
+<style>
+/* Customize sidebar background color */
+[data-testid="stSidebar"] {
+    background-color: #0c0c0d   ;
+    padding: 20px;
+    # border-radius: 15px;
+    border-right: 1px solid #fff;
+
+}
+
+/* Customize the font color and style */
+[data-testid="stSidebar"] .css-1v3fvcr p {
+    color: #4b0082;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Customize buttons inside the sidebar */
+[data-testid="stSidebar"] button {
+    background-color: #4b0082;
+    color: white;
+    border-radius: 10px;
+}
+
+/* Customize the slider inside the sidebar */
+[data-testid="stSidebar"] .stSlider {
+    background-color: #000;
+}
+</style>
+"""
+
+# Inject the CSS into the Streamlit app
+st.markdown(custom_css, unsafe_allow_html=True)
+
 
 
 current_theme_base = st_theme()

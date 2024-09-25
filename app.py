@@ -1,16 +1,8 @@
 from dotenv import load_dotenv
 load_dotenv()
 import streamlit as st
-# from routes.pages1 import home_page
-# from routes.scrapper_page import scrapper_page
-from routes.search_page import search_page
 from routes.intelligent_scrapper_page import intelligent_scrapper_page
 from routes.screenshot_scrapper import screenshot_scrapper
-#from streamlit_theme import st_theme
-
-# Add meta tags and description
-
-
 
 # Initialize session state for login
 if "logged_in" not in st.session_state:
@@ -51,20 +43,25 @@ analysis_dashboard = st.Page("routes/analysis_dashboard.py", title="Analysis Das
 
 cyber_map = st.Page("routes/cyber_map.py", title="Cyber Map", icon=":material/map:", url_path="map")
 
+search_result = st.Page("routes/search_result.py", title="Search Result", icon=":material/search:", url_path="search_result")
+
 # current_theme = st_theme()["base"]
 
 # st.session_state.current_theme = current_theme
+
 
 
 if st.session_state.logged_in:
     pg = st.navigation(
         {
             "Dashboard": [bugs, analysis_dashboard, cyber_map],
-            "Tools": [scrapper_page,search_page, intelligent_scrapper_page, screenshot_scrapper ],
+            "Tools": [scrapper_page,search_page, intelligent_scrapper_page, screenshot_scrapper, search_result ],
             "Account": [logout_page],
 
         }
     )
+
+    
 else:
     pg = st.navigation([login_page])
 

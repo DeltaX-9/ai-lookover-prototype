@@ -1,66 +1,87 @@
-from dotenv import load_dotenv
-load_dotenv()
 import streamlit as st
-import typesense
-import os
+import streamlit.components.v1 as components
 
+st.set_page_config(page_title="Exa-like Search UI", layout="wide", initial_sidebar_state="collapsed")
 
-def search_page():
-    # Initialize Typesense client
-    client = typesense.Client({
-        'nodes': [{
-            'host': os.getenv('TYPESENSE_HOST'),
-            'port': os.getenv('TYPESENSE_PORT'),
-            'protocol': os.getenv('TYPESENSE_PROTOCAL')
-        }],
-        'api_key': os.getenv('TYPESENSE_API_KEY'),
-        'connection_timeout_seconds': 2
-    })
+# Custom CSS
+custom_css = """
+<style>
+p {
+    color: #f5f5f5;
+}
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.search-container {
+    margin-bottom: 20px;
+}
+.search-input {
+    width: 100%;
+    padding: 20px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #000;
+    color: #f5f5f5;
+    transition: background-color 0.3s, color 0.3s;
+}
+.search-button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #000;
+    color: white;
+    border: 1px solid #ccc; 
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+.search-button:hover {
+    background-color: #fff;
+    color: #000;
+}
+.popular-searches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.popular-search {
+    background-color: #000;
+    color: #f5f5f5;
+    padding: 10px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+.popular-search:hover {
+    background-color: #fff;
+    color: #000;
+}
+</style>
+"""
 
-    st.title("Real-Time Search")
+# HTML content
+html_content = f"""
+{custom_css}
+<h1 style="color: #F5F5F5">The Cyber Threats, <span style="color: #4285f4;">Organized</span></h1>
+<p>We search using embeddings to understand meaning. <a href="#">Learn more</a></p>
+<div class="search-container">
+    <input type="text" class="search-input" placeholder="Try a search or paste a link to find similar">
+    <button class="search-button">SEARCH</button>
+</div>
+<h4 style="color: #bfbfbf; margin-top: 40px;">POPULAR SEARCHES</h4>
+<div class="popular-searches">
+    <span class="popular-search">a short article about the early days of Google</span>
+    <span class="popular-search">Start ups working on genetic sequencing</span>
+    <span class="popular-search">Similar to https://waitbutwhy.com</span>
+    <span class="popular-search">Samsung earnings report</span>
+</div>
+"""
 
-    # User input for search query
-    query = st.text_input("Search for Scraprd Data", "")
-
-    # Live suggestions dropdown
-    suggestions = []
-
-    # Fetch suggestions as user types
-    if query:
-        search_parameters = {
-            'q': query,
-            'query_by': 'text',
-            'per_page': 5  # Limit the number of suggestions
-        }
-        search_results = client.collections['com-x-post'].documents.search(search_parameters)
-
-        # Extract suggestion titles
-        suggestions = [hit['document']['text'][:200] for hit in search_results['hits']]
-
-    # Display suggestions in a dropdown
-    selected_suggestion = st.selectbox('Suggestions:', suggestions)
-
-    # Perform the search with the selected suggestion
-    if selected_suggestion:
-        search_parameters = {
-            'q': selected_suggestion,
-            'query_by': 'text',
-            'sort_by': 'created_at:desc'
-        }
-        results = client.collections['com-x-post'].documents.search(search_parameters)
-
-        # Display detailed search results
-        if results['found'] > 0:
-            for hit in results['hits']:
-                book = hit['document']
-                st.write(f"**Text**: {book['text']}")
-                st.write(f"**Source**: {book['@source']}")
-                st.write(f"**View Count**: {book['view_count']}")
-                st.write(f"**Posted At**: {book['created_at']}")
-                st.write(f"**Source**: {book['url']}")
-                st.write("---")
-        else:
-            st.write("No results found.")
-
-
-search_page()
+# Streamlit app
+components.html(html_content, height=600)
