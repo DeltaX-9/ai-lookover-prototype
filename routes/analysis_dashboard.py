@@ -3,7 +3,6 @@ import time
 import streamlit as st
 # Set page config
 st.set_page_config(layout="wide", page_title="Cyber Incident Feed", page_icon="🛡️", initial_sidebar_state="collapsed")
-
 import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
@@ -12,7 +11,7 @@ from datetime import datetime, timedelta
 from streamlit_theme import st_theme
 import numpy as np
 from routes.component.analysis_1 import analysis1
-
+from routes.component.header import render_header
 
 
 ## Get Streamlit Theme
@@ -110,21 +109,25 @@ st.markdown(f"""
 
 
 
-# Define the header HTML
-header_html = f"""
-<div style="background-color:{color_scheme[f'{current_theme}_card_bg']}; padding:10px; border-radius:10px; border-bottom: 1px solid {color_scheme[f'{current_theme}_border']};">
-    <nav class="header-nav" style="display:flex;justify-content:left;">
-        <a href="/" style="margin-left: -5px" class="header-link" target="_self">News Feed</a>
-        <a href="https://map.cybernews.wiki/" class="header-link">RealTime Cyber Map</a>
-        <a href="/scrapper_page" class="header-link" target="_self">Scrappers</a>
-        <a href="/scrapper_page" class="header-link" target="_self">Data Extraction</a>
-        <a href="/scrapper_page" class="header-link" target="_self">Report Generation</a>
-    </nav>
-</div>
-"""
+# # Define the header HTML
+# header_html = f"""
+# <div style="background-color:{color_scheme[f'{current_theme}_card_bg']}; padding:10px; border-radius:10px; border-bottom: 1px solid {color_scheme[f'{current_theme}_border']};">
+#     <nav class="header-nav" style="display:flex;justify-content:left;">
+#         <a href="/" style="margin-left: -5px" class="header-link" target="_self">News Feed</a>
+#         <a href="/search_page" class="header-link" target="_self">Search Engine</a>
+#         <a href="https://map.cybernews.wiki/" class="header-link">RealTime Cyber Map</a>
+#         <a href="/scrapper_page" class="header-link" target="_self">Scrappers</a>
+#         <a href="/scrapper_page" class="header-link" target="_self">Data Extraction</a>
+#         <a href="/scrapper_page" class="header-link" target="_self">Report Generation</a>
+#     </nav>
+# </div>
+# """
 
-# Display the header
-st.markdown(header_html, unsafe_allow_html=True)
+# # Display the header
+# st.markdown(header_html, unsafe_allow_html=True)
+
+render_header("Analysis Dashboard")
+
 
 # Constants
 WINDOW_SIZE = 20  # Number of data points to display
@@ -151,7 +154,7 @@ dates = random_dates(start_date, end_date, 180)
 incidents = [pd.Series(pd.date_range(start_date, end_date, freq='D')).map(lambda x: int(100 * (1 + 0.5 * (x.dayofyear / 365) + 0.1 * x.dayofweek))) for _ in range(5)]
 
 # Main title
-st.write("\n\n")
+
 st.title("Dashboard")
 st.write("\n\n")
 tab_names = ["Overview", "Analytics", "Notifications"]

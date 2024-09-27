@@ -31,9 +31,9 @@ logout_page = st.Page(logout, title="Log out", icon=":material/logout:")
 # )
 bugs = st.Page("routes/cyber_news.py", title="Cyber Incident News Feed", icon=":material/newspaper:",url_path="news", default=True)
 
-scrapper_page = st.Page("routes/scrapper_page.py", title="Cyber Incident Scrapper", icon=":material/travel_explore:")
+scrapper_page = st.Page("routes/scrapper_page.py", title="Cyber Incident Scrapper", icon=":material/travel_explore:", url_path="scrapper")
 
-search_page = st.Page("routes/search_page.py", title="Search Page", icon=":material/search:")
+search_page = st.Page("routes/search_page.py", title="Search Engine", icon=":material/search:", url_path="search")
 
 intelligent_scrapper_page = st.Page("routes/intelligent_scrapper_page.py", title="Intelligent Scrapper", icon=":material/extension:")
 
@@ -41,7 +41,7 @@ screenshot_scrapper = st.Page("routes/screenshot_scrapper.py", title="Screenshot
 
 analysis_dashboard = st.Page("routes/analysis_dashboard.py", title="Analysis Dashboard", icon=":material/dashboard:", url_path="analysis")
 
-cyber_map = st.Page("routes/cyber_map.py", title="Cyber Map", icon=":material/map:", url_path="map")
+cyber_map = st.Page("routes/cyber_map.py", title="India Cyber Map", icon=":material/map:", url_path="map")
 
 search_result = st.Page("routes/search_result.py", title="Search Result", icon=":material/search:", url_path="search_result")
 
@@ -54,8 +54,8 @@ search_result = st.Page("routes/search_result.py", title="Search Result", icon="
 if st.session_state.logged_in:
     pg = st.navigation(
         {
-            "Dashboard": [bugs, analysis_dashboard, cyber_map],
-            "Tools": [scrapper_page,search_page, intelligent_scrapper_page, screenshot_scrapper, search_result ],
+            "Dashboard": [bugs, analysis_dashboard, search_page ,cyber_map],
+            "Tools": [scrapper_page,intelligent_scrapper_page, screenshot_scrapper, search_result ],
             "Account": [logout_page],
 
         }

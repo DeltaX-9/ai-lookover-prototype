@@ -1,54 +1,18 @@
 import streamlit as st
+st.set_page_config(
+    page_title="Cyber Incident News Feed | Digital Fortress",
+    page_icon="🏂",
+    layout="wide",
+    initial_sidebar_state="collapsed",
+)
 import pandas as pd
 import json
 from datetime import datetime
 import time
 from streamlit_theme import st_theme
 from routes.component.news_card import render_news_card
+from routes.component.header import render_header
 news_items = json.loads(open("./data/buffer1.json").read())
-
-st.set_page_config(
-    page_title="Cyber Incident News Feed | Digital Fortress",
-    page_icon="🏂",
-    layout="wide",
-    initial_sidebar_state="auto",
-)
-
-
-custom_css = """
-<style>
-/* Customize sidebar background color */
-[data-testid="stSidebar"] {
-    background-color: #0c0c0d   ;
-    padding: 20px;
-    # border-radius: 15px;
-    border-right: 1px solid #fff;
-
-}
-
-/* Customize the font color and style */
-[data-testid="stSidebar"] .css-1v3fvcr p {
-    color: #4b0082;
-    font-size: 18px;
-    font-weight: bold;
-}
-
-/* Customize buttons inside the sidebar */
-[data-testid="stSidebar"] button {
-    background-color: #4b0082;
-    color: white;
-    border-radius: 10px;
-}
-
-/* Customize the slider inside the sidebar */
-[data-testid="stSidebar"] .stSlider {
-    background-color: #000;
-}
-</style>
-"""
-
-# Inject the CSS into the Streamlit app
-st.markdown(custom_css, unsafe_allow_html=True)
 
 
 
@@ -60,10 +24,9 @@ else:
     
 st.session_state.current_theme = current_theme
 
-print(current_theme)
-
+render_header("News Feed")
 st.title("Cyber Incident News Feed 📰")
-
+st.write("\n\n")
 ## 2 Column Layout with one column for the news feed and the other for the analysis
 col1, col2 = st.columns([2, 1])
 

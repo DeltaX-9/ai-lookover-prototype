@@ -1,0 +1,254 @@
+{
+    "Andaman and Nicobar Islands": {
+        "state_code": "35",
+        "Number of Attacks": "3",
+        "Type of Attack": "Phishing",
+        "Severity": "Low",
+        "Active Threats": "Yes"
+    },
+    "Andhra Pradesh": {
+        "state_code": "28",
+        "Number of Attacks": "186",
+        "Type of Attack": "Ransomware",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Arunachal Pradesh": {
+        "state_code": "12",
+        "Number of Attacks": "1",
+        "Type of Attack": "Data Breach",
+        "Severity": "Medium",
+        "Active Threats": "No"
+    },
+    "Assam": {
+        "state_code": "18",
+        "Number of Attacks": "76",
+        "Type of Attack": "Phishing",
+        "Severity": "Medium",
+        "Active Threats": "Yes"
+    },
+    "Bihar": {
+        "state_code": "10",
+        "Number of Attacks": "78",
+        "Type of Attack": "Malware",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Chandigarh": {
+        "state_code": "4",
+        "Number of Attacks": "37",
+        "Type of Attack": "Ransomware",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Chhattisgarh": {
+        "state_code": "22",
+        "Number of Attacks": "9",
+        "Type of Attack": "Phishing",
+        "Severity": "Medium",
+        "Active Threats": "Yes"
+    },
+    "Dadra and Nagar Haveli and Daman and Diu": {
+        "state_code": "26",
+        "Number of Attacks": "3",
+        "Type of Attack": "Malware",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Delhi": {
+        "state_code": "7",
+        "Number of Attacks": "30",
+        "Type of Attack": "Data Breach",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Goa": {
+        "state_code": "30",
+        "Number of Attacks": "5",
+        "Type of Attack": "Phishing",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Gujarat": {
+        "state_code": "24",
+        "Number of Attacks": "18",
+        "Type of Attack": "Ransomware",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Haryana": {
+        "state_code": "6",
+        "Number of Attacks": "11",
+        "Type of Attack": "Phishing",
+        "Severity": "Medium",
+        "Active Threats": "Yes"
+    },
+    "Himachal Pradesh": {
+        "state_code": "2",
+        "Number of Attacks": "4",
+        "Type of Attack": "Malware",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Jammu and Kashmir": {
+        "state_code": "1",
+        "Number of Attacks": "7",
+        "Type of Attack": "Data Breach",
+        "Severity": "Medium",
+        "Active Threats": "Yes"
+    },
+    "Jharkhand": {
+        "state_code": "20",
+        "Number of Attacks": "13",
+        "Type of Attack": "Ransomware",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Karnataka": {
+        "state_code": "29",
+        "Number of Attacks": "40",
+        "Type of Attack": "Phishing",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Kerala": {
+        "state_code": "32",
+        "Number of Attacks": "23",
+        "Type of Attack": "Malware",
+        "Severity": "Medium",
+        "Active Threats": "Yes"
+    },
+    "Ladakh": {
+        "state_code": "19",
+        "Number of Attacks": "1",
+        "Type of Attack": "Phishing",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Lakshadweep": {
+        "state_code": "31",
+        "Number of Attacks": "0",
+        "Type of Attack": "None",
+        "Severity": "None",
+        "Active Threats": "No"
+    },
+    "Madhya Pradesh": {
+        "state_code": "23",
+        "Number of Attacks": "17",
+        "Type of Attack": "Data Breach",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Maharashtra": {
+        "state_code": "27",
+        "Number of Attacks": "45",
+        "Type of Attack": "Ransomware",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Manipur": {
+        "state_code": "14",
+        "Number of Attacks": "2",
+        "Type of Attack": "Phishing",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Meghalaya": {
+        "state_code": "17",
+        "Number of Attacks": "3",
+        "Type of Attack": "Malware",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Mizoram": {
+        "state_code": "15",
+        "Number of Attacks": "1",
+        "Type of Attack": "Phishing",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Nagaland": {
+        "state_code": "13",
+        "Number of Attacks": "2",
+        "Type of Attack": "Data Breach",
+        "Severity": "Medium",
+        "Active Threats": "No"
+    },
+    "Odisha": {
+        "state_code": "21",
+        "Number of Attacks": "20",
+        "Type of Attack": "Ransomware",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Puducherry": {
+        "state_code": "34",
+        "Number of Attacks": "7",
+        "Type of Attack": "Phishing",
+        "Severity": "Medium",
+        "Active Threats": "Yes"
+    },
+    "Punjab": {
+        "state_code": "3",
+        "Number of Attacks": "22",
+        "Type of Attack": "Data Breach",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Rajasthan": {
+        "state_code": "8",
+        "Number of Attacks": "28",
+        "Type of Attack": "Ransomware",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Sikkim": {
+        "state_code": "11",
+        "Number of Attacks": "1",
+        "Type of Attack": "Phishing",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Tamil Nadu": {
+        "state_code": "33",
+        "Number of Attacks": "35",
+        "Type of Attack": "Phishing",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Telangana": {
+        "state_code": "0",
+        "Number of Attacks": "26",
+        "Type of Attack": "Ransomware",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "Tripura": {
+        "state_code": "16",
+        "Number of Attacks": "2",
+        "Type of Attack": "Phishing",
+        "Severity": "Low",
+        "Active Threats": "No"
+    },
+    "Uttarakhand": {
+        "state_code": "5",
+        "Number of Attacks": "9",
+        "Type of Attack": "Data Breach",
+        "Severity": "Medium",
+        "Active Threats": "No"
+    },
+    "Uttar Pradesh": {
+        "state_code": "9",
+        "Number of Attacks": "40",
+        "Type of Attack": "Ransomware",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    },
+    "West Bengal": {
+        "state_code": "19",
+        "Number of Attacks": "32",
+        "Type of Attack": "Phishing",
+        "Severity": "High",
+        "Active Threats": "Yes"
+    }
+}
