@@ -5,6 +5,7 @@ import plotly.express as px
 from datetime import datetime, timedelta
 import random
 from streamlit_theme import st_theme
+from api.backend import get_rss_feed
 st.set_page_config(page_title="Cyber News Feed Scraper", layout="wide")
 
 
@@ -42,7 +43,10 @@ st.markdown(f"""
         border: 1px solid #ffffff;
     }}
     .stSelectbox {{
-        color: #ffffff;
+        color: #000;
+    }}
+    .stTextInput>div>div>input {{
+        color: #000;
     }}
     .stTabs [data-baseweb="tab-list"] {{
         gap: 2px;
@@ -55,6 +59,15 @@ st.markdown(f"""
     }}
     .stTabs [aria-selected="true"] {{
         background-color: {tab_selected_bg_color};
+    }}
+
+    div[data-baseweb="select"] > div {{
+        color: black; /* default color */
+    }}
+
+    /* Change color of selected items */
+    div[data-baseweb="select"] span {{
+        color: black; /* color of selected items */
     }}
 </style>
 """, unsafe_allow_html=True)
@@ -96,6 +109,8 @@ def generate_sample_rss_data(url):
 # Main app
 st.title("Cyber News Feed Scraper")
 
+st.info("This is a Simulation of a Data Scraping from Web for Intelligence Agencies. We keep Scraping Data from Twitter, Reddit, News Websites and RSS Feeds in Real Time on Backend, to provide you with the latest information.", icon="ℹ️")
+
 # Initialize session state
 if 'twitter_data' not in st.session_state:
     st.session_state.twitter_data = pd.DataFrame()
@@ -105,7 +120,7 @@ if 'rss_data' not in st.session_state:
     st.session_state.rss_data = pd.DataFrame()
 
 # Tabs for different scrapers
-tab1, tab2, tab3, tab4 = st.tabs(["Twitter Scraper", "Reddit Scraper", "Website Scraper & Crawler", "RSS Feed Scraper"])
+tab1, tab2, tab3, tab4, tab5 = st.tabs(["Twitter Scraper", "Reddit Scraper", "Website Scraper & Crawler", "RSS Feed Scraper", "Screen-Shot Scraper"])   
 
 with tab1:
     st.header("𝕏 Twitter Scraper")
@@ -171,11 +186,20 @@ with tab4:
     data_respones = []
     if st.button("Run RSS Feed Scrap"):
         with st.spinner("Scraping RSS Feed..."):
-            for feed in rss_feed_select:
-                data_respones.append(get_hacker_news_feed())
+            data_respones = get_rss_feed({})
         st.success(f"Scraped {len(data_respones)} RSS Feeds")
-
+        flag = True
+    
+    ## Let the user download the data
+    # if st.button("Download RSS Feed Data"):
+    #     st.markdown(get_rss_feed({}), unsafe_allow_html=True)
+        
     st.write(data_respones)
+
+    with tab5:
+        st.header("Screen-Shot Scraper")
+        
+        input_url = st.text_input("Enter URL to take a screenshot")
 
 # Footer
 st.markdown("---")

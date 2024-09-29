@@ -12,7 +12,7 @@ from streamlit_theme import st_theme
 import numpy as np
 from routes.component.analysis_1 import analysis1
 from routes.component.header import render_header
-
+from api.backend import get_stats_analysis_overview
 
 ## Get Streamlit Theme
 theme = st_theme()
@@ -44,6 +44,7 @@ else:
 
 # Custom CSS (with subtle card styling)
 # Add the necessary CSS styles
+
 st.markdown(f"""
 <style>
     a.header-link {{
@@ -106,77 +107,31 @@ st.markdown(f"""
 </style>
 """, unsafe_allow_html=True)
 
-
-
-
-# # Define the header HTML
-# header_html = f"""
-# <div style="background-color:{color_scheme[f'{current_theme}_card_bg']}; padding:10px; border-radius:10px; border-bottom: 1px solid {color_scheme[f'{current_theme}_border']};">
-#     <nav class="header-nav" style="display:flex;justify-content:left;">
-#         <a href="/" style="margin-left: -5px" class="header-link" target="_self">News Feed</a>
-#         <a href="/search_page" class="header-link" target="_self">Search Engine</a>
-#         <a href="https://map.cybernews.wiki/" class="header-link">RealTime Cyber Map</a>
-#         <a href="/scrapper_page" class="header-link" target="_self">Scrappers</a>
-#         <a href="/scrapper_page" class="header-link" target="_self">Data Extraction</a>
-#         <a href="/scrapper_page" class="header-link" target="_self">Report Generation</a>
-#     </nav>
-# </div>
-# """
-
-# # Display the header
-# st.markdown(header_html, unsafe_allow_html=True)
-
 render_header("Analysis Dashboard")
 
-
-# Constants
-WINDOW_SIZE = 20  # Number of data points to display
-UPDATE_INTERVAL = 1  # Time between updates in seconds
-
-
-
-# Helper function for date generation
-def random_dates(start, end, n):
-    date_range = (end - start).days
-    return [start + timedelta(days=i) for i in range(n)]
-
-# Generate dummy data
-incident_types = ['Malware', 'Phishing', 'DDoS', 'Data Breach', 'Ransomware']
-affected_sectors = ['Government', 'Finance', 'Healthcare', 'Education', 'Critical Infrastructure']
-geographic_distribution = ['New Delhi', 'Mumbai', 'Bengaluru', 'Chennai', 'Hyderabad']
-severities = ['High', 'Medium', 'Low']
-
-start_date = datetime(2023, 1, 1)
-end_date = datetime(2023, 12, 31)
-
-# Generate dummy data for the line chart
-dates = random_dates(start_date, end_date, 180)
-incidents = [pd.Series(pd.date_range(start_date, end_date, freq='D')).map(lambda x: int(100 * (1 + 0.5 * (x.dayofyear / 365) + 0.1 * x.dayofweek))) for _ in range(5)]
-
-# Main title
-
+#Main title
 st.title("Dashboard")
 st.write("\n\n")
 tab_names = ["Overview", "Analytics", "Notifications"]
 tabs = st.tabs(tab_names)
 
+analysis_overview_data = get_stats_analysis_overview()
+print(analysis_overview_data)
 # Add content to each tab
 with tabs[0]:
     st.header("Overview")
     st.markdown("<b>Real-time updates on Cyber Incidents affecting India's critical infrastructure.</b>", unsafe_allow_html=True)
-    analysis1()
+    analysis1(analysis_overview_data)
 
-    # Add overview content here
+# Add overview content here
 with tabs[1]:
     st.header("Analytics")
     st.markdown("<b>Real-time updates on Cyber Incidents affecting India's critical infrastructure.</b>", unsafe_allow_html=True)
-    ## NEW FUNCTION
 
-    # Add analytics content here
+# Add analytics content here
 with tabs[2]:
     st.header("Notifications")
     st.markdown("<b>Real-time updates on Cyber Incidents affecting India's critical infrastructure.</b>", unsafe_allow_html=True)
 
 # Metrics
-
 st.write("\n\n")

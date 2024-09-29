@@ -2,7 +2,7 @@ import datetime
 import os
 import time
 import streamlit as st
-st.set_page_config(page_title="Exa-like Search UI", layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="Exa-like Search UI", layout="wide", initial_sidebar_state="collapsed")
 import streamlit.components.v1 as components
 from streamlit_javascript import st_javascript
 from routes.component.search_card import render_search_card
@@ -114,7 +114,7 @@ st.markdown("""
     </script>
 """, unsafe_allow_html=True)
 # Title and subtitle
-st.markdown("<h1 style='color: #F5F5F5'>The Cyber Threats, <span style='color: #4285f4;'>Organized</span></h1>", unsafe_allow_html=True)
+st.markdown("<h1 style='color: #F5F5F5'>Real-Time Search | The Cyber Threats, <span style='color: #4285f4;'>Organized</span></h1>", unsafe_allow_html=True)
 st.markdown("We search & scrap internet and using embeddings to understand meaning. [Learn more](#)")
 
 # Search input and button

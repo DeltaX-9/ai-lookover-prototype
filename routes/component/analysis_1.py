@@ -3,6 +3,7 @@ import time
 import streamlit as st
 import pandas as pd
 import plotly.graph_objects as go
+import plotly.express as px
 from plotly.subplots import make_subplots
 import altair as alt
 from datetime import datetime, timedelta
@@ -13,7 +14,7 @@ import numpy as np
 # # Set page config
 # st.set_page_config(layout="wide", page_title="Cyber Incident Feed", page_icon="🛡️")
 
-def analysis1():
+def analysis1(analysis_overview_data):
 
     ## Get Streamlit Theme
     current_theme = "dark"
@@ -85,9 +86,18 @@ def analysis1():
             padding: 15px;
             border-radius: 10px;
             margin-bottom: 10px;
+            transition: background-color 0.4s ease;
         }}
         .incident-card h4 {{
             margin-top: 0;
+        }}
+        .incident-card:hover {{
+            background-color: #f5f5f5;
+            color: #000;
+
+        }}
+        .incident-card:hover h4 {{
+            color: #000;
         }}
         .high-severity {{
             border-left: 4px solid #ff4b4b;
@@ -113,15 +123,23 @@ def analysis1():
             color: {color_scheme[f'{current_theme}_text']};
 
         }}
+
+        .incident-card-meter {{
+            background-color: {color_scheme[f'{current_theme}_card_bg']};
+            border: 1px solid {color_scheme[f'{current_theme}_border']};
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }}
+        
     </style>
     """, unsafe_allow_html=True)
-
     # Cards for key metrics    
     col1, col2, col3, col4 = st.columns(4)
-    col1.markdown('''<div class="incident-card">   <h4>Total Incidents  </h4>   <h2>2148</h2>   <p>+55.56% from last month</p> </div> ''', unsafe_allow_html=True)
-    col2.markdown('''<div class="incident-card">   <h4>Total Vulnerabilities</h4>   <h2>2148</h2>   <p>+55.56% from last month</p> </div> ''', unsafe_allow_html=True)
-    col3.markdown('''<div class="incident-card">   <h4>Total Ransomware</h4>   <h2>2148</h2>   <p>+55.56% from last month</p> </div> ''', unsafe_allow_html=True)
-    col4.markdown('''<div class="incident-card">   <h4>Total Data Breach</h4>   <h2>2148</h2>   <p>+55.56% from last month</p> </div> ''', unsafe_allow_html=True)
+    col1.markdown(f'''<div class="incident-card-meter">   <h4>Total Incidents  </h4>   <h2>{analysis_overview_data["total_incidents"]}</h2>   <p> +{round((analysis_overview_data["total_incidents"] / (analysis_overview_data["last_month_total_incidents"] / 100)) - 100, 2)}% from last month</p> </div> ''', unsafe_allow_html=True)
+    col2.markdown(f'''<div class="incident-card-meter">   <h4>Total Vulnerabilities</h4>   <h2>{analysis_overview_data["total_vulnerabilities"]}</h2>   <p>+{round((analysis_overview_data["total_vulnerabilities"] / (analysis_overview_data["last_month_total_vulnerabilities"] / 100)) - 100, 2)}% from last month</p> </div> ''', unsafe_allow_html=True)
+    col3.markdown(f'''<div class="incident-card-meter">   <h4>Total Ransomware</h4>   <h2>{analysis_overview_data["total_ransomware"]}</h2>   <p>+{round((analysis_overview_data["total_ransomware"] / (analysis_overview_data["last_month_total_ransomware"] / 100)) - 100, 2)}% from last month</p> </div> ''', unsafe_allow_html=True)
+    col4.markdown(f'''<div class="incident-card-meter">   <h4>Total Data Breach</h4>   <h2>{analysis_overview_data["total_data_breach"]}</h2>   <p>+{round((analysis_overview_data["total_data_breach"] / (analysis_overview_data["last_month_total_data_breach"] / 100)) - 100, 2)}% from last month</p> </div> ''', unsafe_allow_html=True)
 
     st.markdown("---") 
 
@@ -201,8 +219,8 @@ def analysis1():
     col1, col2, col3 = st.columns([3,2,1])
     
     with col1:
-        categories = ["January" , "Feburary" ,"March" ,"April", "May", "June", "July", "August", "September"]
-        values = [10, 15, 7, 12, 9, 13, 15, 10, 11]
+        categories = [datetime(2023, month, 1).strftime('%B') for month in range(1, len(analysis_overview_data["monthly_incident_distribution"])+1)]
+        values = analysis_overview_data["monthly_incident_distribution"]
 
         # Create the bar graph using Plotly
         fig = go.Figure(data=[go.Bar(x=categories, y=values, marker_color=f'{color_scheme[f"{current_theme}_text_opposite"]}')])
@@ -271,15 +289,7 @@ def analysis1():
         )
             
     with col2:
-        data = {
-        'trending_attack_words': [
-            'Ransomware Attack', 'Phishing Attack', 'Data Leak', 'DDoS Attack', 'Credential Stuffing', 
-            'Malware Infection', 'Zero-day Exploit', 'Insider Threat', 'SQL Injection', 'Advanced Persistent Threat (APT)'
-        ],
-        'percentage': [45, 30, 28, 25, 18, 15, 12, 10, 8, 5],
-        'impact_rate': ['High', 'Medium', 'High', 'Medium', 'Low', 'High', 'Critical', 'Medium', 'Low', 'Critical'],
-        'detection_rate': [75, 80, 70, 65, 55, 85, 40, 50, 60, 35],
-        }
+        data = analysis_overview_data["attack_word_analysis"]
 
         data_df = pd.DataFrame(data)
         with st.container(border=True):
@@ -303,138 +313,127 @@ def analysis1():
                             options=["Low", "Medium", "High", "Critical"],
                         ),
                     }, use_container_width=True)
-            
         
 
-    # # Tabs for different views
-    # tab1, tab2, tab3 = st.tabs(["Incident Types", "Affected Sectors", "Geographic Distribution"])
-
-    # with tab1:
-    #     col1, col2 = st.columns(2)
-    #     with col1:
-    #         st.markdown("### Incident Types")
-    #         for incident, count in zip(incident_types, [1200, 1000, 800, 600, 450]):
-    #             st.markdown(f'<div class="incident-card"><h4>{incident}</h4><p>{count}</p></div>', unsafe_allow_html=True)
-    #     with col2:
-    #         # Pie chart for Incident Types
-    #         fig = go.Figure(data=[go.Pie(labels=incident_types, values=[1200, 1000, 800, 600, 450], hole=.3)])
-    #         fig.update_layout(
-    #             height=300,
-    #             margin=dict(l=0, r=0, t=0, b=0)
-    #         )
-    #         st.plotly_chart(fig, use_container_width=True, theme="streamlit")
-
-    # with tab2:
-    #     col1, col2 = st.columns(2)
-    #     with col1:
-    #         st.markdown("### Affected Sectors")
-    #         for sector, count in zip(affected_sectors, [1500, 1200, 1000, 800, 650]):
-    #             st.markdown(f'<div class="incident-card"><h4>{sector}</h4><p>{count}</p></div>', unsafe_allow_html=True)
-    #     with col2:
-    #         # Bar chart for Affected Sectors
-    #         fig = go.Figure(data=[go.Bar(x=affected_sectors, y=[1500, 1200, 1000, 800, 650])])
-    #         fig.update_layout(
-    #             height=300,
-    #             margin=dict(l=0, r=0, t=0, b=0)
-    #         )
-    #         st.plotly_chart(fig, use_container_width=True, theme="streamlit")
-
-    # with tab3:
-    #     col1, col2 = st.columns(2)
-    #     with col1:
-    #         st.markdown("### Geographic Distribution")
-    #         for city, count in zip(geographic_distribution, [1200, 1000, 900, 800, 650]):
-    #             st.markdown(f'<div class="incident-card"><h4>{city}</h4><p>{count}</p></div>', unsafe_allow_html=True)
-    #     with col2:
-    #         # Choropleth map for Geographic Distribution (simplified)
-    #         st.markdown("Map visualization would go here")
-
-    # Recent Incidents and Alerts
-    col1, col2 = st.columns(2)
+    col1, col2 = st.columns([2, 2])
 
     with col1:
-        st.subheader("Recent Incidents")
-        incidents = [
-            {"type": "Ransomware Attack", "sector": "Government Sector", "time": "2h ago", "severity": "high"},
-            {"type": "Phishing Campaign", "sector": "Finance Sector", "time": "4h ago", "severity": "medium"},
-            {"type": "DDoS Attack Mitigated", "sector": "Critical Infrastructure", "time": "8h ago", "severity": "low"},
-            {"type": "Data Breach Detected", "sector": "Healthcare Sector", "time": "12h ago", "severity": "high"}
-        ]
-        for incident in incidents:
-            st.markdown(f"""
-            <div class="incident-card {incident['severity']}-severity">
-                <h4>{incident['type']}</h4>
-                <p>Affected: {incident['sector']}</p>
-                <p><small>{incident['time']}</small></p>
-            </div>
-            """, unsafe_allow_html=True)
+        with st.container(border=True):
+            # Generate sample data: Date range and random incident counts
+            np.random.seed(42)
+            date_range = pd.date_range(start="2024-01-01", end="2024-03-31", freq='D')
+            incident_counts = np.random.randint(1, 20, size=len(date_range))
+
+            # Create a sample DataFrame
+            data = pd.DataFrame({
+                'Date': date_range,
+                'Incidents': incident_counts
+            })
+
+            # Resample data to get weekly incident counts
+            weekly_data = data.resample('W', on='Date').sum()
+
+            # Calculate percentage change from the previous week
+            weekly_data['Percent_Change'] = weekly_data['Incidents'].pct_change() * 100
+
+            # Calculate mean and standard deviation
+            mean_incidents = weekly_data['Incidents'].mean()
+            std_dev_incidents = weekly_data['Incidents'].std()
+
+            # Streamlit App
+            # Display summary statistics
+            # st.write(f"Mean Incidents per Week: {mean_incidents:.2f}")
+            # st.write(f"Standard Deviation of Weekly Incidents: {std_dev_incidents:.2f}")
+            # Plot a time-series graph using Plotly
+            
+            px.defaults.color_discrete_sequence = [color_scheme[f'{current_theme}_text_opposite']]
+            fig = px.line(weekly_data, x=weekly_data.index, y='Incidents', title='Incident Volume Analysis', 
+                        labels={'Date':'Date', 'Incidents':'Number of Incidents'})
+            st.plotly_chart(fig)
+
+        with st.container(border=True):
+            st.subheader("Recent Incidents")
+            incidents = [
+                {"type": "Ransomware Attack", "sector": "Government Sector", "time": "2h ago", "severity": "high"},
+                {"type": "Phishing Campaign", "sector": "Finance Sector", "time": "4h ago", "severity": "medium"},
+                {"type": "DDoS Attack Mitigated", "sector": "Critical Infrastructure", "time": "8h ago", "severity": "low"},
+                {"type": "Data Breach Detected", "sector": "Healthcare Sector", "time": "12h ago", "severity": "high"}
+            ]
+            for incident in incidents:
+                st.markdown(f"""
+                <div class="incident-card {incident['severity']}-severity">
+                    <h4>{incident['type']}</h4>
+                    <p>Affected: {incident['sector']}</p>
+                    <p><small>{incident['time']}</small></p>
+                </div>
+                """, unsafe_allow_html=True)
 
     with col2:
-        st.subheader("Alerts")
-        alerts = [
-            {"name": "John Doe", "message": "Ransomware attack detected in the government sector.", "time": "2h ago"},
-            {"name": "Sarah Miller", "message": "Phishing campaign targeting the finance sector.", "time": "4h ago"},
-            {"name": "Michael Kumar", "message": "DDoS attack on critical infrastructure mitigated.", "time": "8h ago"},
-            {"name": "Lisa Rao", "message": "Data breach detected in the healthcare sector.", "time": "12h ago"}
-        ]
-        for alert in alerts:
-            st.markdown(f"""
-            <div class="incident-card">
-                <h4>{alert['name']}</h4>
-                <p>{alert['message']}</p>
-                <p><small>{alert['time']}</small></p>
-            </div>
-            """, unsafe_allow_html=True)
-            
-        # Directly using the datetime strings, no need to convert
-            render_news_card(
-                "Ransomware Attack on Power Grid", 
-                "Critical infrastructure targeted, disrupting power supply in several states.", 
-                "Wed Sep 04 20:03:33 +0000 2024", 
-                "CyberNews", 
-                "https://cybernews.wiki", 
-                "Cybersecurity", 
-                "High", 
-                "Global", 
-                ["Cybersecurity", "Incident"]
-            )
+        with st.container(border=True):
+            st.subheader("Alerts")
+            alerts = [
+                {"name": "John Doe", "message": "Ransomware attack detected in the government sector.", "time": "2h ago"},
+                {"name": "Sarah Miller", "message": "Phishing campaign targeting the finance sector.", "time": "4h ago"},
+                {"name": "Michael Kumar", "message": "DDoS attack on critical infrastructure mitigated.", "time": "8h ago"},
+                {"name": "Lisa Rao", "message": "Data breach detected in the healthcare sector.", "time": "12h ago"}
+            ]
+            for alert in alerts:
+                st.markdown(f"""
+                <div class="incident-card">
+                    <h4>{alert['name']}</h4>
+                    <p>{alert['message']}</p>
+                    <p><small>{alert['time']}</small></p>
+                </div>
+                """, unsafe_allow_html=True)
+                
+            # Directly using the datetime strings, no need to convert
+                render_news_card(
+                    "Ransomware Attack on Power Grid", 
+                    "Critical infrastructure targeted, disrupting power supply in several states.", 
+                    "Wed Sep 04 20:03:33 +0000 2024", 
+                    "CyberNews", 
+                    "https://cybernews.wiki", 
+                    "Cybersecurity", 
+                    "High", 
+                    "Global", 
+                    ["Cybersecurity", "Incident"]
+                )
 
-            render_news_card(
-                "Surge in Phishing Attacks", 
-                "Cybercriminals targeting government and financial institutions.", 
-                "Wed Sep 04 20:03:33 +0000 2024", 
-                "CyberNews", 
-                "https://cybernews.wiki", 
-                "Cybersecurity", 
-                "Medium", 
-                "Global", 
-                ["Cybersecurity", "Incident"]
-            )
+                render_news_card(
+                    "Surge in Phishing Attacks", 
+                    "Cybercriminals targeting government and financial institutions.", 
+                    "Wed Sep 04 20:03:33 +0000 2024", 
+                    "CyberNews", 
+                    "https://cybernews.wiki", 
+                    "Cybersecurity", 
+                    "Medium", 
+                    "Global", 
+                    ["Cybersecurity", "Incident"]
+                )
 
-            render_news_card(
-                "Malware Outbreak in IT Sector", 
-                "Widespread infection affecting software development firms.", 
-                "Wed Sep 04 20:03:33 +0000 2024", 
-                "CyberNews", 
-                "https://cybernews.wiki", 
-                "Cybersecurity", 
-                "Low", 
-                "Global", 
-                ["Cybersecurity", "Incident"]
-            )
+                render_news_card(
+                    "Malware Outbreak in IT Sector", 
+                    "Widespread infection affecting software development firms.", 
+                    "Wed Sep 04 20:03:33 +0000 2024", 
+                    "CyberNews", 
+                    "https://cybernews.wiki", 
+                    "Cybersecurity", 
+                    "Low", 
+                    "Global", 
+                    ["Cybersecurity", "Incident"]
+                )
 
-            render_news_card(
-    "Suspected State-Sponsored Cyber Attack", 
-    "Critical government systems targeted, sensitive data compromised.", 
-    "Wed Sep 04 20:03:33 +0000 2024", 
-    "CyberNews", 
-    "https://cybernews.wiki", 
-    "Cybersecurity", 
-    "High", 
-    "Global", 
-    ["Cybersecurity", "Incident"]
-)
-
+                render_news_card(
+                    "Suspected State-Sponsored Cyber Attack", 
+                    "Critical government systems targeted, sensitive data compromised.", 
+                    "Wed Sep 04 20:03:33 +0000 2024", 
+                    "CyberNews", 
+                    "https://cybernews.wiki", 
+                    "Cybersecurity", 
+                    "High", 
+                    "Global", 
+                    ["Cybersecurity", "Incident"]
+                )
 
     # # Trending and Critical Incidents
     # col1, col2 = st.columns(2)

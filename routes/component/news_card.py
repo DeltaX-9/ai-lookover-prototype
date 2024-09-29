@@ -4,7 +4,7 @@ import json
 from datetime import datetime
 import time
 from streamlit_theme import st_theme
-
+import tldextract
 if "current_theme" not in st.session_state:
     st.session_state.current_theme = st_theme(key="123")["base"]
     
@@ -28,15 +28,13 @@ color_scheme = {
 }
 def render_news_card(title, summary, date_string, source, link, classification="Unclassified", priority="Low", region="Global", tags=["Cybersecurity"]):
     # Define the format string
-    format_string = "%a %b %d %H:%M:%S %z %Y"
-    # Parse the date-time string
-    parsed_date = datetime.strptime(date_string, format_string)
+    date_string = date_string.replace('Z', '+00:00')
 
-    timestamp = datetime.fromisoformat(str(parsed_date))
+# Parse the date-time string
+    parsed_date = datetime.fromisoformat(date_string)
 
     # Format the timestamp
-    formatted_timestamp = timestamp.strftime('%d %B %Y, %I:%M %p %Z')
-    
+    formatted_timestamp = parsed_date.strftime('%d %B %Y, %I:%M %p %Z')
 
     if tags is None or len(tags) == 0:
         tags = ["Cybersecurity", "Incident"]
@@ -66,7 +64,7 @@ def render_news_card(title, summary, date_string, source, link, classification="
             <p style="margin: 0 0 16px 0; color: {color_scheme[f"{current_theme}_text_opposite"]};; font-size: 15px; line-height: 1.6;">{summary}</p>
             <div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: {color_scheme[f"{current_theme}_text_opposite"]}; margin-bottom: 12px;">
                 <span><strong>Posted at:</strong> {formatted_timestamp}</span>
-                <a href="https://x.com/{source}" target="_blank" style="text-decoration: none; color: inherit;"><span><strong>Source:</strong> {source}</span></a>
+                <a href="{link}" target="_blank" style="text-decoration: none; color: inherit;"><span><strong>Source:</strong> {source} [<u>{(tldextract.extract(link)).domain.capitalize()}</u>]</span></a>
                 <span><strong>Region:</strong> {region}</span>
             </div>
             <div style="margin-top: 12px;">

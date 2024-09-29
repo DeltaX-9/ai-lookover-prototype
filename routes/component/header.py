@@ -82,10 +82,10 @@ def render_header(current_page):
     header_pages = [
         {"name": "News Feed", "link": "/", "icon": "📰", "target": "_self"},
         {"name": "Analysis Dashboard", "link": "/analysis", "icon": "📊", "target": "_self"},
-        {"name": "Search Engine", "link": "/search", "icon": "🔍", "target": "_self"},
+        {"name": "Search Engine (Real-Time)", "link": "/search", "icon": "🔍", "target": "_self"},
         {"name": "Real-Time Cyber Threat Attack", "link": "https://map.cybernews.wiki/", "icon": "🗺️", "target": "_blank"},
         {"name": "Scrappers", "link": "/scrapper", "icon": "🤖", "target": "_self"},
-        {"name": "Data Extraction", "link": "/scrapper", "icon": "📊", "target": "_self"},
+        # {"name": "Data Extraction", "link": "/scrapper", "icon": "📊", "target": "_self"},
         {"name": "Report Generation", "link": "/scrapper", "icon": "📄", "target": "_self"}
     ]
 
