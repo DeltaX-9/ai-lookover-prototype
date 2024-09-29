@@ -10,3 +10,4 @@ streamlit_folium
 plotly
 st-theme
 streamlit-javascript
+tldextract
