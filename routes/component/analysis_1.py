@@ -386,54 +386,54 @@ def analysis1(analysis_overview_data):
                 </div>
                 """, unsafe_allow_html=True)
                 
-            # Directly using the datetime strings, no need to convert
-                render_news_card(
-                    "Ransomware Attack on Power Grid", 
-                    "Critical infrastructure targeted, disrupting power supply in several states.", 
-                    "2024-09-04T20:03:33.000Z", 
-                    "CyberNews", 
-                    "https://cybernews.wiki", 
-                    "Cybersecurity", 
-                    "High", 
-                    "Global", 
-                    ["Cybersecurity", "Incident"]
-                )
+            # # Directly using the datetime strings, no need to convert
+            #     render_news_card(
+            #         "Ransomware Attack on Power Grid", 
+            #         "Critical infrastructure targeted, disrupting power supply in several states.", 
+            #         "2024-09-04T20:03:33.000Z", 
+            #         "CyberNews", 
+            #         "https://cybernews.wiki", 
+            #         "Cybersecurity", 
+            #         "High", 
+            #         "Global", 
+            #         ["Cybersecurity", "Incident"]
+            #     )
 
-                render_news_card(
-                    "Surge in Phishing Attacks", 
-                    "Cybercriminals targeting government and financial institutions.", 
-                    "2024-09-04T20:03:33.000Z", 
-                    "CyberNews", 
-                    "https://cybernews.wiki", 
-                    "Cybersecurity", 
-                    "Medium", 
-                    "Global", 
-                    ["Cybersecurity", "Incident"]
-                )
+            #     render_news_card(
+            #         "Surge in Phishing Attacks", 
+            #         "Cybercriminals targeting government and financial institutions.", 
+            #         "2024-09-04T20:03:33.000Z", 
+            #         "CyberNews", 
+            #         "https://cybernews.wiki", 
+            #         "Cybersecurity", 
+            #         "Medium", 
+            #         "Global", 
+            #         ["Cybersecurity", "Incident"]
+            #     )
 
-                render_news_card(
-                    "Malware Outbreak in IT Sector", 
-                    "Widespread infection affecting software development firms.", 
-                    "2024-09-04T20:03:33.000Z", 
-                    "CyberNews", 
-                    "https://cybernews.wiki", 
-                    "Cybersecurity", 
-                    "Low", 
-                    "Global", 
-                    ["Cybersecurity", "Incident"]
-                )
+            #     render_news_card(
+            #         "Malware Outbreak in IT Sector", 
+            #         "Widespread infection affecting software development firms.", 
+            #         "2024-09-04T20:03:33.000Z", 
+            #         "CyberNews", 
+            #         "https://cybernews.wiki", 
+            #         "Cybersecurity", 
+            #         "Low", 
+            #         "Global", 
+            #         ["Cybersecurity", "Incident"]
+            #     )
 
-                render_news_card(
-                    "Suspected State-Sponsored Cyber Attack", 
-                    "Critical government systems targeted, sensitive data compromised.", 
-                    "2024-09-04T20:03:33.000Z", 
-                    "CyberNews", 
-                    "https://cybernews.wiki", 
-                    "Cybersecurity", 
-                    "High", 
-                    "Global", 
-                    ["Cybersecurity", "Incident"]
-                )
+            #     render_news_card(
+            #         "Suspected State-Sponsored Cyber Attack", 
+            #         "Critical government systems targeted, sensitive data compromised.", 
+            #         "2024-09-04T20:03:33.000Z", 
+            #         "CyberNews", 
+            #         "https://cybernews.wiki", 
+            #         "Cybersecurity", 
+            #         "High", 
+            #         "Global", 
+            #         ["Cybersecurity", "Incident"]
+            #     )
 
     # # Trending and Critical Incidents
     # col1, col2 = st.columns(2)
