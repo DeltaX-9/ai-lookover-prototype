@@ -6,7 +6,7 @@ import os
 import json
 from folium.plugins import Fullscreen  # Import Fullscreen plugin
 
-st.set_page_config(layout="wide", page_title="Cyber Attack Map", page_icon="🌐",initial_sidebar_state="collapsed")
+st.set_page_config(layout="wide", page_title="Cyber Attack Map", page_icon="🌐",initial_sidebar_state="expanded")
 
 # Add GeoJson layer with popup to show more info
 def style_function(feature):

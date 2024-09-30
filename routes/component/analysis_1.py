@@ -390,7 +390,7 @@ def analysis1(analysis_overview_data):
                 render_news_card(
                     "Ransomware Attack on Power Grid", 
                     "Critical infrastructure targeted, disrupting power supply in several states.", 
-                    "Wed Sep 04 20:03:33 +0000 2024", 
+                    "2024-09-04T20:03:33.000Z", 
                     "CyberNews", 
                     "https://cybernews.wiki", 
                     "Cybersecurity", 
@@ -402,7 +402,7 @@ def analysis1(analysis_overview_data):
                 render_news_card(
                     "Surge in Phishing Attacks", 
                     "Cybercriminals targeting government and financial institutions.", 
-                    "Wed Sep 04 20:03:33 +0000 2024", 
+                    "2024-09-04T20:03:33.000Z", 
                     "CyberNews", 
                     "https://cybernews.wiki", 
                     "Cybersecurity", 
@@ -414,7 +414,7 @@ def analysis1(analysis_overview_data):
                 render_news_card(
                     "Malware Outbreak in IT Sector", 
                     "Widespread infection affecting software development firms.", 
-                    "Wed Sep 04 20:03:33 +0000 2024", 
+                    "2024-09-04T20:03:33.000Z", 
                     "CyberNews", 
                     "https://cybernews.wiki", 
                     "Cybersecurity", 
@@ -426,7 +426,7 @@ def analysis1(analysis_overview_data):
                 render_news_card(
                     "Suspected State-Sponsored Cyber Attack", 
                     "Critical government systems targeted, sensitive data compromised.", 
-                    "Wed Sep 04 20:03:33 +0000 2024", 
+                    "2024-09-04T20:03:33.000Z", 
                     "CyberNews", 
                     "https://cybernews.wiki", 
                     "Cybersecurity", 

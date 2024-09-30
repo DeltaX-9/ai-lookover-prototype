@@ -19,6 +19,12 @@ def get_rss_feed(event):
     return response.json()
 
 
+def  get_twitter_data(event):
+    return requests.get(
+        f'{BASE_URL}/scrapper/twitter?query={event["query"]},ransomware&max_item={event["max_item"]}'
+    ).json()
+
+
 def get_stats_analysis_overview():
     response = requests.get(
         f'{BASE_URL}/stats/66f8157ff5dd40bb579fbc65'
@@ -34,3 +40,4 @@ def news_feed_index_search_api(event):
     )
 
     return response.json()
+
