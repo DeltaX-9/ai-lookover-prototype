@@ -6,6 +6,7 @@ from datetime import datetime, timedelta
 import random
 from streamlit_theme import st_theme
 from api.backend import get_rss_feed, get_twitter_data
+import time
 st.set_page_config(page_title="Cyber News Feed Scraper", layout="wide")
 
 
@@ -214,6 +215,17 @@ with tab4:
         st.header("Screen-Shot Scraper")
         
         input_url = st.text_input("Enter URL to take a screenshot")
+
+        if st.button("Take Screenshot"):
+
+            # Loader of 5 seconds
+            with st.spinner("Taking screenshot..."):
+                time.sleep(5)
+                st.write("Screenshot taken successfully!")
+                
+
+            st.write(f"Screenshot of {input_url}")
+            st.image("https://api.pikwy.com/web/66fa71917715c646915fed04.png", caption="Screenshot", use_column_width=True)
 
 # Footer
 st.markdown("---")

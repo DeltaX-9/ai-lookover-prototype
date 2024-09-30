@@ -184,8 +184,8 @@ with col1:
             serach_config["query"] = search_input
             serach_input = search_page_config(serach_config)
             # Simulating the data fetching process with a sample function
-            # result = search_api(serach_input)
-            result = sample_data()
+            result = search_api(serach_input)
+            # result = sample_data()
         
         # Once the spinner ends, display the results in card view
         for i, item in enumerate(result["results"]):
