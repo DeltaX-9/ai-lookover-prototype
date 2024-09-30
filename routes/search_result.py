@@ -1,7 +1,7 @@
 import streamlit as st
 import streamlit.components.v1 as components
 
-st.set_page_config(page_title="Exa-like Search UI", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="Real time Search", layout="wide", initial_sidebar_state="collapsed")
 
 # Custom CSS
 custom_css = """

@@ -2,7 +2,7 @@ import datetime
 import os
 import time
 import streamlit as st
-st.set_page_config(page_title="Exa-like Search UI", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="Real Time Search", layout="wide", initial_sidebar_state="collapsed")
 import streamlit.components.v1 as components
 from streamlit_javascript import st_javascript
 from routes.component.search_card import render_search_card
