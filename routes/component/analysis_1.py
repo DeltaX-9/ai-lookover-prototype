@@ -468,15 +468,15 @@ def analysis1(analysis_overview_data):
     #         </div>
     #         """, unsafe_allow_html=True)
 
-    while True:
-        # Update data
-        st.session_state.data = update_data(st.session_state.data)
+    # while True:
+    #     # Update data
+    #     st.session_state.data = update_data(st.session_state.data)
         
-        # Recreate the chart with updated data
-        fig = create_line_chart(st.session_state.data)
+    #     # Recreate the chart with updated data
+    #     fig = create_line_chart(st.session_state.data)
         
-        # Update the displayed chart
-        chart_placeholder.plotly_chart(fig, use_container_width=True, theme="streamlit")
+    #     # Update the displayed chart
+    #     chart_placeholder.plotly_chart(fig, use_container_width=True, theme="streamlit")
         
-        # Wait for UPDATE_INTERVAL seconds
-        time.sleep(UPDATE_INTERVAL)
+    #     # Wait for UPDATE_INTERVAL seconds
+    #     time.sleep(UPDATE_INTERVAL)
