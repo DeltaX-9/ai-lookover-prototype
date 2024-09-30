@@ -31,10 +31,19 @@ if "chat_engine" not in st.session_state.keys():
         })
         
         documents.append(Document(text=text["data"][0]["content"]["original_text"], id = text["data"][0]["id"]))
-
+        st.write("Source: "+str(text["data"][0]["id"]))
         index = VectorStoreIndex.from_documents(documents=documents)
 
-    st.session_state.chat_engine = index.as_chat_engine(chat_mode="context", verbose=True)
+    st.session_state.chat_engine = index.as_chat_engine(
+    chat_mode="condense_plus_context",
+    context_prompt=(
+    "You are a chatbot, and a cyber security expert. (NOTE: DON'T MADE UP FACTS NOR PROVIDE FALSE INFORMATION)"
+        "Discussing the following news article with a user.: "
+        "{context_str}"
+        "\nInstruction: Use the previous chat history, or the context above, to interact and help the user."
+    ),
+    verbose=False,
+)
     
 
 def stream_response(streaming_response):
@@ -50,9 +59,13 @@ def stream_response(streaming_response):
 st.title(f"Chat With The News")
 
 if "messages" not in st.session_state.keys():
-    st.session_state.messages = [
-        {"role": "assistant", "content": "Ask me questions ..."}
-    ]
+    with st.spinner("Thinking..."):
+        st.session_state.messages = [ ]
+        response_iter = st.session_state.chat_engine.chat("Summary of the news")
+        st.session_state.messages.append({"role": "user", "content": "Summary of the news"})
+        st.session_state.messages.append({"role": "assistant", "content": response_iter.response})
+        st.session_state.messages.append({"role": "assistant", "content": "What questions do you have about the news?"})
+
 prompt = st.chat_input("Your question")
 
 if prompt:  
