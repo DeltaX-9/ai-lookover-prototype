@@ -96,10 +96,10 @@ with col1:
                 classification=item["threat_info"]["threat_type"],
                 tags=item["content"]["keywords"],
                 priority=(item["threat_info"]["severity"]).capitalize(),
+                item_id=str(item["id"]),
             ),
             unsafe_allow_html=True
         )
-
     # Display pagination information
     st.write(f"Showing {start_index}-{start_index + ITEMS_PER_PAGE} of {total_filtered_items} news items.")
 

@@ -61,6 +61,23 @@ if st.session_state.logged_in:
         }
     )
 
+    try:
+        if "ai" in st.query_params:
+            st.session_state.id_for_ai = st.query_params["id"]
+            bugs = st.Page("routes/cyber_news.py", title="Cyber Incident News Feed", icon=":material/newspaper:",url_path="news")
+            ai_chat = st.Page("routes/ai_chat.py", title="AI Chat", icon=":material/chat:", url_path="chat", default=True)
+            pg = st.navigation(
+        {
+            "Dashboard": [bugs, analysis_dashboard, search_page ,cyber_map],
+            "Tools": [scrapper_page,intelligent_scrapper_page, screenshot_scrapper, search_result ],
+            "Account": [logout_page],
+            "AI": [ai_chat]
+        }
+    )   
+    
+    except:
+        pass
+
     
 else:
     pg = st.navigation([login_page])

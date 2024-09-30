@@ -26,7 +26,7 @@ color_scheme = {
     "light_bg_selected": "#d4d4d4",
     "light_hypertext": "#2e9aff"
 }
-def render_news_card(title, summary, date_string, source, link, classification="Unclassified", priority="Low", region="Global", tags=["Cybersecurity"]):
+def render_news_card(title, summary, date_string, source, link, classification="Unclassified", priority="Low", region="Global", tags=["Cybersecurity"], item_id=None):
     # Define the format string
     date_string = date_string.replace('Z', '+00:00')
 
@@ -71,9 +71,13 @@ def render_news_card(title, summary, date_string, source, link, classification="
                 {tag_html}
             </div>
         </div>
-        <div style="background-color: {color_scheme[f"{current_theme}_border"]};; padding: 12px 16px; text-align: right;">
+        <div style="background-color: {color_scheme[f"{current_theme}_border"]}; justify-content: space-between; padding: 12px 16px; text-align: right;">
             <a href="{link}" target="_blank" style="text-decoration: none; color: {color_scheme[f"{current_theme}_hypertext"]}; font-weight: bold; font-size: 14px;">Read Full Report →</a>
+              <a href="{'?ai=true&id='+item_id}" target="_self"  style="text-decoration: none; color: {color_scheme[f"{current_theme}_hypertext"]}; font-weight: bold; font-size: 14px;">chat with ai</a>
         </div>
+
+
+
     </div>
     """
 
