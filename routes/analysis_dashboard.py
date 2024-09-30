@@ -11,6 +11,7 @@ from datetime import datetime, timedelta
 from streamlit_theme import st_theme
 import numpy as np
 from routes.component.analysis_1 import analysis1
+from routes.component.analysis_2 import analysis2
 from routes.component.header import render_header
 from api.backend import get_stats_analysis_overview
 
@@ -127,6 +128,7 @@ with tabs[0]:
 with tabs[1]:
     st.header("Analytics")
     st.markdown("<b>Real-time updates on Cyber Incidents affecting India's critical infrastructure.</b>", unsafe_allow_html=True)
+    analysis2(analysis_overview_data)
 
 # Add analytics content here
 with tabs[2]:

@@ -11,3 +11,5 @@ plotly
 st-theme
 streamlit-javascript
 tldextract
+wordcloud
+reportlab

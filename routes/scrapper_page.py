@@ -5,7 +5,7 @@ import plotly.express as px
 from datetime import datetime, timedelta
 import random
 from streamlit_theme import st_theme
-from api.backend import get_rss_feed
+from api.backend import get_rss_feed, get_twitter_data
 st.set_page_config(page_title="Cyber News Feed Scraper", layout="wide")
 
 
@@ -46,7 +46,7 @@ st.markdown(f"""
         color: #000;
     }}
     .stTextInput>div>div>input {{
-        color: #000;
+        color: #fff;
     }}
     .stTabs [data-baseweb="tab-list"] {{
         gap: 2px;
@@ -124,45 +124,59 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs(["Twitter Scraper", "Reddit Scraper", "We
 
 with tab1:
     st.header("𝕏 Twitter Scraper")
-    twitter_query = st.text_input("Enter Twitter search query")
+    twitter_query = st.text_input("Enter Twitter search query [comma separated for multiple queries]")
     twitter_count = st.number_input("Number of tweets to scrape", min_value=10, max_value=100, value=50)
     
     if st.button("Run Twitter Scraper"):
         with st.spinner("Scraping Twitter..."):
-            st.session_state.twitter_data = generate_sample_twitter_data(twitter_query, twitter_count)
-        st.success(f"Scraped {len(st.session_state.twitter_data)} tweets")
+            st.session_state.twitter_data = get_twitter_data({
+                "query": twitter_query,
+                "max_item": twitter_count
+            })
+
+        if not st.session_state.twitter_data:
+            st.error("No data found. Please try again.")
+        else:
+            st.success(f"Scraped {len(st.session_state.twitter_data)} tweets")
+            st.dataframe(st.session_state.twitter_data)
+
+            st.write(st.session_state.twitter_data)
+
     
-    if not st.session_state.twitter_data.empty:
-        st.subheader("Twitter Data")
-        st.dataframe(st.session_state.twitter_data)
+    # if not st.session_state.twitter_data:
+    #     st.subheader("Twitter Data")
         
-        # Visualize Twitter data
-        fig = px.histogram(st.session_state.twitter_data, x='created_at', title='Tweet Frequency Over Time')
-        st.plotly_chart(fig)
+    #     # Visualize Twitter data
+    #     fig = px.histogram(st.session_state.twitter_data, x='created_at', title='Tweet Frequency Over Time')
+    #     st.plotly_chart(fig)
 
 with tab2:
     st.header("Reddit Scraper")
     subreddit = st.text_input("Enter subreddit name")
-    reddit_limit = st.number_input("Number of posts to scrape", min_value=10, max_value=1000, value=100)
+    reddit_limit = st.number_input("Number of posts to scrape", min_value=5, max_value=50, value=50)
     
     if st.button("Run Reddit Scraper"):
-        with st.spinner("Scraping Reddit..."):
-            st.session_state.reddit_data = generate_sample_reddit_data(subreddit, reddit_limit)
-        st.success(f"Scraped {len(st.session_state.reddit_data)} Reddit posts")
-    
-    if not st.session_state.reddit_data.empty:
-        st.subheader("Reddit Data")
-        st.dataframe(st.session_state.reddit_data)
+        if not subreddit:
+            st.error("Please enter a subreddit name")
         
-        # Visualize Reddit data
-        fig = px.scatter(st.session_state.reddit_data, x='created_utc', y='score', 
-                         size='num_comments', hover_data=['title'], 
-                         title='Reddit Post Scores Over Time')
-        st.plotly_chart(fig)
+        if len(subreddit) > 0:
+            with st.spinner("Scraping Reddit..."):
+                st.session_state.reddit_data = generate_sample_reddit_data(subreddit, reddit_limit)
+            st.success(f"Scraped {len(st.session_state.reddit_data)} Reddit posts")
+    
+        if not st.session_state.reddit_data.empty:
+            st.subheader("Reddit Data")
+            st.dataframe(st.session_state.reddit_data)
+            
+            # Visualize Reddit data
+            fig = px.scatter(st.session_state.reddit_data, x='created_utc', y='score', 
+                            size='num_comments', hover_data=['title'], 
+                            title='Reddit Post Scores Over Time')
+            st.plotly_chart(fig)
 
 with tab3:
     st.header("🌐 Website Scraper & Crawler")
-    rss_url = st.text_input("Enter RSS Feed URL")
+    rss_url = st.text_input("Enter URL")
     
     if st.button("Run Web Scraper"):
         with st.spinner("Scraping RSS Feed..."):
