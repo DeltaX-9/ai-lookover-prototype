@@ -1,16 +1,17 @@
 import streamlit as st
+st.set_page_config(layout="wide", page_title="AI Chat with News", page_icon="🕵️‍♂️", initial_sidebar_state="collapsed")
 from llama_index.llms.gemini import Gemini
 from llama_index.embeddings.gemini import GeminiEmbedding
 from llama_index.core import VectorStoreIndex
 from llama_index.core import Settings
 from llama_index.core.schema import Document
-
+from routes.component.header import render_header
 from api.backend import news_feed_index_search_api
 import os 
 import dotenv
 dotenv.load_dotenv()
 
-
+render_header("")
 
 
 if "chat_engine" not in st.session_state.keys():
@@ -48,7 +49,6 @@ def stream_response(streaming_response):
 
 st.title(f"Chat With The News")
 
-st.info(f"For more information about the project, contact @ Abhisht")
 if "messages" not in st.session_state.keys():
     st.session_state.messages = [
         {"role": "assistant", "content": "Ask me questions ..."}

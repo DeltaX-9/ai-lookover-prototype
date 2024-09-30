@@ -125,7 +125,7 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs(["Twitter Scraper", "Reddit Scraper", "We
 with tab1:
     st.header("𝕏 Twitter Scraper")
     twitter_query = st.text_input("Enter Twitter search query [comma separated for multiple queries]")
-    twitter_count = st.number_input("Number of tweets to scrape", min_value=10, max_value=100, value=50)
+    twitter_count = st.number_input("Number of tweets to scrape", min_value=1, max_value=10, value=3)
     
     if st.button("Run Twitter Scraper"):
         with st.spinner("Scraping Twitter..."):

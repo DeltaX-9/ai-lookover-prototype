@@ -1,7 +1,6 @@
 from dotenv import load_dotenv
 load_dotenv()
 import streamlit as st
-from routes.intelligent_scrapper_page import intelligent_scrapper_page
 from routes.screenshot_scrapper import screenshot_scrapper
 
 # Initialize session state for login
