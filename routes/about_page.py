@@ -3,7 +3,7 @@ st.set_page_config(page_title="SIH 2024 | About Us", page_icon="🔍", layout="w
 
 from routes.component.header import render_header
 
-# render_header("SIH 2024 | About Us")
+render_header("SIH 2024 | About Us")
 
 def centered_card(event):
     # Custom CSS for centering and styling
