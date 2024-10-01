@@ -3,8 +3,7 @@ st.set_page_config(page_title="SIH 2024 | About Us", page_icon="🔍", layout="w
 
 from routes.component.header import render_header
 
-render_header("SIH 2024 | About Us")
-
+ 
 def centered_card(event):
     # Custom CSS for centering and styling
     st.markdown("""
@@ -136,7 +135,7 @@ data = [
         "image_url": "https://i.ibb.co/72SvHGH/394306038-353631503897842-6728638528249344821-n.jpg"
     },
     {
-        "name": "Dhvani Choksi",
+        "name": "Dhvani Chokshi",
         "role": "Developer",
         "linkedin_link": "https://in.linkedin.com/in/dhvanichokshi19",
         "github_link": "https://github.com/DhvaniChokshi19",
