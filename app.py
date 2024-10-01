@@ -45,6 +45,8 @@ cyber_map = st.Page("routes/cyber_map.py", title="India Cyber Map", icon=":mater
 search_result = st.Page("routes/search_result.py", title="Search Result", icon=":material/search:", url_path="search_result")
 
 report_generation = st.Page("routes/report_generation.py", title="Report Generation", icon=":material/assignment:", url_path="report")
+
+about_page = st.Page("routes/about_page.py", title="About", icon=":material/info:", url_path="about")
 # current_theme = st_theme()["base"]
 
 # st.session_state.current_theme = current_theme
@@ -55,7 +57,7 @@ if st.session_state.logged_in:
     pg = st.navigation(
         {
             "Dashboard": [bugs, analysis_dashboard, search_page ,cyber_map],
-            "Tools": [scrapper_page,intelligent_scrapper_page, screenshot_scrapper, report_generation ],
+            "Tools": [scrapper_page,intelligent_scrapper_page, screenshot_scrapper, report_generation, about_page ],
             "Account": [logout_page],
         }
     )

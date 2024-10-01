@@ -17,11 +17,11 @@ def render_header(current_page):
     # Custom CSS
     st.markdown(f"""
     <style>
+    @media (min-width: 769px) {{
         #MainMenu {{visibility: hidden;}}
         header {{visibility: hidden;}}
         footer {{visibility: hidden;}}
         .stDeployButton {{display: none;}}
-        
         a.header-link {{
             color: {color_scheme[f'{current_theme}_text_opposite']};
             text-decoration: none;
@@ -33,12 +33,10 @@ def render_header(current_page):
             border-right: 1px solid {color_scheme[f'{current_theme}_border']};
             border-left: 1px solid {color_scheme[f'{current_theme}_border']};
         }}
-
         a.header-link:hover {{
             color: {color_scheme[f'{current_theme}_text']};
             background-color: {color_scheme[f'{current_theme}_bg_selected']};
         }}
-
         .custom-header {{
             position: fixed;
             top: 0;
@@ -49,33 +47,16 @@ def render_header(current_page):
             padding: 10px;
             border-bottom: 1px solid {color_scheme[f'{current_theme}_border']};
         }}
-        
-        @media (max-width: 768px) {{
-            .custom-header {{
-                padding: 5px;
-            }}
-            
-            a.header-link {{
-                padding: 3px 6px;
-                font-size: 0.8em;
-            }}
-
-            @media (max-width: 768px) {{
-            .header-nav {{
-                flex-direction: column;
-                align-items: stretch;
-            }}
-            a.header-link {{
-                margin: 2px 0;
-                text-align: center;
-            }}
+    }}
+    @media (max-width: 768px) {{
+        .custom-header {{
+            display: none;
         }}
-        @media (max-width: 480px) {{
-            .custom-header {{
-                display: none;
-            }}
-        }}
-        }}
+        #MainMenu {{visibility: visible;}}
+        header {{visibility: visible;}}
+        footer {{visibility: visible;}}
+        .stDeployButton {{display: inline-block;}}
+    }}
     </style>
     """, unsafe_allow_html=True)
 
@@ -85,8 +66,8 @@ def render_header(current_page):
         {"name": "Search Engine (Real-Time)", "link": "/search", "icon": "🔍", "target": "_self"},
         {"name": "Real-Time Cyber Threat Attack", "link": "https://map.cybernews.wiki/", "icon": "🗺️", "target": "_blank"},
         {"name": "Scrappers", "link": "/scrapper", "icon": "🤖", "target": "_self"},
-        # {"name": "Data Extraction", "link": "/scrapper", "icon": "📊", "target": "_self"},
-        {"name": "Report Generation", "link": "/scrapper", "icon": "📄", "target": "_self"}
+        {"name": "Report Generation", "link": "/scrapper", "icon": "📄", "target": "_self"},
+        {"name": "SIH 2024 | About Us", "link": "/about", "icon": "ℹ️", "target": "_self"},
     ]
 
     for page in header_pages:
@@ -98,12 +79,7 @@ def render_header(current_page):
     header_html = f"""
     <div class="custom-header">
         <nav class="header-nav" style="display:flex;justify-content:center;">
-            {
-                "".join([
-                    f'<a href="{page["link"]}" class="header-link" target="{page["target"]}">{page["icon"]} - {page["name"]}</a>'
-                    for page in header_pages
-                ])
-            }
+            {"".join([f'<a href="{page["link"]}" class="header-link" target="{page["target"]}">{page["icon"]} - {page["name"]}</a>' for page in header_pages])}
         </nav>
     </div>
     """
