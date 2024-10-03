@@ -1,4 +1,6 @@
 import streamlit as st
+from routes.component.google_analytics import run_google_analytics
+run_google_analytics()
 st.set_page_config(
     page_title="Cyber Incident News Feed | Digital Fortress",
     page_icon="🏂",
@@ -15,10 +17,6 @@ from routes.component.header import render_header
 import plotly.graph_objects as go
 import numpy as np
 from api.backend import news_feed_index_search_api
-from routes.component.google_analytics import run_google_analytics
-
-run_google_analytics()
-
 current_theme_base = st_theme()
 if current_theme_base:
     current_theme = current_theme_base["base"]

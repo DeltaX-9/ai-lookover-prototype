@@ -1,6 +1,8 @@
 from dotenv import load_dotenv
 load_dotenv()
 import streamlit as st
+from routes.component.google_analytics import run_google_analytics
+run_google_analytics()
 # Initialize session state for login
 if "logged_in" not in st.session_state:
     st.session_state.logged_in = True

@@ -12,8 +12,7 @@ from reportlab.lib.styles import getSampleStyleSheet
 from io import BytesIO
 from routes.component.google_analytics import run_google_analytics
 
-run_google_analytics()
-## Report Generation Page
+## run_google_analytics()## Report Generation Page
 current_theme = "dark"
 if current_theme == "light":
     bg_color = "#f0f2f6"    

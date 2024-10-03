@@ -16,8 +16,7 @@ from routes.component.header import render_header
 from api.backend import get_stats_analysis_overview
 from routes.component.google_analytics import run_google_analytics
 
-run_google_analytics()
-## Get Streamlit Theme
+## run_google_analytics()## Get Streamlit Theme
 theme = st_theme()
 if theme:
     current_theme = theme.get("base", "dark")  # Default to "light" if "base" key is not found

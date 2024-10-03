@@ -9,8 +9,7 @@ from folium.plugins import Fullscreen  # Import Fullscreen plugin
 st.set_page_config(layout="wide", page_title="Cyber Attack Map", page_icon="🌐",initial_sidebar_state="expanded")
 from routes.component.google_analytics import run_google_analytics
 
-run_google_analytics()
-# Add GeoJson layer with popup to show more info
+## run_google_analytics()# Add GeoJson layer with popup to show more info
 def style_function(feature):
     state_code = feature['properties']['state_code']
     # Find matching row in the dataset

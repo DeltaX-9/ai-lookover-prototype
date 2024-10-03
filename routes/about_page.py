@@ -4,8 +4,7 @@ st.set_page_config(page_title="SIH 2024 | About Us", page_icon="🔍", layout="w
 from routes.component.header import render_header
 from routes.component.google_analytics import run_google_analytics
 
-run_google_analytics()
- 
+## run_google_analytics() 
 def centered_card(event):
     # Custom CSS for centering and styling
     st.markdown("""
