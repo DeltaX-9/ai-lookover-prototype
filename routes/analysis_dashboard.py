@@ -14,7 +14,9 @@ from routes.component.analysis_1 import analysis1
 from routes.component.analysis_2 import analysis2
 from routes.component.header import render_header
 from api.backend import get_stats_analysis_overview
+from routes.component.google_analytics import run_google_analytics
 
+run_google_analytics()
 ## Get Streamlit Theme
 theme = st_theme()
 if theme:
@@ -117,7 +119,7 @@ tab_names = ["Overview", "Analytics", "Notifications"]
 tabs = st.tabs(tab_names)
 
 analysis_overview_data = get_stats_analysis_overview()
-print(analysis_overview_data)
+## print(analysis_overview_data)
 # Add content to each tab
 with tabs[0]:
     st.header("Overview")

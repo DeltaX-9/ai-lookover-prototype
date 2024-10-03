@@ -10,7 +10,9 @@ from reportlab.lib.utils import ImageReader
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Image
 from reportlab.lib.styles import getSampleStyleSheet
 from io import BytesIO
+from routes.component.google_analytics import run_google_analytics
 
+run_google_analytics()
 ## Report Generation Page
 current_theme = "dark"
 if current_theme == "light":

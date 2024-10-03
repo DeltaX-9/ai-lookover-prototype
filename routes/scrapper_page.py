@@ -126,22 +126,22 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs(["Twitter Scraper", "Reddit Scraper", "We
 with tab1:
     st.header("𝕏 Twitter Scraper")
     twitter_query = st.text_input("Enter Twitter search query [comma separated for multiple queries]")
-    twitter_count = st.number_input("Number of tweets to scrape", min_value=1, max_value=10, value=3)
-    
+    twitter_count = st.number_input("Number of tweets to scrape", min_value=1, max_value=5, value=3)
+    st.info("Due to extend use of this feature, we have limited max 5 post (per scrap) for now. Please contact [abhishtchouhan@gmail.com] for access.", icon="⚠️")
+
     if st.button("Run Twitter Scraper"):
         with st.spinner("Scraping Twitter..."):
-            st.session_state.twitter_data = get_twitter_data({
+            twitter_data = get_twitter_data({
                 "query": twitter_query,
                 "max_item": twitter_count
             })
-
-        if not st.session_state.twitter_data:
+        if not twitter_data:
             st.error("No data found. Please try again.")
         else:
-            st.success(f"Scraped {len(st.session_state.twitter_data)} tweets")
-            st.dataframe(st.session_state.twitter_data)
+            st.success(f"Scraped {len(twitter_data)} tweets")
+            st.dataframe(twitter_data)
 
-            st.write(st.session_state.twitter_data)
+            st.write(twitter_data)
 
     
     # if not st.session_state.twitter_data:
@@ -213,10 +213,12 @@ with tab4:
 
     with tab5:
         st.header("Screen-Shot Scraper")
+
+        st.info("Due to extend use of this feature, we have disabled it for now. Please contact [abhishtchouhan@gmail.com] for access.", icon="⚠️")
         
         input_url = st.text_input("Enter URL to take a screenshot")
 
-        if st.button("Take Screenshot"):
+        if st.button("Take Screenshot", disabled=True):
 
             # Loader of 5 seconds
             with st.spinner("Taking screenshot..."):

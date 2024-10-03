@@ -1,8 +1,6 @@
 from dotenv import load_dotenv
 load_dotenv()
 import streamlit as st
-from routes.screenshot_scrapper import screenshot_scrapper
-
 # Initialize session state for login
 if "logged_in" not in st.session_state:
     st.session_state.logged_in = True

@@ -21,7 +21,7 @@ headers = {
 
 try:
     with requests.get(url, headers=headers, stream=True) as response:
-        print("Streaming data... Press Ctrl+C to stop.")
+        ## print("Streaming data... Press Ctrl+C to stop.")
         for line in response.iter_lines():
             if line:
                 decoded_line = line.decode('utf-8')
@@ -34,12 +34,12 @@ try:
                     try:
                         # Parse the extracted JSON
                         json_data = json.loads(json_string)
-                        print(json_data)  # Process the JSON data
+                        ## print(json_data)  # Process the JSON data
                     except json.JSONDecodeError:
-                        print("Malformed JSON or error in decoding")
+                        ## print("Malformed JSON or error in decoding")
 
 
 except KeyboardInterrupt:
-    print("Stream interrupted by user.")
+    ## print("Stream interrupted by user.")
 except Exception as e:
-    print(f"An error occurred: {e}")
+    ## print(f"An error occurred: {e}")

@@ -9,7 +9,7 @@ client, db = get_mongo_client()
 
 # data_jobstatuses = collection_jobstatuses.find({}).sort("updated_at", -1).limit(10)
 # for jobstatus in data_jobstatuses:
-#     print(jobstatus)
+#     ## print(jobstatus)
 # Set layout to wide
 st.set_page_config(layout="wide")
 

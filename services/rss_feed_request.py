@@ -17,10 +17,10 @@ def get_hacker_news_feed():
 def garham_cluley():
     url = "https://grahamcluley.com/feed/"
     response = requests.get(url)
-    print(response.text)
+    ## print(response.text)
     ## Convert xml to json
     data_dict = xmltodict.parse(response.text)
     data_json = json.dumps(data_dict)
     data = json.loads(data_json)
-    print(data)
-    print(data["rss"]["channel"]["item"])
+    ## print(data)
+    ## print(data["rss"]["channel"]["item"])

@@ -123,7 +123,7 @@ col1, col2 = st.columns([3, 1])
 serach_config = {}
 
 def create_card_html(item):
-    print("Item: " , item)
+    ## print("Item: " , item)
     # date = datetime.datetime.fromisoformat(item['publishedDate'].rstrip('Z')).strftime('%b %d, %Y')
     date = str(item.get('publishedDate', 'Unknown'))    
     return f"""

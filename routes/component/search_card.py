@@ -10,7 +10,7 @@ if "current_theme" not in st.session_state:
     
 current_theme = st.session_state.current_theme
 
-# print(current_theme)
+# ## print(current_theme)
 
 color_scheme = {
     "dark_card_bg": "#141414",

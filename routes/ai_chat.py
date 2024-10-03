@@ -12,7 +12,9 @@ import dotenv
 dotenv.load_dotenv()
 
 render_header("")
+from routes.component.google_analytics import run_google_analytics
 
+run_google_analytics()
 
 if "chat_engine" not in st.session_state.keys():
     with st.spinner(text="Loading and indexing the Documents – hang tight! This should take 1-2 minutes."):
