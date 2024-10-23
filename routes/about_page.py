@@ -69,6 +69,11 @@ def centered_card(event):
         text-decoration: none;
         transition: background-color 0.3s ease;
         border: 1px solid #e6e6e6;
+        cursor: text;
+        user-select: text;
+        -webkit-user-select: text; /* Safari */
+        -moz-user-select: text; /* Firefox */
+        -ms-user-select: text; /* IE/Edge */
     }
     .download-button:hover {
         background-color: #f5f5f5;
@@ -96,7 +101,7 @@ def centered_card(event):
                         <a href="{event["linkedin_link"]}" target="_blank" class="card-link">LinkedIn</a>
                         <a href="{event["github_link"]}" target="_blank" class="card-link">Github</a>
                     </div>
-            <button onclick="downloadResume('{event["resume_link"]}')" class="download-button">Download Resume</button>            
+            <button select href="mailto:{event["email_id"]}" class="download-button">{event["email_id"]}</button>            
             </div>
         </div>
     """, unsafe_allow_html=True)
@@ -109,6 +114,7 @@ data = [
         "linkedin_link": "https://www.linkedin.com/in/rishit-lunia-b3a33b226",
         "github_link": "https://github.com/RishitLunia3108",
         "resume_link": "https://www.google.com",
+        "email_id": "rishitlunia123@gmail.com",
         "image_url": "https://i.ibb.co/stLXd9B/310004707-1221512108392705-1311195048092329231-n.jpg"
     },
     {
@@ -117,6 +123,7 @@ data = [
         "linkedin_link": "https://in.linkedin.com/in/apeksha-shah-5a560525b",
         "github_link": "https://github.com/ShahApeksha",
         "resume_link": "https://www.google.com",
+        "email_id": "apeksha.shah3195@gmail.com",
         "image_url" : "https://media.licdn.com/dms/image/v2/D4D03AQFpSAR-v6ai_w/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1719604930948?e=2147483647&v=beta&t=SFmBnD09LsdebXEW_BBmX9DyyQx8zAUHbgtfCAUP9CA"
     },
     {
@@ -125,6 +132,7 @@ data = [
         "linkedin_link": "https://in.linkedin.com/in/rashi-batra-4170602a7",
         "github_link": "https://github.com/rashibatra19",
         "resume_link": "https://www.google.com",
+        "email_id": "rashibatra78@gmail.com",
         "image_url" :"https://media.licdn.com/dms/image/v2/D4D03AQEjVvfXh6OP-Q/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1712516783496?e=2147483647&v=beta&t=zx91MShMviLPvHb0RN_gu2Id-XWjB_MubtAuiCOnbQc"
     },
     {
@@ -133,6 +141,7 @@ data = [
         "linkedin_link": "https://in.linkedin.com/in/devsapariya94",
         "github_link": "https://github.com/devsapariya94",
         "resume_link": "https://www.google.com",
+        "email_id": "devsapariya94@gmail.com",
         "image_url": "https://i.ibb.co/72SvHGH/394306038-353631503897842-6728638528249344821-n.jpg"
     },
     {
@@ -141,6 +150,7 @@ data = [
         "linkedin_link": "https://in.linkedin.com/in/dhvanichokshi19",
         "github_link": "https://github.com/DhvaniChokshi19",
         "resume_link": "https://www.google.com",
+        "email_id": "dhvani.cce21@sot.pdpu.ac.in",
         "image_url": "https://i.ibb.co/5rf11Gy/Untitled.jpg"
     },
     {
@@ -149,13 +159,15 @@ data = [
         "linkedin_link": "https://www.linkedin.com/in/imabhisht",
         "github_link": "https://www.github.com/imabhisht",
         "resume_link": "https://www.google.com",
+        "email_id": "abhishtchouhan@gmail.com",
         "image_url": "https://media.licdn.com/dms/image/D4D03AQEKRv4BqrmClA/profile-displayphoto-shrink_400_400/0/1705257576496?e=2147483647&v=beta&t=caFVt31RgI8BL3_5z_M-8MdwqaxVwXpbbcjAZB3Tnqg"
     }
 ]
 
 
 st.title("About Us | Smart India Hackathon 2024 🇮🇳")
-st.write("Meet with our extremely talented team members who are working hard to make this project a success.")
+st.write("This project was developed during the Smart India Hackathon 2024 (SIH 2024), addressing Problem Statement ID 1677 from NTRO (National Technical Research Organization). The goal was to create a tool that provides real-time feeds of cyber incidents related to Indian cyberspace, enhancing national cybersecurity awareness and response.")
+st.info("In case of any queries or feedback, feel free to reach out to us at Email or LinkedIn.", icon="ℹ️")
 st.markdown("---")
 col1 , col2, col3 = st.columns(3)
 

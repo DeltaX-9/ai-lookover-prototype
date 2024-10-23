@@ -20,3 +20,4 @@ bs4
 wordcloud
 reportlab
 xmltodict
+pytz
