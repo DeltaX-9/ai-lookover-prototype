@@ -6,6 +6,21 @@ import time
 from streamlit_theme import st_theme
 import tldextract
 
+def convert_timestamp_to_elastic_index(timestamp_str):
+    # Parse the timestamp string into a datetime object
+    dt = datetime.fromisoformat(timestamp_str.replace('Z', '+00:00'))
+    
+    # Get the first day of next month
+    if dt.day >= 22:  # If day is 22 or later
+        month = dt.month
+    else:  # If day is before 22
+        month = dt.month - 1 if dt.month > 1 else 12  # Handle January case
+        if month == 12:  # If we went back to December, decrement the year
+            dt = dt.replace(year=dt.year - 1)
+    
+    # Format the string
+    return f"scraped-threats-data-{dt.year}-{month:02d}"
+
     
 current_theme = "dark"
 
@@ -101,7 +116,8 @@ def render_news_card(title, summary, date_string, source, link, threat_info=[], 
             text-decoration: underline;
         }
     """
-
+    index_name = convert_timestamp_to_elastic_index(date_string)
+    print(index_name)
     summary = summary.replace("\n", "<br>")
     title = title.replace("\n", "<br>")
     return f"""
@@ -132,7 +148,7 @@ def render_news_card(title, summary, date_string, source, link, threat_info=[], 
         </div>
         <div style="background-color: {color_scheme[f"{current_theme}_border"]};display: flex;justify-content: space-between;align-items: center;padding: 12px 16px;">
             <a class="alpha" href="{link}"target="_blank"style="text-decoration: none;color: {color_scheme[f"{current_theme}_hypertext"]};font-weight: bold;font-size: 14px;margin-left: 0;">Read Full Report</a>
-            <a class="alpha" href="{'?ai=true&id='+item_id}"target="_self"style="text-decoration: none;color: {color_scheme[f"{current_theme}_hypertext"]};font-weight: bold;font-size: 14px;margin-right: 0;">Chat with AI →</a>
+            <a class="alpha" href="{'?ai=true&id='+item_id+'&index='+index_name}"target="_self"style="text-decoration: none;color: {color_scheme[f"{current_theme}_hypertext"]};font-weight: bold;font-size: 14px;margin-right: 0;">Chat with AI →</a>
         </div>
     </div>
     """

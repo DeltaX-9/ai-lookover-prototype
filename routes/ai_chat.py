@@ -6,8 +6,9 @@ from llama_index.core import VectorStoreIndex
 from llama_index.core import Settings
 from llama_index.core.schema import Document
 from routes.component.header import render_header
-from api.backend import news_feed_index_search_api
+from api.backend import news_feed_index_search_api, query_api
 import os 
+import json
 import dotenv
 dotenv.load_dotenv()
 
@@ -24,14 +25,17 @@ if "chat_engine" not in st.session_state.keys():
         documents = []
     
 
-        text = news_feed_index_search_api({
+        text = query_api({
             "search_query": f"{st.session_state.id_for_ai}",
             "size": 1,
             "skip": 0,
-            "type":"index"
+            "type":"index",
+            "index": f"{st.session_state.index_for_ai}"
         })
         
-        documents.append(Document(text=text["data"][0]["content"]["original_text"], id = text["data"][0]["id"]))
+        
+
+        documents.append(Document(text=json.dumps(text["data"][0]), id = text["data"][0]["id"]))
         st.write("Source: "+str(text["data"][0]["id"]))
         index = VectorStoreIndex.from_documents(documents=documents)
 

@@ -35,6 +35,17 @@ def get_stats_analysis_overview():
     return response.json()
 
 
+def query_api(event):
+    response = requests.post(
+        f'{BASE_URL}/search/index/v2',
+        data=json.dumps(event, indent=2),
+        headers={
+            'Content-Type': 'application/json'
+        }
+    )
+
+    return response.json()
+
 def news_feed_index_search_api(event):
     #print("Hitting news_feed_index_search_api")
     # data = json.loads(open('./data/sample_index.json').read())

@@ -65,6 +65,7 @@ if st.session_state.logged_in:
     try:
         if "ai" in st.query_params:
             st.session_state.id_for_ai = st.query_params["id"]
+            st.session_state.index_for_ai = st.query_params["index"]
             bugs = st.Page("routes/cyber_news.py", title="Cyber Incident News Feed", icon=":material/newspaper:",url_path="news")
             ai_chat = st.Page("routes/ai_chat.py", title="AI Chat", icon=":material/chat:", url_path="chat", default=True)
             pg = st.navigation(
