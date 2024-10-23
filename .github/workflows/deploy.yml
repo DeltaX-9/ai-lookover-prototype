@@ -16,6 +16,9 @@ jobs:
     - name: Install SSH client
       run: sudo apt-get install openssh-client
 
+    - name: Cleanup
+      run: sudo apt-get autoremove
+
     - name: SSH into EC2 and pull latest code
       env:
         EC2_IP: ${{ secrets.EC2_IP }}
