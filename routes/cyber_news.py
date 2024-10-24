@@ -20,7 +20,29 @@ st.set_page_config(
 # Run Google Analytics
 run_google_analytics()
 
-
+# Custom CSS for toast notifications
+st.markdown(
+    """
+    <style>
+    [data-testid="stToast"] {
+        color: white;
+        border-radius: 10px;
+        padding: 10px;
+        font-size: 1.2em;
+        border: 1px solid white;
+    }
+    /* Style the toast content */
+    [data-testid="stToast"] > div {
+        color: white;
+    }
+    /* Style the toast close button */
+    [data-testid="stToast"] button[kind="header"] {
+        color: white;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
 
 # Theme setup
 current_theme_base = st_theme()
@@ -36,14 +58,17 @@ if 'news_data' not in st.session_state:
     st.session_state.news_data = None
 if 'last_search_params' not in st.session_state:
     st.session_state.last_search_params = None
+if 'only_india' not in st.session_state:
+    st.session_state.only_india = False
 
 ITEMS_PER_PAGE = 5
 
-def fetch_news_data(search_query, page):
+def fetch_news_data(search_query, page, only_india=False):
     """Fetch news data only if search parameters have changed"""
     current_params = {
         "query": search_query,
-        "page": page
+        "page": page,
+        "only_india": only_india
     }
     
     # Only fetch if parameters have changed or no data exists
@@ -56,7 +81,7 @@ def fetch_news_data(search_query, page):
             "skip": (page - 1) * ITEMS_PER_PAGE,
         }
         
-        st.session_state.news_data = news_feed_index_search_api(params)
+        st.session_state.news_data = news_feed_index_search_api(params, only_india)
         st.session_state.last_search_params = current_params
     
     return st.session_state.news_data
@@ -72,6 +97,12 @@ def format_timestamp(timestamp_str):
     suffix = "th" if 4 <= day <= 20 or 24 <= day <= 30 else {1: "st", 2: "nd", 3: "rd"}.get(day % 10, "th")
     return formatted_time.replace(f" {day},", f" {day}{suffix},")
 
+def handle_india_toggle():
+    """Handle state changes when India toggle is switched"""
+    st.session_state.news_data = None  # Force data refresh
+    st.session_state.current_page = 1  # Reset to first page
+    # Remove st.rerun() from here
+    
 # Render header and title
 render_header("News Feed")
 st.title("Cyber Incident News Feed 📰")
@@ -80,7 +111,6 @@ st.write("\n\n")
 # Create two-column layout
 col1, col2 = st.columns([2, 1])
 
-# News Feed Column
 with col1:
     col3, col4 = st.columns([2, 1])
     
@@ -91,9 +121,31 @@ with col1:
         formatted_time = format_timestamp(last_scrap_time['timestamp'])
         st.markdown(f"Last updated at: **{formatted_time}**")
 
+        # Add toggle with on_change callback
+        only_india_on = st.toggle(
+            "Show only India Cyber News",
+            value=st.session_state.only_india,
+            on_change=handle_india_toggle,
+            key="india_toggle"
+        )
+
+        # Update session state and trigger rerun after the toggle
+        if only_india_on != st.session_state.only_india:
+            st.session_state.only_india = only_india_on
+            st.rerun()
+
+        if only_india_on:
+            st.toast("Only India News is shown", icon="🇮🇳")
+
     # Search functionality
     with col4:
-        search_query = st.text_input("Search", placeholder="Search anything...")
+        search_query = st.text_input(
+            "Search",
+            placeholder="Search anything..."
+        )
+
+        if search_query:
+            st.toast(f"Searching for: {search_query}", icon="🔍")
         
         # Update session state if search query changes
         if search_query != st.session_state.search_query:
@@ -104,7 +156,11 @@ with col1:
     st.write("\n\n")
     # Fetch and display news items
     with st.spinner("Fetching news items..."):
-        news_data = fetch_news_data(st.session_state.search_query, st.session_state.current_page)
+        news_data = fetch_news_data(
+            st.session_state.search_query,
+            st.session_state.current_page,
+            only_india_on
+        )
         news_items = news_data["data"]
 
     # Progress bar for visual feedback
