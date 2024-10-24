@@ -51,7 +51,6 @@ def centered_card(event):
         gap: 20px;
         text-decoration: underline;
         text-decoration-color: #4da6ff;
-
     }
     .card-link {
         color: #4da6ff;
@@ -60,7 +59,8 @@ def centered_card(event):
     .card-link:hover {
         text-decoration: underline;
     }
-    .download-button {
+    .email-button {
+        display: inline-block;
         margin-top: 20px;
         background-color: #000;
         color: white;
@@ -69,28 +69,17 @@ def centered_card(event):
         text-decoration: none;
         transition: background-color 0.3s ease;
         border: 1px solid #e6e6e6;
-        cursor: text;
-        user-select: text;
-        -webkit-user-select: text; /* Safari */
-        -moz-user-select: text; /* Firefox */
-        -ms-user-select: text; /* IE/Edge */
+        cursor: pointer;
     }
-    .download-button:hover {
+    .email-button:hover {
         background-color: #f5f5f5;
         color: black;
+        text-decoration: none;
     }
-
     </style>
-                
-    <script>
-    function downloadResume(url) {
-        window.open(url, '_blank');
-    }
-    </script>
-
     """, unsafe_allow_html=True)
 
-    # Card HTML
+    # Card HTML with modified email button
     st.markdown(f"""
         <div class="centered-card">
             <div class="card-content">
@@ -101,7 +90,7 @@ def centered_card(event):
                         <a href="{event["linkedin_link"]}" target="_blank" class="card-link">LinkedIn</a>
                         <a href="{event["github_link"]}" target="_blank" class="card-link">Github</a>
                     </div>
-            <button select href="mailto:{event["email_id"]}" class="download-button">{event["email_id"]}</button>            
+                    <a href="mailto:{event["email_id"]}" class="email-button">{event["email_id"]}</a>
             </div>
         </div>
     """, unsafe_allow_html=True)
@@ -175,12 +164,9 @@ with col1:
     centered_card(data[0])
     centered_card(data[3])
 
-
-
 with col2:
     centered_card(data[1])
     centered_card(data[4])
-
 
 with col3:
     centered_card(data[2])
