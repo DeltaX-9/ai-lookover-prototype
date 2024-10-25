@@ -61,8 +61,8 @@ def render_header(current_page):
     .block-container {{
             padding-top: 0rem;
             padding-bottom: 0rem;
-            padding-left: 5rem;
-            padding-right: 5rem;
+            padding-left: 0rem;
+            padding-right: 0rem;
         }}
         /* Removes padding between nav and main content */
         .main > div {{
