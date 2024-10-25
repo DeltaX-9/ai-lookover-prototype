@@ -26,8 +26,17 @@ def run_google_analytics():
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'G-DMVLV127WM');
+
+
+        // custom function
+        function helloworld() {
+
+            console.log('Hello, World!');
+        }
+
     </script>
     <div id="G-DMVLV127WM"></div>
+
     """
     analytics_id = "G-DMVLV127WM"
 

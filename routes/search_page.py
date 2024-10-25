@@ -1,18 +1,14 @@
 import datetime
-import os
 import time
 import streamlit as st
-st.set_page_config(page_title="Real Time Search", layout="wide", initial_sidebar_state="collapsed")
-import streamlit.components.v1 as components
 from streamlit_javascript import st_javascript
 from routes.component.search_card import render_search_card
 from routes.helper.input_filter import search_page_config, sample_data
 from api.backend import search_api
 from routes.component.header import render_header
 
-render_header("Search Engine")
 # Custom CSS
-st.markdown("""
+CUSTOM_CSS = """
     <style>
         body {
             color: #f5f5f5;
@@ -105,6 +101,47 @@ st.markdown("""
         .view-details:hover {
             text-decoration: underline;
         }
+        .recent-search-button {
+            background-color: transparent;
+            border: none;
+            color: #4285f4;
+            padding: 2px 5px;
+            font-size: 12px;
+            cursor: pointer;
+            margin: 2px;
+        }
+        .recent-search-button:hover {
+            text-decoration: underline;
+        }
+
+        .recent-search-button {
+            background-color: #1e1e1e;
+            color: #4285f4;
+            border: 1px solid #333;
+            border-radius: 15px;
+            padding: 5px 12px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 2px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 200px;
+        }
+
+        .recent-search-button:hover {
+            background-color: #2c2c2c;
+            border-color: #4285f4;
+        }
+
+        .recent-searches-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
     </style>
 
     <script>
@@ -112,120 +149,223 @@ st.markdown("""
         window.parent.postMessage({type: 'streamlit:setComponentValue', value: id}, '*');
     }
     </script>
-""", unsafe_allow_html=True)
+"""
+
+# Popular searches data
+POPULAR_SEARCHES = [
+    "A short article about the early days of Google",
+    "Start ups working on genetic sequencing",
+    "Similar to https://waitbutwhy.com",
+    "Samsung earnings report",
+    "Abstract: The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely..."
+]
+
+def truncate_search(search, max_length=150):
+    """Truncate long search strings and add ellipsis"""
+    return search if len(search) <= max_length else search[:max_length] + "..."
+
+def display_popular_searches():
+    """Display popular searches in a grid layout"""
+    st.markdown("<h5 style='color: #bfbfbf; margin-top: 40px;'>POPULAR SEARCHES</h5>", unsafe_allow_html=True)
+    
+    # Display popular searches in rows
+    for i in range(0, len(POPULAR_SEARCHES), 2):
+        row_searches = POPULAR_SEARCHES[i:i+2]
+        popular_searches_html = "".join([
+            f"<span class='popular-search' onclick='setSearchQuery(`{search}`)'>{truncate_search(search)}</span>"
+            for search in row_searches
+        ])
+        st.markdown(f"<div>{popular_searches_html}</div>", unsafe_allow_html=True)
+
+    # Add JavaScript to handle clicks
+    st.markdown("""
+        <script>
+        function setSearchQuery(query) {
+            // Update the search input value
+            document.querySelector('.stTextArea textarea').value = query;
+            // Trigger the search button click
+            document.querySelector('.stButton button').click();
+        }
+        </script>
+    """, unsafe_allow_html=True)
+
+def init_session_state():
+    """Initialize session state variables"""
+    if 'search_history' not in st.session_state:
+        st.session_state.search_history = []
+    if 'search_config' not in st.session_state:
+        st.session_state.search_config = {
+            "search_type": "Neural",
+            "summary": True,
+            "num_results": 2,
+            "use_autoprompt": True,
+            "category": "News",
+            "start_published_date": datetime.datetime.now() - datetime.timedelta(days=30),
+            "end_published_date": datetime.datetime.now()
+        }
+    if 'search_results' not in st.session_state:
+        st.session_state.search_results = None
+    if 'query' not in st.session_state:
+        st.session_state.query = ""
+
+def update_search_config():
+    """Update search configuration based on user inputs"""
+    st.session_state.search_config.update({
+        "search_type": st.session_state.search_type,
+        "summary": st.session_state.summary,
+        "num_results": st.session_state.num_results,
+        "use_autoprompt": st.session_state.use_autoprompt,
+        "category": st.session_state.category,
+        "start_published_date": st.session_state.start_published_date,
+        "end_published_date": st.session_state.end_published_date
+    })
+
+def perform_search():
+    """Execute search and update results in session state"""
+    if st.session_state.query.strip():
+        with st.spinner('Searching...'):
+            search_input = search_page_config({
+                **st.session_state.search_config,
+                "query": st.session_state.query
+            })
+            results = search_api(search_input)
+            st.session_state.search_results = results
+            
+            # Add to search history if it's a new search
+            if st.session_state.query not in st.session_state.search_history:
+                st.session_state.search_history.insert(0, st.session_state.query)
+                st.session_state.search_history = st.session_state.search_history[:5]  # Keep last 5 searches
+
+def handle_search_click():
+    """Handle search button click"""
+    perform_search()
+    
+def handle_popular_search_click(query):
+    """Handle popular search item click"""
+    st.session_state.query = query
+    perform_search()
+
+# Page configuration
+st.set_page_config(page_title="Real Time Search", layout="wide", initial_sidebar_state="collapsed")
+init_session_state()
+
+# Apply custom CSS
+st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
+
+render_header("Search Engine")
+
 # Title and subtitle
 st.markdown("<h1 style='color: #F5F5F5'>Real-Time Search | The Cyber Threats, <span style='color: #4285f4;'>Organized</span></h1>", unsafe_allow_html=True)
 st.markdown("We search & scrap internet and using embeddings to understand meaning. [Learn more](#)")
 
-# Search input and button
+# Layout
 col1, col2 = st.columns([3, 1])
-
-serach_config = {}
-
-def create_card_html(item):
-    ## print("Item: " , item)
-    # date = datetime.datetime.fromisoformat(item['publishedDate'].rstrip('Z')).strftime('%b %d, %Y')
-    date = str(item.get('publishedDate', 'Unknown'))    
-    return f"""
-    <div class="card">
-        <div class="card-header">
-            <h3>{item.get('title', 'Untitled')[:50]}</h3>
-            <span class="date">{date}</span>
-        </div>
-        <div class="card-body">
-            <p>{item.get('text', 'No content available')[:150]}...</p>
-            <div class="metadata">
-                <span class="author"><i class="fas fa-user"></i> {item.get('author', 'Unknown')}</span>
-                <span class="source"><i class="fas fa-globe"></i> {item.get('url', 'Unknown source')[:30]}...</span>
-            </div>
-        </div>
-        <div class="card-footer">
-            <a href="#" class="view-details" onclick="viewDetails('{item['id']}'); return false;">View Details</a>
-        </div>
-    </div>
-    """
 
 with col2:
     with st.expander(label="Advanced Search Filter", expanded=True):
-        # Dropdown for search type
-        serach_config["search_type"] = st.selectbox("Search Type", options=["Neural", "Keyword", "Auto"], index=0)
+        # Search configuration inputs
+        st.selectbox(
+            "Search Type",
+            options=["Neural", "Keyword", "Auto"],
+            index=0,
+            key="search_type",
+            on_change=update_search_config
+        )
         st.caption("Neural search uses embeddings to understand meaning. Keyword search uses exact match. Auto search uses a combination of both.")
-
-        # Checkbox for autoprompt
 
         col3, col4 = st.columns([1, 1])
 
         with col3:
-            # Number input for number of results
-            serach_config["summary"] = st.checkbox("Summary", value=True, disabled=True)
-            serach_config["num_results"] = st.number_input("Number of Results", min_value=1, max_value=5, value=2  )
+            st.checkbox(
+                "Summary",
+                value=True,
+                disabled=True,
+                key="summary",
+                on_change=update_search_config
+            )
+            st.number_input(
+                "Number of Results",
+                min_value=1,
+                max_value=5,
+                value=2,
+                key="num_results",
+                on_change=update_search_config
+            )
             st.caption("Only 5 results are allowed (Testing)")
-            serach_config["start_published_date"]  = st.date_input("Start Published Date", value=datetime.datetime.now() - datetime.timedelta(days=30))
-        
+            st.date_input(
+                "Start Published Date",
+                value=datetime.datetime.now() - datetime.timedelta(days=30),
+                key="start_published_date",
+                on_change=update_search_config
+            )
+
         with col4:
-            # Dropdown for category options
-            serach_config["use_autoprompt"] = st.checkbox("Use AutoPrompt", value=True)
-            serach_config["category"] = st.selectbox("Category", options=["News", "Tweet", "Research Paper"], index=0)
+            st.checkbox(
+                "Use AutoPrompt",
+                value=True,
+                key="use_autoprompt",
+                on_change=update_search_config
+            )
+            st.selectbox(
+                "Category",
+                options=["News", "Tweet", "Research Paper"],
+                index=0,
+                key="category",
+                on_change=update_search_config
+            )
             st.caption("Return results that matches an entity.")
+            st.date_input(
+                "End Published Date",
+                value=datetime.datetime.now(),
+                key="end_published_date",
+                on_change=update_search_config
+            )
 
-            serach_config["end_published_date"] = st.date_input("End Published Date", value=datetime.datetime.now())
-
-        st.caption("Filter by the date the result was published")
-
-
+# Update the search and history section in col1:
 with col1:
-    search_input = st.text_area("Query Box", placeholder="Try a search or paste a link to find similar", key="input", label_visibility="hidden")
-    search_button = st.button("SEARCH")
-
-
-    if search_button:
-        with st.spinner('Searching...'):
-            time.sleep(2)
-            serach_config["query"] = search_input
-            serach_input = search_page_config(serach_config)
-            # Simulating the data fetching process with a sample function
-            result = search_api(serach_input)
-            # result = sample_data()
-        
-        # Once the spinner ends, display the results in card view
-        for i, item in enumerate(result["results"]):
-            # Render card
-            st.markdown(render_search_card(
-                id=item['id'],
-                title=item.get('title', 'Untitled'),
-                text=item.get('text', 'No content available'),
-                summary=item.get('summary', 'No summary available'),
-                url=item.get('url', 'Unknown source'),
-                author=item.get('author', 'Unknown'),
-                publish_date=item.get('publishedDate', 'Unknown')   
-            ), unsafe_allow_html=True)
-
-    else:
-        # Popular searches
-        st.markdown("<h5 style='color: #bfbfbf; margin-top: 40px;'>POPULAR SEARCHES</h5>", unsafe_allow_html=True)
-
-        popular_searches = [
-            "A short article about the early days of Google",
-            "Start ups working on genetic sequencing",
-            "Similar to https://waitbutwhy.com",
-            "Samsung earnings report",
-            "Abstract: The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data."
-        ]
-
-        # Truncate long popular searches and add ellipsis
-        def truncate_search(search, max_length=150):
-            return search if len(search) <= max_length else search[:max_length] + "..."
-            
-        popular_searches_html = "".join([f"<span class='popular-search'>{truncate_search(search)}</span>" for search in popular_searches[0:3]])
-        st.markdown(f"<div>{popular_searches_html}</div>", unsafe_allow_html=True)
-
-        popular_searches_html = "".join([f"<span class='popular-search'>{truncate_search(search)}</span>" for search in popular_searches[2:4]])
-        st.markdown(f"<div>{popular_searches_html}</div>", unsafe_allow_html=True)
-
-
-
-        popular_searches_html = "".join([
-            f"<span class='popular-search'>{truncate_search(search)}</span>" 
-            for search in popular_searches[4:5]
+    # Search input with persistent value
+    st.text_area(
+        "Query Box",
+        placeholder="Try a search or paste a link to find similar",
+        key="query",
+        label_visibility="hidden",
+        value=st.session_state.query
+    )
+    
+    # Search button and recent searches in a more streamlined layout
+    if st.button("SEARCH", key="search_button", use_container_width=True):
+        handle_search_click()
+    
+    # Display recent searches in a horizontal layout using markdown
+    if st.session_state.search_history:
+        st.markdown("<div style='margin-top: 10px;'>", unsafe_allow_html=True)
+        st.caption("Recent searches:")
+        recent_searches_html = "".join([
+            f"""<button 
+                class='recent-search-button' 
+                onclick='document.querySelector(".stTextArea textarea").value = "{hist_query}"; document.querySelector(".stButton button").click();'
+                style='margin-right: 10px;'>
+                🔄 {truncate_search(hist_query, 30)}
+            </button>"""
+            for hist_query in st.session_state.search_history
         ])
-        st.markdown(f"<div>{popular_searches_html}</div>", unsafe_allow_html=True)
+        st.markdown(f"<div style='display: flex; flex-wrap: wrap; gap: 5px;'>{recent_searches_html}</div>", unsafe_allow_html=True)
+        st.markdown("</div>", unsafe_allow_html=True)
+
+    # Display results or popular searches
+    if st.session_state.search_results:
+        for item in st.session_state.search_results["results"]:
+            st.markdown(
+                render_search_card(
+                    id=item['id'],
+                    title=item.get('title', 'Untitled'),
+                    text=item.get('text', 'No content available'),
+                    summary=item.get('summary', 'No summary available'),
+                    url=item.get('url', 'Unknown source'),
+                    author=item.get('author', 'Unknown'),
+                    publish_date=item.get('publishedDate', 'Unknown')
+                ),
+                unsafe_allow_html=True
+            )
+    else:
+        display_popular_searches()

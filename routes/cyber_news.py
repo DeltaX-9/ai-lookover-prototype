@@ -260,7 +260,7 @@ marquee_data = [
 
 with col1:
 
-    st.markdown("**Stay updated with the latest cybersecurity news and incidents.**")
+    st.markdown("**Latest Cyber-Security News and Incidents. Visit [Real-Time Search Engine](/search) for more.**")
 
   # Create news links with styled separators
     news_links = ' &nbsp;&nbsp;|&nbsp;&nbsp; '.join([
@@ -287,7 +287,7 @@ with col1:
     </div>
     """
 
-    col3, col4 = st.columns([2, 1])
+    col3, col4 = st.columns([3, 2])
     
     # News feed header and last scrap time
 
@@ -297,7 +297,7 @@ with col1:
 
         # Add toggle with on_change callback
         only_india_on = st.toggle(
-            "Show only India Cyber News",
+            "**Show only India Cyber News**‏‏‎ ‎‏‏‎ ‎🇮🇳",
             value=st.session_state.only_india,
             on_change=handle_india_toggle,
             key="india_toggle"

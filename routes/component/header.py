@@ -57,6 +57,24 @@ def render_header(current_page):
         footer {{visibility: visible;}}
         .stDeployButton {{display: inline-block;}}
     }}
+
+    .block-container {{
+            padding-top: 0rem;
+            padding-bottom: 0rem;
+            padding-left: 5rem;
+            padding-right: 5rem;
+        }}
+        /* Removes padding between nav and main content */
+        .main > div {{
+            padding-top: 0rem;
+        }}
+        /* Removes padding above header */
+        .appview-container .main .block-container {{
+            padding-top: 3rem;    
+            padding-right: 5rem;
+            padding-left: 5rem;
+            padding-bottom: 0rem;
+        }}
     </style>
     """, unsafe_allow_html=True)
 
