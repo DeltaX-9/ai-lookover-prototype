@@ -47,18 +47,8 @@ def render_header(current_page):
             padding: 10px;
             border-bottom: 1px solid {color_scheme[f'{current_theme}_border']};
         }}
-    }}
-    @media (max-width: 768px) {{
-        .custom-header {{
-            display: none;
-        }}
-        #MainMenu {{visibility: visible;}}
-        header {{visibility: visible;}}
-        footer {{visibility: visible;}}
-        .stDeployButton {{display: inline-block;}}
-    }}
 
-    .block-container {{
+        .block-container {{
             padding-top: 0rem;
             padding-bottom: 0rem;
             padding-left: 0rem;
@@ -70,11 +60,38 @@ def render_header(current_page):
         }}
         /* Removes padding above header */
         .appview-container .main .block-container {{
-            padding-top: 3rem;    
+            padding-top: 2rem;    
             padding-right: 5rem;
             padding-left: 5rem;
+            padding-bottom: 5rem;
+        }}
+    }}
+    @media (max-width: 768px) {{
+        .custom-header {{
+            display: none;
+        }}
+        #MainMenu {{visibility: hidden;}}
+        header {{visibility: hidden;}}
+        footer {{visibility: visible;}}
+        .stDeployButton {{display: inline-block;}}
+        .block-container {{
+            padding-top: 0rem;
+            padding-bottom: 0rem;
+            padding-left: 0rem;
+            padding-right: 0rem;
+        }}
+        /* Removes padding between nav and main content */
+        .main > div {{
+            padding-top: 0rem;
+        }}
+        /* Removes padding above header */
+        .appview-container .main .block-container {{
+            padding-top: 0rem;    
+            padding-right: 0.8rem;
+            padding-left: 0.8rem;
             padding-bottom: 0rem;
         }}
+    }}
     </style>
     """, unsafe_allow_html=True)
 
