@@ -32,8 +32,10 @@ if "chat_engine" not in st.session_state.keys():
             "type":"index",
             "index": f"{st.session_state.index_for_ai}"
         })
+
+
         
-        
+        print(text)
 
         documents.append(Document(text=json.dumps(text["data"][0]), id = text["data"][0]["id"]))
         st.write("Source: "+str(text["data"][0]["id"]))

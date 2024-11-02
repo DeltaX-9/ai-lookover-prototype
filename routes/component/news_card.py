@@ -11,16 +11,12 @@ def convert_timestamp_to_elastic_index(timestamp_str):
     # Parse the timestamp string into a datetime object
     dt = datetime.fromisoformat(timestamp_str.replace('Z', '+00:00'))
     
-    # Get the first day of next month
-    if dt.day >= 22:  # If day is 22 or later
-        month = dt.month
-    else:  # If day is before 22
-        month = dt.month - 1 if dt.month > 1 else 12  # Handle January case
-        if month == 12:  # If we went back to December, decrement the year
-            dt = dt.replace(year=dt.year - 1)
+    # Simply use the current month and year from the timestamp
+    year = dt.year
+    month = dt.month
     
     # Format the string
-    return f"scraped-threats-data-{dt.year}-{month:02d}"
+    return f"scraped-threats-data-{year}-{month:02d}"
 
     
 current_theme = "dark"
@@ -56,6 +52,7 @@ color_scheme = {
 }
 def render_news_card(title, summary, date_string, source, link, threat_info=[], region="Global", tags=["Cybersecurity"], item_id=None):
     # Define the format string
+    # print("Data String:", date_string)
     date_string = date_string.replace('Z', '+00:00')
     # Parse the date-time string
     parsed_date = datetime.fromisoformat(date_string)
@@ -131,7 +128,7 @@ def render_news_card(title, summary, date_string, source, link, threat_info=[], 
         }
     """
     index_name = convert_timestamp_to_elastic_index(date_string)
-    print(index_name)
+    # print(index_name)
     summary = summary.replace("\n", "<br>")
     title = title.replace("\n", "<br>")
     return f"""

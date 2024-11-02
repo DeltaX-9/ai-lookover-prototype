@@ -36,6 +36,7 @@ def get_stats_analysis_overview():
 
 
 def query_api(event):
+    print(event)
     response = requests.post(
         f'{BASE_URL}/search/index/v2',
         data=json.dumps(event, indent=2),
