@@ -6,6 +6,7 @@ import time
 from streamlit_theme import st_theme
 import tldextract
 from streamlit.components.v1 import html
+from routes.helper.input_filter import alphanumeric_to_string
 
 def convert_timestamp_to_elastic_index(timestamp_str):
     # Parse the timestamp string into a datetime object
@@ -158,7 +159,7 @@ def render_news_card(title, summary, date_string, source, link, threat_info=[], 
             </div>
         </div>
         <div style="background-color: {color_scheme[f"{current_theme}_border"]};display: flex;justify-content: space-between;align-items: center;padding: 12px 16px;">
-            <a class="alpha"  onclick="return helloworld();" href="{link}"target="_blank"style="text-decoration: none;color: {color_scheme[f"{current_theme}_hypertext"]};font-weight: bold;font-size: 14px;margin-left: 0;">Read Full Report</a>
+            <a class="alpha"  onclick="return helloworld();" href="{'/news-details?id='+item_id}"target="_self"style="text-decoration: none;color: {color_scheme[f"{current_theme}_hypertext"]};font-weight: bold;font-size: 14px;margin-left: 0;">Read Full Report</a>
             <a class="alpha" href="{'?ai=true&id='+item_id+'&index='+index_name}"target="_self"style="text-decoration: none;color: {color_scheme[f"{current_theme}_hypertext"]};font-weight: bold;font-size: 14px;margin-right: 0;">Chat with AI →</a>
         </div>
     </div>

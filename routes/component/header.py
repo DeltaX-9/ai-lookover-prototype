@@ -103,6 +103,8 @@ def render_header(current_page):
         {"name": "Scrappers", "link": "/scrapper", "icon": "🤖", "target": "_self"},
         {"name": "Report Generation", "link": "/scrapper", "icon": "📄", "target": "_self"},
         {"name": "SIH 2024 | About Us", "link": "/about", "icon": "ℹ️", "target": "_self"},
+        # {"name": "Threats Details", "link": "/news-details", "icon": "ℹ️", "target": "_self"},
+
     ]
 
     for page in header_pages:

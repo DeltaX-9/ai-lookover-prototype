@@ -372,7 +372,7 @@ def analysis1(analysis_overview_data):
         with st.container(border=True):
             st.subheader("Alerts")
             alerts = [
-                {"name": "John Doe", "message": "Ransomware attack detected in the government sector.", "time": "2h ago"},
+                {"name": "", "message": "Ransomware attack detected in the government sector.", "time": "2h ago"},
                 {"name": "Sarah Miller", "message": "Phishing campaign targeting the finance sector.", "time": "4h ago"},
                 {"name": "Michael Kumar", "message": "DDoS attack on critical infrastructure mitigated.", "time": "8h ago"},
                 {"name": "Lisa Rao", "message": "Data breach detected in the healthcare sector.", "time": "12h ago"}

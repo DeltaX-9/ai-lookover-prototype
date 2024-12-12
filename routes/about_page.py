@@ -116,7 +116,7 @@ data = [
         "image_url" : "https://media.licdn.com/dms/image/v2/D4D03AQFpSAR-v6ai_w/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1719604930948?e=2147483647&v=beta&t=SFmBnD09LsdebXEW_BBmX9DyyQx8zAUHbgtfCAUP9CA"
     },
     {
-        "name": "Rashi Batra",
+        "name": "",
         "role": "Developer",
         "linkedin_link": "https://in.linkedin.com/in/rashi-batra-4170602a7",
         "github_link": "https://github.com/rashibatra19",

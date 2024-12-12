@@ -1,4 +1,39 @@
 import datetime
+import base64
+
+def string_to_alphanumeric(input_string: str) -> str:
+    """
+    Converts a string into an alphanumeric representation using Base64 encoding.
+    """
+    # Convert string to bytes
+    byte_data = input_string.encode('utf-8')
+    # Encode using Base64
+    encoded = base64.urlsafe_b64encode(byte_data)
+    # Return as a string
+    return encoded.decode('utf-8')
+
+def alphanumeric_to_string(encoded_string: str) -> str:
+    """
+    Reverts an alphanumeric representation back to the original string.
+    """
+    # Convert string to bytes
+    byte_data = encoded_string.encode('utf-8')
+    # Decode using Base64
+    decoded = base64.urlsafe_b64decode(byte_data)
+    # Return as a string
+    return decoded.decode('utf-8')
+
+
+def string_to_alphanumeric(input_string: str) -> str:
+    """
+    Converts a string into an alphanumeric representation using Base64 encoding.
+    """
+    # Convert string to bytes
+    byte_data = input_string.encode('utf-8')
+    # Encode using Base64
+    encoded = base64.urlsafe_b64encode(byte_data)
+    # Return as a string
+    return encoded.decode('utf-8')
 
 
 def search_page_config(serach_config):

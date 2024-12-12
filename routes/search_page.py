@@ -7,6 +7,8 @@ from routes.helper.input_filter import search_page_config, sample_data
 from api.backend import search_api
 from routes.component.header import render_header
 
+st.set_page_config(page_title="Real Time Search", layout="wide", initial_sidebar_state="collapsed")
+
 # Custom CSS
 CUSTOM_CSS = """
     <style>
@@ -246,7 +248,6 @@ def handle_popular_search_click(query):
     perform_search()
 
 # Page configuration
-st.set_page_config(page_title="Real Time Search", layout="wide", initial_sidebar_state="collapsed")
 init_session_state()
 
 # Apply custom CSS

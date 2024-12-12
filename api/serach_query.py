@@ -220,6 +220,105 @@ def india_only_search_query(event):
 
     return base_query
 
+
+def search_query_v2(event):
+    # Base data structure
+    data = {
+        "index_name": "threat_data_2024",
+        "sort_query": [
+            {
+                "created_at": {
+                    "order": "desc"
+                }
+            }
+        ],
+        "size": 5,
+        "from": 0
+    }
+
+    # IOC filter that will always be included
+    ioc_filter = {
+        "bool": {
+            "should": [
+                {"exists": {"field": "exploratory_threat_analysis.iocs.url"}},
+                {"exists": {"field": "exploratory_threat_analysis.iocs.domain"}},
+                {"exists": {"field": "exploratory_threat_analysis.iocs.email"}},
+                {"exists": {"field": "exploratory_threat_analysis.iocs.md5"}},
+                {"exists": {"field": "exploratory_threat_analysis.iocs.sha1"}},
+                {"exists": {"field": "exploratory_threat_analysis.iocs.sha256"}},
+                {"exists": {"field": "exploratory_threat_analysis.iocs.sha512"}},
+                {"exists": {"field": "exploratory_threat_analysis.iocs.ipv4"}}
+            ],
+            "minimum_should_match": 1
+        }
+    }
+
+    # Check if query exists in event
+    if event.get('query'):
+        # Include both search query and IOC filter
+        data["search_query"] = {
+            "bool": {
+                "must": [
+                    {
+                        "query_string": {
+                            "query": event['query'],
+                            "fields": [
+                                "content.title^3",
+                                "content.summary^2",
+                                "raw_text",
+                                "metadata.tags",
+                                "source.name",
+                                "exploratory_threat_analysis.threat_analysis.primary_category"
+                            ],
+                            "default_operator": "AND"
+                        }
+                    },
+                    ioc_filter
+                ]
+            }
+        }
+    else:
+        # Only include IOC filter with wildcard
+        data["search_query"] = {
+            "bool": {
+                "must": [
+                    {
+                        "query_string": {
+                            "query": "*",
+                            "fields": [
+                                "content.title",
+                                "content.summary",
+                                "raw_text"
+                            ]
+                        }
+                    },
+                    ioc_filter
+                ]
+            }
+        }
+
+    return data
+
+
+def get_document_by_id(doc_id):
+    data = {
+        "index_name": "threat_data_2024",
+        "search_query": {
+            "bool": {
+                "must": [
+                    {
+                        "term": {
+                            "id": doc_id
+                        }
+                    }
+                ]
+            }
+        },
+        "size": 1  # Since we're looking for a single document
+    }
+    
+    return data
+
 def search_query(event):
     """
     Generate Elasticsearch query based on input parameters.

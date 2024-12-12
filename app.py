@@ -47,6 +47,20 @@ search_result = st.Page("routes/search_result.py", title="Search Result", icon="
 report_generation = st.Page("routes/report_generation.py", title="Report Generation", icon=":material/assignment:", url_path="report")
 
 about_page = st.Page("routes/about_page.py", title="About", icon=":material/info:", url_path="about")
+
+news_details_page = st.Page("routes/news_details.py", title="News Details Page", icon=":material/info:", url_path="news-details")
+
+ioc_page  = st.Page("routes/ioc_page.py", title="IOC Analyzer", icon=":material/insights:", url_path="ioc")
+
+apt_page  = st.Page("routes/apt_page.py", title="APT Analyze", icon=":material/insights:", url_path="apt")
+
+apt_page_detail = st.Page("routes/apt_page_details.py", title="APT Details", icon=":material/insights:", url_path="apt-details")
+
+
+research_page = st.Page("routes/research_page.py", title="Research Page", icon=":material/insights:", url_path="research")
+
+serach_advance_page = st.Page("routes/search_advance.py", title="Search Advance", icon=":material/search:", url_path="search-advance")
+
 # current_theme = st_theme()["base"]
 
 # st.session_state.current_theme = current_theme
@@ -56,9 +70,10 @@ about_page = st.Page("routes/about_page.py", title="About", icon=":material/info
 if st.session_state.logged_in:
     pg = st.navigation(
         {
-            "Dashboard": [bugs, analysis_dashboard, search_page ,cyber_map],
+            "Dashboard": [bugs, analysis_dashboard, search_page ,cyber_map, serach_advance_page],
             "Tools": [scrapper_page,intelligent_scrapper_page, screenshot_scrapper, report_generation, about_page ],
             "Account": [logout_page],
+            "Other Page": [news_details_page, ioc_page, apt_page , apt_page_detail]
         }
     )
 
