@@ -7,6 +7,20 @@ from streamlit_theme import st_theme
 import tldextract
 from streamlit.components.v1 import html
 from routes.helper.input_filter import alphanumeric_to_string
+import re
+import html
+
+def clean_string(text):
+    # Step 1: Remove escape sequences
+    text = re.sub(r'[\n\t\r]', ' ', text)
+    
+    # Step 2: Unescape HTML entities
+    text = html.unescape(text)
+    
+    # Step 3: Remove extra spacing (leading, trailing, and multiple spaces)
+    text = ' '.join(text.split())
+    
+    return text
 
 def convert_timestamp_to_elastic_index(timestamp_str):
     # Parse the timestamp string into a datetime object
@@ -132,6 +146,10 @@ def render_news_card(title, summary, date_string, source, link, threat_info=[], 
     # print(index_name)
     summary = summary.replace("\n", "<br>")
     title = title.replace("\n", "<br>")
+    ## Slice the threat_types to 100 characters
+    if len(threat_types) > 100:
+        threat_types = threat_types[:100] + "..."
+    
     return f"""
     <style>{summary_css}</style>
     <div style="border: 1px solid #d0d0d0; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); overflow: hidden; margin-bottom: 24px; background-color: {color_scheme[f"{current_theme}_card_bg"]}; font-family: Arial, sans-serif;">
@@ -151,7 +169,7 @@ def render_news_card(title, summary, date_string, source, link, threat_info=[], 
             </div>
             <div style="margin-top: 30px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: {color_scheme[f"{current_theme}_text_opposite"]}; margin-bottom: 12px;">
                 <span>Posted at: <strong>{formatted_timestamp}</strong> </span>
-                <a href="{link}" target="_blank" style="text-decoration: none; color: inherit;"><span>Source: <strong>{source}</strong> [<u>{(tldextract.extract(link)).domain.capitalize()}</u>]</span></a>
+                <a href="{link}" target="_blank" style="text-decoration: none; color: inherit;"><span>Source: <strong>{clean_string(source)}</strong> [<u>{(tldextract.extract(link)).domain.capitalize()}</u>]</span></a>
                 <span>Region: <strong>{region}</strong></span>
             </div>
             <div style="margin-top: 12px;">

@@ -58,7 +58,7 @@ def query_api(event):
 
 def news_feed_index_search_api(event, only_india=False):
     
-
+    print(event)
     headers = {
         'Content-Type': 'application/json',
         'Accept-Encoding': 'gzip, deflate',  # Explicitly handle compression

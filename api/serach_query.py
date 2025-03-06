@@ -225,13 +225,7 @@ def search_query_v2(event):
     # Base data structure
     data = {
         "index_name": "threat_data_2024",
-        "sort_query": [
-            {
-                "created_at": {
-                    "order": "desc"
-                }
-            }
-        ],
+        "sort_query": [],
         "size": 5,
         "from": 0
     }
@@ -253,9 +247,19 @@ def search_query_v2(event):
         }
     }
 
+    # Severity boost
+    severity_boost = {
+        "term": {
+            "threat_info.severity": {
+                "value": "High",  # You can adjust this value based on your severity levels
+                "boost": 2  # Boost factor for high severity
+            }
+        }
+    }
+
     # Check if query exists in event
     if event.get('query'):
-        # Include both search query and IOC filter
+        # Include both search query, IOC filter, and severity boost
         data["search_query"] = {
             "bool": {
                 "must": [
@@ -272,13 +276,17 @@ def search_query_v2(event):
                             ],
                             "default_operator": "AND"
                         }
-                    },
-                    ioc_filter
-                ]
+                    }
+                ],
+                "should": [
+                    ioc_filter,
+                    severity_boost
+                ],
+                "minimum_should_match": 1  # At least one of the should clauses must match
             }
         }
     else:
-        # Only include IOC filter with wildcard
+        # Only include IOC filter with wildcard and severity boost
         data["search_query"] = {
             "bool": {
                 "must": [
@@ -291,12 +299,17 @@ def search_query_v2(event):
                                 "raw_text"
                             ]
                         }
-                    },
-                    ioc_filter
-                ]
+                    }
+                ],
+                "should": [
+                    ioc_filter,
+                    severity_boost
+                ],
+                "minimum_should_match": 1  # At least one of the should clauses must match
             }
         }
 
+    # print("Query", data)
     return data
 
 
